@@ -1,0 +1,18 @@
+{
+  "id": "react-view-transitions",
+  "name": "react-view-transitions \u2014 Vercel",
+  "category": "Development",
+  "subcategory": "Frontend, animation",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "View Transition API guidance for shared-element transitions in React.",
+  "compatibility": "Claude Code (via skills CLI)",
+  "best_use": "Smooth page and element transitions",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

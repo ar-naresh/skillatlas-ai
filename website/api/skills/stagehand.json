@@ -1,0 +1,18 @@
+{
+  "id": "stagehand",
+  "name": "Stagehand",
+  "category": "Browser",
+  "subcategory": "Browser automation for agents",
+  "type": "Library",
+  "source": "https://github.com/browserbase/stagehand",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "SDK to extract data and interact with any site on the web, designed for AI agents.",
+  "compatibility": "Claude Code, Codex, MCP clients",
+  "best_use": "Agent-driven browser interaction and extraction",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

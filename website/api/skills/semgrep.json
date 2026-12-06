@@ -1,0 +1,18 @@
+{
+  "id": "semgrep",
+  "name": "Semgrep (incl. Semgrep MCP)",
+  "category": "DevOps",
+  "subcategory": "Security auditing",
+  "type": "Tool",
+  "source": "https://github.com/semgrep/semgrep",
+  "license": "LGPL-2.1",
+  "maintenance": "Active",
+  "description": "Static analysis for finding security issues and bugs in code.",
+  "compatibility": "CLI and MCP clients",
+  "best_use": "Security code review",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

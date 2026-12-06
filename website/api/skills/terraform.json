@@ -1,0 +1,18 @@
+{
+  "id": "terraform",
+  "name": "Terraform",
+  "category": "DevOps",
+  "subcategory": "Infrastructure as code",
+  "type": "Tool",
+  "source": "https://github.com/hashicorp/terraform",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Tool to safely and predictably create, change and improve infrastructure using declarative configuration.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Provisioning cloud infrastructure as code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

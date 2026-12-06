@@ -1,0 +1,18 @@
+{
+  "id": "smolagents",
+  "name": "smolagents \u2014 Hugging Face",
+  "category": "AI and ML",
+  "subcategory": "Agent framework",
+  "type": "Library",
+  "source": "https://github.com/huggingface/smolagents",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Lightweight agent library with code agents and tool calling. LocalPythonExecutor is not a security boundary.",
+  "compatibility": "Python agents",
+  "best_use": "Lightweight agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

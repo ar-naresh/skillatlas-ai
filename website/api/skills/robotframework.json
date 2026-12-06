@@ -1,0 +1,18 @@
+{
+  "id": "robotframework",
+  "name": "Robot Framework",
+  "category": "Computer-use",
+  "subcategory": "Automation and testing",
+  "type": "Framework",
+  "source": "https://github.com/robotframework/robotframework",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Generic automation framework for acceptance testing and robotic process automation, with keyword-driven tests.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Keyword-driven UI and process automation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

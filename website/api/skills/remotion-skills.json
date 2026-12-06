@@ -1,0 +1,18 @@
+{
+  "id": "remotion-skills",
+  "name": "Remotion Agent Skills",
+  "category": "Video",
+  "subcategory": "Programmatic video",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Fourteen skills for creating videos, animations and motion graphics with code.",
+  "compatibility": "Claude Code, Codex, Cursor, Kimi Code, OpenCode",
+  "best_use": "Code-driven video and animation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

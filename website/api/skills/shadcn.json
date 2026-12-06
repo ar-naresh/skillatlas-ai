@@ -1,0 +1,18 @@
+{
+  "id": "shadcn",
+  "name": "shadcn/ui skill",
+  "category": "Design",
+  "subcategory": "Component library",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/shadcn/ui",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Helps an agent build interfaces with the shadcn/ui component library.",
+  "compatibility": "Claude Code, Cursor, Codex",
+  "best_use": "Consistent component-based interfaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

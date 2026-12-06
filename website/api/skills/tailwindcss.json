@@ -1,0 +1,18 @@
+{
+  "id": "tailwindcss",
+  "name": "Tailwind CSS",
+  "category": "Development",
+  "subcategory": "Frontend, CSS",
+  "type": "Framework",
+  "source": "https://github.com/tailwindlabs/tailwindcss",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Utility-first CSS framework for rapidly building custom interfaces without writing much CSS.",
+  "compatibility": "Any agent with Node.js or CSS tooling",
+  "best_use": "Styling websites with utility classes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rembg",
+  "name": "rembg",
+  "category": "Image",
+  "subcategory": "Background removal",
+  "type": "Library",
+  "source": "https://github.com/danielgatis/rembg",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Tool to remove the background from images, usable as a Python library or command-line tool.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Removing image backgrounds",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

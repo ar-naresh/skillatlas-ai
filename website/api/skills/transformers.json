@@ -1,0 +1,18 @@
+{
+  "id": "transformers",
+  "name": "Hugging Face Transformers (+ Hub)",
+  "category": "AI and ML",
+  "subcategory": "LLM and model library",
+  "type": "Library",
+  "source": "https://github.com/huggingface/transformers",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "The standard library for loading and running transformer models, plus the Hugging Face Hub.",
+  "compatibility": "Python agents",
+  "best_use": "Using open models",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

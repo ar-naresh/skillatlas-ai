@@ -1,0 +1,18 @@
+{
+  "id": "threejs-scene-setup",
+  "name": "threejs-scene-setup",
+  "category": "Development",
+  "subcategory": "Game dev, 3D/WebGL",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Sets up Three.js scenes for web 3D and game development.",
+  "compatibility": "Claude Code",
+  "best_use": "Three.js 3D web scenes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

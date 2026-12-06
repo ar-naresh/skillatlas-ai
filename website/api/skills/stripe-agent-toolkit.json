@@ -1,0 +1,18 @@
+{
+  "id": "stripe-agent-toolkit",
+  "name": "Stripe Agent Toolkit",
+  "category": "Business",
+  "subcategory": "Payments",
+  "type": "Library",
+  "source": "https://github.com/stripe/agent-toolkit",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Stripe toolkit for building AI-powered products with payments, billing and subscriptions.",
+  "compatibility": "Claude Code, Cursor, MCP clients",
+  "best_use": "Adding Stripe payments to agent-built products",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

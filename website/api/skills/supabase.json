@@ -1,0 +1,18 @@
+{
+  "id": "supabase",
+  "name": "Supabase skill",
+  "category": "Development",
+  "subcategory": "Backend, database, BaaS",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/supabase/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Postgres and Supabase best practices for schema, migrations, RLS and queries.",
+  "compatibility": "Claude Code, Codex, Copilot, Cursor, Gemini CLI",
+  "best_use": "Supabase and Postgres backend work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

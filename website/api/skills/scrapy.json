@@ -1,0 +1,18 @@
+{
+  "id": "scrapy",
+  "name": "Scrapy",
+  "category": "Browser",
+  "subcategory": "Web scraping and crawling",
+  "type": "Framework",
+  "source": "https://github.com/scrapy/scrapy",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Fast high-level web crawling and scraping framework for Python.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Large-scale web scraping and crawling",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

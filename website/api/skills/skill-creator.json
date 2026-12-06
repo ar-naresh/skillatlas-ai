@@ -1,0 +1,18 @@
+{
+  "id": "skill-creator",
+  "name": "skill-creator \u2014 Anthropic",
+  "category": "Development",
+  "subcategory": "Agent tooling",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Meta-skill for creating well-formed Agent Skills with SKILL.md, scripts and references.",
+  "compatibility": "Claude Code",
+  "best_use": "Creating new agent skills",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

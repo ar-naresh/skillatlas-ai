@@ -1,0 +1,18 @@
+{
+  "id": "typst",
+  "name": "Typst",
+  "category": "Documents",
+  "subcategory": "Typesetting",
+  "type": "Tool",
+  "source": "https://github.com/typst/typst",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Markup-based typesetting system that is powerful and easy to learn, for polished PDFs and documents.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Typesetting reports, papers and documents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

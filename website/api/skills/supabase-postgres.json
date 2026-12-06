@@ -1,0 +1,18 @@
+{
+  "id": "supabase-postgres",
+  "name": "supabase-postgres-best-practices",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Native Agent Skill + MCP server",
+  "source": "https://github.com/supabase/agent-skills",
+  "license": "MIT",
+  "maintenance": "Unknown",
+  "description": "Postgres best practices: schema, migrations, RLS, indexes. Needs the Supabase MCP server and auth to connect.",
+  "compatibility": "Claude Code, Codex, Copilot, Cursor, Gemini CLI",
+  "best_use": "Safe Postgres schema and migration work",
+  "verified": false,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

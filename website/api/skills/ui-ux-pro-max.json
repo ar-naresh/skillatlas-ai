@@ -1,0 +1,18 @@
+{
+  "id": "ui-ux-pro-max",
+  "name": "UI UX Pro Max",
+  "category": "Design",
+  "subcategory": "UI-UX, design systems",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Searchable design-intelligence skill with a local database that generates a tailored design system.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, Copilot, Windsurf, OpenCode, others",
+  "best_use": "SaaS dashboards, landing pages, e-commerce, mobile",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

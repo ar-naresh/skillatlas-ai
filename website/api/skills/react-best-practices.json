@@ -1,0 +1,18 @@
+{
+  "id": "react-best-practices",
+  "name": "react-best-practices \u2014 Vercel",
+  "category": "Development",
+  "subcategory": "Frontend, React/Next.js",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "React and Next.js best practices for agents writing modern frontend code.",
+  "compatibility": "Claude Code (via skills CLI)",
+  "best_use": "React and Next.js apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

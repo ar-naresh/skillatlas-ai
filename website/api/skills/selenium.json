@@ -1,0 +1,18 @@
+{
+  "id": "selenium",
+  "name": "Selenium",
+  "category": "Browser",
+  "subcategory": "Browser automation",
+  "type": "Framework",
+  "source": "https://github.com/SeleniumHQ/selenium",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Browser automation framework and ecosystem for controlling browsers and testing web apps.",
+  "compatibility": "Any agent with Python, Java, JavaScript or other bindings",
+  "best_use": "Automating browsers and web testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

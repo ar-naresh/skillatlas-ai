@@ -1,0 +1,18 @@
+{
+  "id": "sentry-mcp",
+  "name": "Sentry MCP \u2014 Sentry Toolkit",
+  "category": "DevOps",
+  "subcategory": "Monitoring and observability",
+  "type": "MCP server",
+  "source": "https://github.com/getsentry/sentry-mcp",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "MCP server for Sentry error and performance monitoring. Needs a Sentry account and token.",
+  "compatibility": "MCP clients",
+  "best_use": "Investigating errors in Sentry",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

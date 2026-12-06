@@ -1,0 +1,18 @@
+{
+  "id": "shotcut",
+  "name": "Shotcut",
+  "category": "Video",
+  "subcategory": "Video editing",
+  "type": "Tool",
+  "source": "https://github.com/mltframework/shotcut",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Free open-source cross-platform video editor built on the MLT framework, with filters, keyframes and wide format support.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Cross-platform video editing without a subscription",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
