@@ -1,0 +1,18 @@
+{
+  "id": "autogpt",
+  "name": "AutoGPT",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/Significant-Gravitas/AutoGPT",
+  "license": "MIT and PolyForm Shield",
+  "maintenance": "Active",
+  "description": "Open source platform for creating and running autonomous AI agents that can complete tasks end to end.",
+  "compatibility": "OpenAI, Anthropic, Groq and Llama models",
+  "best_use": "Running autonomous multi-step agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

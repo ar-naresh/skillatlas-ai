@@ -1,0 +1,18 @@
+{
+  "id": "aseprite",
+  "name": "Aseprite",
+  "category": "Image",
+  "subcategory": "Pixel art",
+  "type": "Tool",
+  "source": "https://github.com/aseprite/aseprite",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Aseprite is an animated sprite editor and pixel art tool for game art and animation.",
+  "compatibility": "See official source",
+  "best_use": "Pixel art and animated sprites",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "angular",
+  "name": "Angular",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/angular/angular",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Angular is a TypeScript-based web application framework for building large-scale single-page applications.",
+  "compatibility": "See official source",
+  "best_use": "Building large enterprise single-page applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

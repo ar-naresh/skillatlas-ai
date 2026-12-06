@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — v0.2.0
+- Catalogue expansion: +236 verified entries, 132 → 368 published entries, from 940 researched resources. 19 categories, 82 Native Agent Skills, 55 MCP entries. New categories: Security (6) and Testing (5).
+- All-agents compatibility: agents.json lists 28 agents (10 proprietary + 18 open-source: LangChain, LlamaIndex, CrewAI, Microsoft AutoGen, OpenHands, AutoGPT, MetaGPT, SmolAgents, Ollama, llama.cpp, vLLM, Hugging Face Transformers, Open Interpreter, Aider, Continue, Roo Code, Goose, OpenClaw). Explore gained an Agent filter; agent-guide.md documents MCP, native SKILL.md and plain API/JSON integration routes; MCP check_compatibility / resolve_project_requirements handle open-source agent names. Compatibility coverage: 258 of 368 entries carry specific verified compatibility; 110 say See official source (no agent support verified).
+- Validation passes with 0 errors. Still untested — documentation-based assessment only; no stars, scores, downloads or test results claimed. See `research/RESEARCH_LOG.md` for the accepted/rejected lists.
+
 ## 2026-12-06 — v0.1.1 (local only, not yet pushed or deployed)
 - Catalogue expansion: +59 verified entries, 73 → 132 published entries, from 154 researched resources (was 79). 17 categories, 38 Native Agent Skills, 15 MCP entries.
 - Biggest gains in the thinnest categories: Video 2 → 9, Image 2 → 8, Documents 2 → 8, Browser 4 → 10, Computer-use 5 → 10, DevOps 5 → 12.

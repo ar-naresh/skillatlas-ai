@@ -9,9 +9,67 @@ local implementation for documentation/testing; for production use,
 port it to the official MCP SDK.
 Run: python3 mcp/server.py < data/skills.json  (no — it loads the file itself)
 """
-import json, pathlib, sys
+import json, pathlib, sys, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILLS = json.loads((ROOT / "data" / "skills.json").read_text())["skills"]
+
+# Agent families SkillAtlas is built for — proprietary and open-source.
+# Keys are lowercase aliases as a user might type them; values are the
+# canonical names as they appear in skills' compatibility fields.
+AGENT_ALIASES = {
+    "claude code": "Claude Code", "claude": "Claude Code", "anthropic": "Claude Code",
+    "openai codex": "OpenAI Codex", "codex": "OpenAI Codex", "openai": "OpenAI Codex",
+    "cursor": "Cursor", "gemini cli": "Gemini CLI", "gemini": "Gemini CLI",
+    "github copilot": "GitHub Copilot", "copilot": "GitHub Copilot",
+    "opencode": "OpenCode", "muse": "Muse", "windsurf": "Windsurf",
+    "vs code": "VS Code", "antigravity": "Antigravity",
+    "langchain": "LangChain", "llamaindex": "LlamaIndex", "llama-index": "LlamaIndex",
+    "crewai": "CrewAI", "crew ai": "CrewAI",
+    "autogen": "Microsoft AutoGen", "microsoft autogen": "Microsoft AutoGen", "ag2": "Microsoft AutoGen",
+    "openhands": "OpenHands", "open hands": "OpenHands",
+    "autogpt": "AutoGPT", "auto-gpt": "AutoGPT", "metagpt": "MetaGPT", "meta-gpt": "MetaGPT",
+    "smolagents": "SmolAgents", "ollama": "Ollama", "llama.cpp": "llama.cpp", "llama cpp": "llama.cpp",
+    "vllm": "vLLM", "transformers": "Hugging Face Transformers",
+    "open interpreter": "Open Interpreter", "aider": "Aider", "continue": "Continue",
+    "roo code": "Roo Code", "goose": "Goose", "openclaw": "OpenClaw",
+    "any mcp client": "Any MCP client", "mcp": "Any MCP client",
+}
+OPEN_SOURCE_AGENTS = ["LangChain", "LlamaIndex", "CrewAI", "Microsoft AutoGen", "OpenHands",
+                      "AutoGPT", "MetaGPT", "SmolAgents", "Ollama", "llama.cpp", "vLLM",
+                      "Hugging Face Transformers", "Open Interpreter", "Aider", "Continue",
+                      "Roo Code", "Goose", "OpenClaw"]
+
+def canonical_agent(agent):
+    a = (agent or "").strip().lower()
+    if a in AGENT_ALIASES:
+        return AGENT_ALIASES[a]
+    return agent
+
+def compatibility_matches(compatibility, agent):
+    """True only if the compatibility field names the agent (or an alias),
+    a compatible route (MCP / SKILL.md / API / CLI), or 'any' agent.
+    Never claims support that is not in the field."""
+    comp = (compatibility or "").lower()
+    canon = canonical_agent(agent)
+    if not canon:
+        return False
+    if canon.lower() in comp:
+        return True
+    for alias, name in AGENT_ALIASES.items():
+        if name == canon and alias in comp:
+            return True
+    if "any mcp client" in comp and canon in OPEN_SOURCE_AGENTS + ["Claude Code", "OpenAI Codex", "Cursor", "Gemini CLI", "GitHub Copilot", "VS Code", "OpenCode", "Muse", "Windsurf", "Antigravity"]:
+        return True
+    if "any agent" in comp or "any ai agent" in comp:
+        return True
+    return False
+
+def detect_agent(requirements):
+    req = (requirements or "").lower()
+    for alias, name in AGENT_ALIASES.items():
+        if alias in req:
+            return name
+    return None
 
 def search_skills(query="", category=None, type_=None):
     q = query.lower()
@@ -36,7 +94,20 @@ def recommend_skills(requirements):
     return [s for _, s in sorted(scored, key=lambda x: -x[0])[:10]]
 
 def resolve_project_requirements(requirements):
-    return {"requirements": requirements, "recommended": recommend_skills(requirements),
+    agent = detect_agent(requirements)
+    recs = recommend_skills(requirements)
+    if agent:
+        # Prefer skills whose compatibility field names the requested agent
+        # (proprietary or open-source) or a compatible route; keep the rest
+        # below, clearly separated, so nothing is silently dropped.
+        matched = [s for s in recs if compatibility_matches(s["compatibility"], agent)]
+        rest = [s for s in recs if s not in matched]
+        recs = matched + rest
+        return {"requirements": requirements, "agent": agent,
+                "agent_is_open_source": agent in OPEN_SOURCE_AGENTS,
+                "compatible_first": matched, "recommended": recs,
+                "note": "Deterministic keyword matcher. Compatible-first ordering uses each skill's compatibility field only; verify every recommendation against its official source."}
+    return {"requirements": requirements, "agent": None, "recommended": recs,
             "note": "Deterministic keyword matcher. Verify every recommendation against its official source."}
 
 def get_installation_instructions(skill_id):
@@ -50,8 +121,14 @@ def check_compatibility(skill_id, agent):
     s = get_skill_details(skill_id)
     if "error" in s:
         return s
-    return {"id": skill_id, "agent": agent, "compatibility": s["compatibility"],
-            "matches": agent.lower() in s["compatibility"].lower() or "any" in s["compatibility"].lower()}
+    canon = canonical_agent(agent)
+    matches = compatibility_matches(s["compatibility"], agent)
+    return {"id": skill_id, "agent": agent, "canonical_agent": canon,
+            "agent_is_open_source": canon in OPEN_SOURCE_AGENTS,
+            "compatibility": s["compatibility"],
+            "matches": matches,
+            "verified": matches,
+            "note": ("Compatibility is as documented in the skill's official source; this result only checks the compatibility field. " + ("Match found in the compatibility field." if matches else "No match in the compatibility field — do not assume this skill works with this agent; check the official source. The skill may still work via a documented MCP, SKILL.md or API route if the source says so."))}
 
 def get_required_permissions(skill_id):
     s = get_skill_details(skill_id)

@@ -1,0 +1,18 @@
+{
+  "id": "appium",
+  "name": "Appium",
+  "category": "Computer-use",
+  "subcategory": "Mobile automation",
+  "type": "Framework",
+  "source": "https://github.com/appium/appium",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Appium is an open-source automation framework for native, hybrid and mobile web apps on iOS and Android.",
+  "compatibility": "See official source",
+  "best_use": "Automating mobile apps and mobile web testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

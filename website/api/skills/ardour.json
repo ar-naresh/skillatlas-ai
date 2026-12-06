@@ -1,0 +1,18 @@
+{
+  "id": "ardour",
+  "name": "Ardour",
+  "category": "Audio",
+  "subcategory": "Digital audio workstation",
+  "type": "Tool",
+  "source": "https://github.com/Ardour/ardour",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Ardour is a free open-source digital audio workstation for multi-track recording, editing and mixing.",
+  "compatibility": "See official source",
+  "best_use": "Professional multi-track recording and mixing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

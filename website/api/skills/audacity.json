@@ -1,0 +1,18 @@
+{
+  "id": "audacity",
+  "name": "Audacity",
+  "category": "Audio",
+  "subcategory": "Audio editing",
+  "type": "Tool",
+  "source": "https://github.com/audacity/audacity",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Audacity is a free open-source multi-track audio editor and recorder for Windows, macOS and Linux.",
+  "compatibility": "See official source",
+  "best_use": "Recording, editing and mixing spoken audio and music",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

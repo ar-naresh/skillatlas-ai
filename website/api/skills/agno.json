@@ -1,0 +1,18 @@
+{
+  "id": "agno",
+  "name": "Agno",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/agno-agi/agno",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Lightweight framework for building multi-agent systems with memory, knowledge and tools.",
+  "compatibility": "OpenAI, Anthropic Claude, Google Gemini and Ollama",
+  "best_use": "Building fast multi-agent systems",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

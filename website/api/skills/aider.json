@@ -1,0 +1,18 @@
+{
+  "id": "aider",
+  "name": "Aider",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/Aider-AI/aider",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Terminal-based AI pair programmer that edits code in a local Git repository from natural language instructions.",
+  "compatibility": "Anthropic Claude, OpenAI, DeepSeek, Google and Ollama via LiteLLM",
+  "best_use": "Pair programming in the terminal",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

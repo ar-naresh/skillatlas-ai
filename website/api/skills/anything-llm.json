@@ -1,0 +1,18 @@
+{
+  "id": "anything-llm",
+  "name": "AnythingLLM",
+  "category": "AI and ML",
+  "subcategory": "Agent Platforms",
+  "type": "Tool",
+  "source": "https://github.com/Mintplex-Labs/anything-llm",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "All-in-one desktop and server application for chatting with documents using any LLM provider.",
+  "compatibility": "Ollama, LM Studio, LocalAI, llama.cpp and 38 LLM providers",
+  "best_use": "Chatting with documents using any LLM",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

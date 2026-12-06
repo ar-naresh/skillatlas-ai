@@ -1,0 +1,18 @@
+{
+  "id": "algorithmic-art",
+  "name": "Algorithmic Art",
+  "category": "Design",
+  "subcategory": "Generative Art",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Create interactive generative art with p5.js using seeded randomness and parameter exploration.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Generative and algorithmic art",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

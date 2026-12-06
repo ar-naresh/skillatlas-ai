@@ -1,0 +1,18 @@
+{
+  "id": "ag2",
+  "name": "AG2",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/ag2ai/ag2",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Community fork of AutoGen 0.2 for building conversational multi-agent systems with human in the loop.",
+  "compatibility": "OpenAI, Anthropic, Google Gemini and OpenAI-compatible models",
+  "best_use": "Building conversational multi-agent systems",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

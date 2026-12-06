@@ -1,0 +1,18 @@
+{
+  "id": "altair",
+  "name": "Altair",
+  "category": "Data and Science",
+  "subcategory": "Visualisation",
+  "type": "Library",
+  "source": "https://github.com/vega/altair",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Altair is a declarative statistical visualisation library for Python based on Vega-Lite.",
+  "compatibility": "See official source",
+  "best_use": "Declarative statistical charts",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

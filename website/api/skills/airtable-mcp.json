@@ -1,0 +1,18 @@
+{
+  "id": "airtable-mcp",
+  "name": "Airtable MCP Server",
+  "category": "Productivity",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/domdomegg/airtable-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Airtable MCP Server gives agents read and write access to Airtable bases so they can inspect schemas and read and write records.",
+  "compatibility": "Any MCP client",
+  "best_use": "Reading and writing Airtable bases",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

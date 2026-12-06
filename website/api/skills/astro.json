@@ -1,0 +1,18 @@
+{
+  "id": "astro",
+  "name": "Astro",
+  "category": "Development",
+  "subcategory": "Web framework",
+  "type": "Framework",
+  "source": "https://github.com/withastro/astro",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Astro is a content-first web framework that ships zero JavaScript by default and hydrates only interactive islands.",
+  "compatibility": "See official source",
+  "best_use": "Content-heavy sites, blogs, docs and marketing pages",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

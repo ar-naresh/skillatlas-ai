@@ -1,0 +1,18 @@
+{
+  "id": "academy-guide",
+  "name": "Academy Guide",
+  "category": "Productivity",
+  "subcategory": "Learning",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Recommend matching Claude Academy courses tutorials and use cases after answering how-to questions about Claude.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Finding Claude Academy learning resources",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
