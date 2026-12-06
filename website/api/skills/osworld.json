@@ -1,0 +1,18 @@
+{
+  "id": "osworld",
+  "name": "OSWorld",
+  "category": "Computer-use",
+  "subcategory": "Agent benchmarking",
+  "type": "Framework",
+  "source": "https://github.com/xlang-ai/OSWorld",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Benchmark for multimodal agents doing open-ended tasks in real computer environments, with Ubuntu desktops.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Testing computer-use agents on real desktop tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "openshot",
+  "name": "OpenShot Video Editor",
+  "category": "Video",
+  "subcategory": "Video editing",
+  "type": "Tool",
+  "source": "https://github.com/OpenShot/openshot-qt",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Free open-source video editor with a timeline, effects and titles for Windows, macOS and Linux.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Simple video editing with a visual timeline",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

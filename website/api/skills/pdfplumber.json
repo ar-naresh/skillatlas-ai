@@ -1,0 +1,18 @@
+{
+  "id": "pdfplumber",
+  "name": "pdfplumber",
+  "category": "Documents",
+  "subcategory": "PDF extraction",
+  "type": "Library",
+  "source": "https://github.com/jsvine/pdfplumber",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Python library to extract detailed text, tables and layout information from PDF files.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Extracting text and tables from PDFs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

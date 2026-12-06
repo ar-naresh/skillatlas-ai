@@ -1,0 +1,18 @@
+{
+  "id": "playwright",
+  "name": "Playwright",
+  "category": "Browser",
+  "subcategory": "Browser automation and testing",
+  "type": "Framework",
+  "source": "https://github.com/microsoft/playwright",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Framework for web testing and automation across Chromium, Firefox and WebKit, with a single API.",
+  "compatibility": "Any agent with Python, JavaScript, Java or .NET",
+  "best_use": "Cross-browser testing and automation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

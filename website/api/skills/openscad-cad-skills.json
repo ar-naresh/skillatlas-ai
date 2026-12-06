@@ -1,0 +1,18 @@
+{
+  "id": "openscad-cad-skills",
+  "name": "openscad-cad-skills",
+  "category": "Data and Science",
+  "subcategory": "CAD and engineering",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/Altern92/openscad-cad-skills",
+  "license": "MIT",
+  "maintenance": "Frozen",
+  "description": "Parametric OpenSCAD design with machine checks before export. FROZEN \u2014 use scad-rust instead (not verified).",
+  "compatibility": "Claude Code",
+  "best_use": "Parametric OpenSCAD parts, if using the successor",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

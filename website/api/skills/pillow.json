@@ -1,0 +1,18 @@
+{
+  "id": "pillow",
+  "name": "Pillow",
+  "category": "Image",
+  "subcategory": "Image processing",
+  "type": "Library",
+  "source": "https://github.com/python-pillow/Pillow",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Python Imaging Library fork for opening, editing, converting and saving images in many formats.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Image resizing, cropping, conversion and editing in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

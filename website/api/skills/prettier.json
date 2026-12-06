@@ -1,0 +1,18 @@
+{
+  "id": "prettier",
+  "name": "Prettier",
+  "category": "Development",
+  "subcategory": "Code formatting",
+  "type": "Tool",
+  "source": "https://github.com/prettier/prettier",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Opinionated code formatter that rewrites JavaScript, TypeScript, CSS and other files in a consistent style.",
+  "compatibility": "Any agent with Node.js",
+  "best_use": "Formatting code consistently",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

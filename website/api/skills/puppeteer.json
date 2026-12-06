@@ -1,0 +1,18 @@
+{
+  "id": "puppeteer",
+  "name": "Puppeteer",
+  "category": "Browser",
+  "subcategory": "Browser automation",
+  "type": "Library",
+  "source": "https://github.com/puppeteer/puppeteer",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "JavaScript API for controlling Chrome and Firefox, for automation, scraping and testing.",
+  "compatibility": "Any agent with Node.js",
+  "best_use": "Scripted browser control in JavaScript",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "prisma",
+  "name": "Prisma",
+  "category": "Development",
+  "subcategory": "Backend, databases",
+  "type": "Library",
+  "source": "https://github.com/prisma/prisma",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "TypeScript ORM that lets apps query databases with readable, type-safe code instead of raw SQL.",
+  "compatibility": "Any agent with Node.js",
+  "best_use": "Type-safe database access in TypeScript",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

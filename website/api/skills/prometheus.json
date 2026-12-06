@@ -1,0 +1,18 @@
+{
+  "id": "prometheus",
+  "name": "Prometheus",
+  "category": "DevOps",
+  "subcategory": "Monitoring",
+  "type": "Tool",
+  "source": "https://github.com/prometheus/prometheus",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Monitoring system and time-series database for collecting metrics and alerting on them.",
+  "compatibility": "Any agent with CLI or API access",
+  "best_use": "Collecting metrics and alerting on services",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "openai-skills-deprecated",
+  "name": "OpenAI Skills Catalog",
+  "category": "AI and ML",
+  "subcategory": "Agent Skills, catalog",
+  "type": "Native Agent Skill (catalog)",
+  "source": "https://github.com/openai/skills",
+  "license": "Unknown",
+  "maintenance": "Deprecated",
+  "description": "Former OpenAI skills catalog. Deprecated \u2014 README redirects to OpenAI Plugins. Do not use as a live catalog.",
+  "compatibility": "N/A",
+  "best_use": "Historical reference only",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

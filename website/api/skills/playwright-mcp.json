@@ -1,0 +1,18 @@
+{
+  "id": "playwright-mcp",
+  "name": "Playwright MCP (Microsoft)",
+  "category": "Browser",
+  "subcategory": "Browser automation, testing",
+  "type": "MCP server",
+  "source": "https://github.com/microsoft/playwright-mcp",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Official Playwright MCP server for browser automation and testing via agents.",
+  "compatibility": "VS Code, Cursor, Windsurf, Claude Desktop, Codex, Copilot",
+  "best_use": "Browser automation and testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

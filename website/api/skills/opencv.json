@@ -1,0 +1,18 @@
+{
+  "id": "opencv",
+  "name": "OpenCV",
+  "category": "AI and ML",
+  "subcategory": "Computer vision",
+  "type": "Library",
+  "source": "https://github.com/opencv/opencv",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open-source computer vision library for image processing, object detection and video analysis.",
+  "compatibility": "Any agent with Python or C++",
+  "best_use": "Computer vision in images and video",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

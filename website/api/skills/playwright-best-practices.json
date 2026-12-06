@@ -1,0 +1,18 @@
+{
+  "id": "playwright-best-practices",
+  "name": "playwright-best-practices \u2014 Currents",
+  "category": "Development",
+  "subcategory": "Testing, Playwright E2E",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/currents-dev/playwright-best-practices-skill",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Playwright best practices for reliable end-to-end tests in TypeScript.",
+  "compatibility": "Claude Code",
+  "best_use": "Reliable Playwright E2E tests",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

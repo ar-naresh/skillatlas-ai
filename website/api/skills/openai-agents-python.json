@@ -1,0 +1,18 @@
+{
+  "id": "openai-agents-python",
+  "name": "OpenAI Agents SDK",
+  "category": "AI and ML",
+  "subcategory": "Multi-agent orchestration",
+  "type": "Framework",
+  "source": "https://github.com/openai/openai-agents-python",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Lightweight framework for multi-agent workflows with tools, handoffs and guardrails.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Building multi-agent workflows",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

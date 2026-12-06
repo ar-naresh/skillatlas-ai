@@ -1,0 +1,18 @@
+{
+  "id": "pm-skills",
+  "name": "pm-skills (project management)",
+  "category": "Business",
+  "subcategory": "Project management",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Project and delivery bundle: sprint health, Jira and Confluence, flow metrics and forecasts.",
+  "compatibility": "Claude Code, Codex, Gemini CLI, OpenClaw, Cursor, others",
+  "best_use": "Sprint health and delivery reporting",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

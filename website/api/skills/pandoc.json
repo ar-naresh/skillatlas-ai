@@ -1,0 +1,18 @@
+{
+  "id": "pandoc",
+  "name": "Pandoc",
+  "category": "Documents",
+  "subcategory": "Document conversion",
+  "type": "Tool",
+  "source": "https://github.com/jgm/pandoc",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Universal markup converter that turns documents between Markdown, Word, PDF, HTML, LaTeX and many other formats.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Converting documents between formats",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

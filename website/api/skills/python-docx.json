@@ -1,0 +1,18 @@
+{
+  "id": "python-docx",
+  "name": "python-docx",
+  "category": "Documents",
+  "subcategory": "Word documents",
+  "type": "Library",
+  "source": "https://github.com/python-openxml/python-docx",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Python library to create and modify Word documents, including text, tables and styles.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Creating and editing Word documents in code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

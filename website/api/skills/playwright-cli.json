@@ -1,0 +1,18 @@
+{
+  "id": "playwright-cli",
+  "name": "Playwright CLI + Skill (Microsoft)",
+  "category": "Browser",
+  "subcategory": "Browser automation, testing",
+  "type": "Native Agent Skill + CLI",
+  "source": "https://github.com/microsoft/playwright-cli",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Playwright CLI with an agent skill for interactive browser control.",
+  "compatibility": "Claude Code, MCP clients",
+  "best_use": "Interactive browser control",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

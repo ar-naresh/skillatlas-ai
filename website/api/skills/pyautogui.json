@@ -1,0 +1,18 @@
+{
+  "id": "pyautogui",
+  "name": "PyAutoGUI",
+  "category": "Computer-use",
+  "subcategory": "Desktop automation",
+  "type": "Library",
+  "source": "https://github.com/asweigart/pyautogui",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Python library for controlling mouse, keyboard and screenshots.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Simple desktop automation scripts",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

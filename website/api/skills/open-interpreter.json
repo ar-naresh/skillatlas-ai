@@ -1,0 +1,18 @@
+{
+  "id": "open-interpreter",
+  "name": "Open Interpreter (Rust)",
+  "category": "Computer-use",
+  "subcategory": "Terminal, filesystem, QA",
+  "type": "Framework",
+  "source": "https://github.com/OpenInterpreter/open-interpreter",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Lets an LLM run code on your computer to complete local tasks. Use with care and least privilege.",
+  "compatibility": "CLI agent",
+  "best_use": "Local computer automation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "promptfoo",
+  "name": "Promptfoo",
+  "category": "AI and ML",
+  "subcategory": "Prompt engineering and evaluation",
+  "type": "Tool",
+  "source": "https://github.com/promptfoo/promptfoo",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Evaluates prompts and LLM outputs with tests, red-teaming and scoring.",
+  "compatibility": "CLI agents",
+  "best_use": "Prompt evaluation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

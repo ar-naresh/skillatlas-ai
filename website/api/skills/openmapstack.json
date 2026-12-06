@@ -1,0 +1,18 @@
+{
+  "id": "openmapstack",
+  "name": "OpenMapStack",
+  "category": "Data and Science",
+  "subcategory": "GIS and mapping",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/jaakla/openmapstack-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Reproducible GIS analysis on an open stack (OSM, Overture, DuckDB, PostGIS, QGIS, MapLibre) with validation.",
+  "compatibility": "Claude Code, Codex, Cursor, OpenCode",
+  "best_use": "Reproducible GIS analysis and maps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
