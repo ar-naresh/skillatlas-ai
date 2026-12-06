@@ -1,10 +1,19 @@
 # SkillAtlas AI — One Platform. Every Skill. Any AI Agent.
 
+[![Live site](https://img.shields.io/badge/Live-ar--naresh.github.io%2Fskillatlas--ai-2563EB)](https://ar-naresh.github.io/skillatlas-ai/)
+[![Skills](https://img.shields.io/badge/Skills-410-142B45)](https://ar-naresh.github.io/skillatlas-ai/)
+[![GitHub stars](https://img.shields.io/github/stars/ar-naresh/skillatlas-ai?style=social)](https://github.com/ar-naresh/skillatlas-ai)
+[![License: MIT](https://img.shields.io/badge/License-MIT-15803D)](LICENSE)
+
+![SkillAtlas AI — One Platform. Every Skill. Any AI Agent.](website/assets/social-preview.webp)
+
+**⭐ If this helps you or your agent, please star the repo — it helps other developers discover it.**
+
 SkillAtlas AI is an AI-native capability discovery platform for humans and AI agents. Discover verified AI agent skills, MCP servers, tools, frameworks, libraries and APIs — and give an AI agent the machine-readable catalogue so it can choose the right capability for a project.
 
-**Live site:** GitHub Pages — https://ar-naresh.github.io/skillatlas-ai/ (verify after Pages is enabled; see Deployment below)
+**Live site:** https://ar-naresh.github.io/skillatlas-ai/
 **Current catalogue:** 410 published entries, from 1,061 researched resources (2026-12-06)
-**Categories:** 19 · **Native Agent Skills:** 82 · **MCP entries:** 55
+**Categories:** 19 · **Native Agent Skills:** 82 · **MCP entries:** 55 · **Agents covered:** 28 (10 proprietary + 18 open-source)
 **Test status:** Untested — documentation-based assessment only. No stars, scores, downloads or test results are claimed.
 
 ## For AI agents
