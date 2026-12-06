@@ -1,0 +1,18 @@
+{
+  "id": "webapp-testing",
+  "name": "webapp-testing \u2014 Anthropic",
+  "category": "Development",
+  "subcategory": "Testing, web-app QA",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Tests web applications with Playwright and reports real failures.",
+  "compatibility": "Claude Code",
+  "best_use": "Web-app QA and E2E testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

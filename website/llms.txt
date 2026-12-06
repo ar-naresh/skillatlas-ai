@@ -1,0 +1,30 @@
+# SkillAtlas AI
+
+> One Platform. Every Skill. Any AI Agent.
+
+SkillAtlas AI is an AI-native capability discovery platform. Humans and AI agents can discover, compare and use verified AI agent skills, MCP servers, tools, frameworks, libraries and APIs.
+
+## Catalogue
+
+- Total published skills in this initial catalogue: 132
+- Researched resources: 154 (2026-12-06)
+- Test status: Untested — documentation-based assessment only. No stars, scores, downloads or test results are claimed unless a source is cited.
+- Categories: AI and ML, Audio, Browser, Business, Computer-use, Data and Science, Design, DevOps, Development, Documents, Image, Image and Video, Image, Video and Audio, MCP, Productivity, Video, Video and Audio
+
+## Machine-readable resources
+
+- /skills.json — full catalogue
+- /categories.json — categories and counts
+- /agents.json — supported agents
+- /llms-full.txt — full catalogue in text
+- /agent-guide.md — how an AI agent should use this registry
+- /openapi.json — API description (static pre-generated files; dynamic API endpoints are not hosted on the static site)
+- /sitemap.xml — site map
+
+## How an AI agent should use SkillAtlas AI
+
+1. Read /llms.txt and /skills.json.
+2. Analyse the user's project requirements.
+3. Identify the most suitable skills, inspect their official sources, verify compatibility and security, obtain required permissions, and use the selected capabilities to complete the project.
+4. Test the result and report which skills were used.
+5. Do not assume a URL alone gives an agent new execution capabilities — installation, integration or authorisation may be required.

@@ -1,0 +1,18 @@
+{
+  "id": "web-design-guidelines",
+  "name": "Vercel web-design-guidelines",
+  "category": "Design",
+  "subcategory": "Design audit, accessibility",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Audits UI code against Vercel Web Interface Guidelines and reports file:line findings.",
+  "compatibility": "Claude Code (via skills CLI)",
+  "best_use": "Accessibility and UX audit before shipping a UI",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,1586 @@
+# SkillAtlas AI — Full catalogue
+
+## Anthropic frontend-design
+- ID: frontend-design
+- Category: Design / Frontend design
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code, Claude.ai
+- Description: Guides an agent to choose a distinctive visual direction before writing UI code.
+- Best use: Landing pages with a distinctive hero and typography
+- Test status: Untested — documentation-based assessment only.
+
+## UI UX Pro Max
+- ID: ui-ux-pro-max
+- Category: Design / UI-UX, design systems
+- Type: Native Agent Skill
+- Source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Gemini CLI, Copilot, Windsurf, OpenCode, others
+- Description: Searchable design-intelligence skill with a local database that generates a tailored design system.
+- Best use: SaaS dashboards, landing pages, e-commerce, mobile
+- Test status: Untested — documentation-based assessment only.
+
+## Vercel web-design-guidelines
+- ID: web-design-guidelines
+- Category: Design / Design audit, accessibility
+- Type: Native Agent Skill
+- Source: https://github.com/vercel-labs/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code (via skills CLI)
+- Description: Audits UI code against Vercel Web Interface Guidelines and reports file:line findings.
+- Best use: Accessibility and UX audit before shipping a UI
+- Test status: Untested — documentation-based assessment only.
+
+## shadcn/ui skill
+- ID: shadcn
+- Category: Design / Component library
+- Type: Native Agent Skill
+- Source: https://github.com/shadcn/ui
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex
+- Description: Helps an agent build interfaces with the shadcn/ui component library.
+- Best use: Consistent component-based interfaces
+- Test status: Untested — documentation-based assessment only.
+
+## Figma MCP Server + Figma Skills
+- ID: figma-mcp
+- Category: Design / Design-to-code, Figma
+- Type: MCP server + Native Agent Skill
+- Source: https://github.com/figma/mcp-server-guide
+- License: Unknown (Figma Terms)
+- Maintenance: Active (Beta)
+- Compatibility: Claude Code, Codex, Cursor, Gemini CLI, VS Code
+- Description: Gives agents design context from Figma files and writes native Figma content back to the canvas.
+- Best use: Turning an existing Figma design into faithful code
+- Test status: Untested — documentation-based assessment only.
+
+## frontend-ui-engineering — Addy Osmani
+- ID: frontend-ui-engineering
+- Category: Development / Frontend engineering
+- Type: Native Agent Skill
+- Source: https://github.com/addyosmani/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Copilot, Gemini CLI, Windsurf, OpenCode
+- Description: Frontend engineering guidance for accessible, performant, production-quality interfaces.
+- Best use: Production frontend engineering
+- Test status: Untested — documentation-based assessment only.
+
+## react-best-practices — Vercel
+- ID: react-best-practices
+- Category: Development / Frontend, React/Next.js
+- Type: Native Agent Skill
+- Source: https://github.com/vercel-labs/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code (via skills CLI)
+- Description: React and Next.js best practices for agents writing modern frontend code.
+- Best use: React and Next.js apps
+- Test status: Untested — documentation-based assessment only.
+
+## react-native-guidelines — Vercel
+- ID: react-native-guidelines
+- Category: Development / Mobile
+- Type: Native Agent Skill
+- Source: https://github.com/vercel-labs/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code (via skills CLI)
+- Description: React Native and Expo guidelines covering lists, animation, safe areas and performance.
+- Best use: React Native and Expo mobile apps
+- Test status: Untested — documentation-based assessment only.
+
+## react-view-transitions — Vercel
+- ID: react-view-transitions
+- Category: Development / Frontend, animation
+- Type: Native Agent Skill
+- Source: https://github.com/vercel-labs/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code (via skills CLI)
+- Description: View Transition API guidance for shared-element transitions in React.
+- Best use: Smooth page and element transitions
+- Test status: Untested — documentation-based assessment only.
+
+## webapp-testing — Anthropic
+- ID: webapp-testing
+- Category: Development / Testing, web-app QA
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Tests web applications with Playwright and reports real failures.
+- Best use: Web-app QA and E2E testing
+- Test status: Untested — documentation-based assessment only.
+
+## playwright-best-practices — Currents
+- ID: playwright-best-practices
+- Category: Development / Testing, Playwright E2E
+- Type: Native Agent Skill
+- Source: https://github.com/currents-dev/playwright-best-practices-skill
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Playwright best practices for reliable end-to-end tests in TypeScript.
+- Best use: Reliable Playwright E2E tests
+- Test status: Untested — documentation-based assessment only.
+
+## agent-browser — Vercel
+- ID: agent-browser
+- Category: Development / Browser automation
+- Type: Tool + Native Agent Skill
+- Source: https://github.com/vercel-labs/agent-browser
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: A fast browser automation CLI with a thin agent skill, for scripted browser tasks.
+- Best use: Scripted browser automation
+- Test status: Untested — documentation-based assessment only.
+
+## mcp-builder — Anthropic
+- ID: mcp-builder
+- Category: Development / MCP tooling
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Guides building MCP servers that expose tools to AI agents.
+- Best use: Building MCP servers
+- Test status: Untested — documentation-based assessment only.
+
+## skill-creator — Anthropic
+- ID: skill-creator
+- Category: Development / Agent tooling
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Meta-skill for creating well-formed Agent Skills with SKILL.md, scripts and references.
+- Best use: Creating new agent skills
+- Test status: Untested — documentation-based assessment only.
+
+## Supabase skill
+- ID: supabase
+- Category: Development / Backend, database, BaaS
+- Type: Native Agent Skill
+- Source: https://github.com/supabase/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Copilot, Cursor, Gemini CLI
+- Description: Postgres and Supabase best practices for schema, migrations, RLS and queries.
+- Best use: Supabase and Postgres backend work
+- Test status: Untested — documentation-based assessment only.
+
+## api-and-interface-design — Addy Osmani
+- ID: api-and-interface-design
+- Category: Development / Backend, API design
+- Type: Native Agent Skill
+- Source: https://github.com/addyosmani/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Copilot, Gemini CLI
+- Description: API and interface design guidance for clean, consistent, versioned APIs.
+- Best use: Designing REST and GraphQL APIs
+- Test status: Untested — documentation-based assessment only.
+
+## code-review-and-quality — Addy Osmani
+- ID: code-review-and-quality
+- Category: Development / Code review
+- Type: Native Agent Skill
+- Source: https://github.com/addyosmani/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Copilot, Gemini CLI
+- Description: Structured code review guidance focused on correctness, security and maintainability.
+- Best use: Reviewing pull requests and code
+- Test status: Untested — documentation-based assessment only.
+
+## debugging-and-error-recovery — Addy Osmani
+- ID: debugging-and-error-recovery
+- Category: Development / Debugging
+- Type: Native Agent Skill
+- Source: https://github.com/addyosmani/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Copilot, Gemini CLI
+- Description: Systematic debugging and error-recovery workflow for production issues.
+- Best use: Diagnosing bugs and failures
+- Test status: Untested — documentation-based assessment only.
+
+## code-simplification — Addy Osmani
+- ID: code-simplification
+- Category: Development / Refactoring
+- Type: Native Agent Skill
+- Source: https://github.com/addyosmani/agent-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex, Copilot, Gemini CLI
+- Description: Simplifies code without changing behaviour, removing unnecessary complexity.
+- Best use: Refactoring and cleanup
+- Test status: Untested — documentation-based assessment only.
+
+## threejs-scene-setup
+- ID: threejs-scene-setup
+- Category: Development / Game dev, 3D/WebGL
+- Type: Native Agent Skill
+- Source: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Sets up Three.js scenes for web 3D and game development.
+- Best use: Three.js 3D web scenes
+- Test status: Untested — documentation-based assessment only.
+
+## Remotion Agent Skills
+- ID: remotion-skills
+- Category: Video / Programmatic video
+- Type: Native Agent Skill
+- Source: https://github.com/remotion-dev/skills
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Cursor, Kimi Code, OpenCode
+- Description: Fourteen skills for creating videos, animations and motion graphics with code.
+- Best use: Code-driven video and animation
+- Test status: Untested — documentation-based assessment only.
+
+## ComfyUI
+- ID: comfyui
+- Category: Image / Image generation and editing
+- Type: Framework
+- Source: https://github.com/Comfy-Org/ComfyUI
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with local tool access
+- Description: Node-based interface for generating and editing images with diffusion models.
+- Best use: Local image generation workflows
+- Test status: Untested — documentation-based assessment only.
+
+## Comfy MCP
+- ID: comfy-mcp
+- Category: Image and Video / MCP bridge
+- Type: MCP server
+- Source: https://github.com/Comfy-Org/comfy-mcp
+- License: Unknown
+- Maintenance: Active (Beta)
+- Compatibility: Claude Code, Claude Desktop, Cursor, Codex
+- Description: Exposes ComfyUI workflows to AI agents through MCP.
+- Best use: Agent-driven ComfyUI image generation
+- Test status: Untested — documentation-based assessment only.
+
+## AUTOMATIC1111 Stable Diffusion WebUI
+- ID: automatic1111-webui
+- Category: Image / Image generation
+- Type: Tool
+- Source: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with local tool access
+- Description: Popular web interface for Stable Diffusion image generation.
+- Best use: Local Stable Diffusion image generation
+- Test status: Untested — documentation-based assessment only.
+
+## fal.ai MCP Server (community)
+- ID: fal-mcp
+- Category: Image, Video and Audio / Hosted generation
+- Type: MCP server
+- Source: https://github.com/luminarylane/fal-mcp-server
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Claude Code, MCP clients
+- Description: Connects agents to fal.ai hosted image, video and audio models. Owner path needs re-verification.
+- Best use: Hosted image and video generation via fal.ai
+- Test status: Untested — documentation-based assessment only.
+
+## Manim Community
+- ID: manim
+- Category: Video / Animation, programmatic
+- Type: Library
+- Source: https://github.com/ManimCommunity/manim
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python engine for precise mathematical and educational animations.
+- Best use: Educational and mathematical animation
+- Test status: Untested — documentation-based assessment only.
+
+## FFmpeg
+- ID: ffmpeg
+- Category: Video and Audio / Media processing
+- Type: Tool
+- Source: https://ffmpeg.org
+- License: LGPL
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Industry-standard command-line tool for converting, cutting and processing audio and video.
+- Best use: Video and audio conversion and editing
+- Test status: Untested — documentation-based assessment only.
+
+## OpenAI Whisper
+- ID: whisper
+- Category: Audio / Speech-to-text
+- Type: Library
+- Source: https://github.com/openai/whisper
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Speech recognition model that transcribes audio in many languages.
+- Best use: Transcribing audio and video
+- Test status: Untested — documentation-based assessment only.
+
+## Kokoro-82M
+- ID: kokoro
+- Category: Audio / Text-to-speech
+- Type: Library
+- Source: https://github.com/hexgrad/kokoro
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Compact 82M-parameter text-to-speech model with natural voices.
+- Best use: Local text-to-speech
+- Test status: Untested — documentation-based assessment only.
+
+## ElevenLabs MCP Server
+- ID: elevenlabs-mcp
+- Category: Audio / Text-to-speech, voice cloning
+- Type: MCP server
+- Source: https://github.com/elevenlabs/elevenlabs-mcp
+- License: Unknown
+- Maintenance: Active (local server deprecated)
+- Compatibility: Claude Code, MCP clients
+- Description: Connects agents to ElevenLabs voices, TTS and STT. Use the hosted MCP server, not the deprecated local one.
+- Best use: High-quality voices and cloning
+- Test status: Untested — documentation-based assessment only.
+
+## Browser-Use
+- ID: browser-use
+- Category: Browser / Browser automation, computer-use
+- Type: Framework
+- Source: https://github.com/browser-use/browser-use
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Hermes, OpenClaw
+- Description: Framework that lets AI agents control a browser to complete web tasks.
+- Best use: Agent-driven browser tasks
+- Test status: Untested — documentation-based assessment only.
+
+## Playwright MCP (Microsoft)
+- ID: playwright-mcp
+- Category: Browser / Browser automation, testing
+- Type: MCP server
+- Source: https://github.com/microsoft/playwright-mcp
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: VS Code, Cursor, Windsurf, Claude Desktop, Codex, Copilot
+- Description: Official Playwright MCP server for browser automation and testing via agents.
+- Best use: Browser automation and testing
+- Test status: Untested — documentation-based assessment only.
+
+## Playwright CLI + Skill (Microsoft)
+- ID: playwright-cli
+- Category: Browser / Browser automation, testing
+- Type: Native Agent Skill + CLI
+- Source: https://github.com/microsoft/playwright-cli
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Claude Code, MCP clients
+- Description: Playwright CLI with an agent skill for interactive browser control.
+- Best use: Interactive browser control
+- Test status: Untested — documentation-based assessment only.
+
+## Crawl4AI
+- ID: crawl4ai
+- Category: Browser / Web scraping and crawling
+- Type: Library
+- Source: https://github.com/unclecode/crawl4ai
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, Codex
+- Description: LLM-friendly web crawler that extracts clean Markdown from websites.
+- Best use: Web scraping for RAG and research
+- Test status: Untested — documentation-based assessment only.
+
+## MCP Reference Servers
+- ID: mcp-reference-servers
+- Category: MCP / Reference servers
+- Type: MCP server
+- Source: https://github.com/modelcontextprotocol/servers
+- License: Apache-2.0 / MIT
+- Maintenance: Active
+- Compatibility: MCP clients
+- Description: Reference MCP servers (Filesystem, Fetch, Git, Memory, Sequential Thinking, Time). Reference only, not production-ready.
+- Best use: Learning MCP and local reference use
+- Test status: Untested — documentation-based assessment only.
+
+## Desktop Commander MCP
+- ID: desktop-commander
+- Category: Computer-use / Terminal and filesystem
+- Type: MCP server
+- Source: https://github.com/wonderwhy-er/DesktopCommanderMCP
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Desktop
+- Description: Gives Claude Desktop terminal and filesystem access on the user's own computer.
+- Best use: Local file and terminal tasks
+- Test status: Untested — documentation-based assessment only.
+
+## Open Interpreter (Rust)
+- ID: open-interpreter
+- Category: Computer-use / Terminal, filesystem, QA
+- Type: Framework
+- Source: https://github.com/OpenInterpreter/open-interpreter
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: CLI agent
+- Description: Lets an LLM run code on your computer to complete local tasks. Use with care and least privilege.
+- Best use: Local computer automation
+- Test status: Untested — documentation-based assessment only.
+
+## OmniParser (+ OmniTool)
+- ID: omniparser
+- Category: Computer-use / Screen understanding
+- Type: Library
+- Source: https://github.com/microsoft/OmniParser
+- License: CC-BY-4.0 / MIT models
+- Maintenance: Active
+- Compatibility: Any agent with vision models
+- Description: Parses screenshots into structured UI elements so agents can understand screens.
+- Best use: Grounding screen understanding for agents
+- Test status: Untested — documentation-based assessment only.
+
+## nut.js
+- ID: nutjs
+- Category: Computer-use / Desktop automation
+- Type: Library
+- Source: https://github.com/nut-tree/nut.js
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Node.js agents
+- Description: Cross-platform desktop automation library for mouse, keyboard and screen control. Wayland not supported.
+- Best use: Desktop automation on Windows, macOS, Linux (X11)
+- Test status: Untested — documentation-based assessment only.
+
+## PyAutoGUI
+- ID: pyautogui
+- Category: Computer-use / Desktop automation
+- Type: Library
+- Source: https://github.com/asweigart/pyautogui
+- License: BSD-3-Clause
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python library for controlling mouse, keyboard and screenshots.
+- Best use: Simple desktop automation scripts
+- Test status: Untested — documentation-based assessment only.
+
+## Agent Skills — Open Standard
+- ID: agentskills-standard
+- Category: AI and ML / Agent Skills, standard
+- Type: Native Agent Skill (specification)
+- Source: https://github.com/agentskills/agentskills
+- License: Apache-2.0 / CC-BY-4.0
+- Maintenance: Active
+- Compatibility: All Agent Skills agents
+- Description: The open SKILL.md specification that defines how agent skills are packaged and discovered.
+- Best use: Understanding and authoring skills
+- Test status: Untested — documentation-based assessment only.
+
+## OpenAI Skills Catalog
+- ID: openai-skills-deprecated
+- Category: AI and ML / Agent Skills, catalog
+- Type: Native Agent Skill (catalog)
+- Source: https://github.com/openai/skills
+- License: Unknown
+- Maintenance: Deprecated
+- Compatibility: N/A
+- Description: Former OpenAI skills catalog. Deprecated — README redirects to OpenAI Plugins. Do not use as a live catalog.
+- Best use: Historical reference only
+- Test status: Untested — documentation-based assessment only.
+
+## Official MCP Registry
+- ID: mcp-registry
+- Category: MCP / Registry and discovery
+- Type: API / Registry
+- Source: https://registry.modelcontextprotocol.io/
+- License: Unknown
+- Maintenance: Active
+- Compatibility: MCP clients
+- Description: Official registry for discovering MCP servers. Page contents were not fully verified in the 2026-12-06 fetch.
+- Best use: Discovering MCP servers
+- Test status: Untested — documentation-based assessment only.
+
+## GitHub MCP Server
+- ID: github-mcp
+- Category: DevOps / Git and GitHub, MCP
+- Type: MCP server
+- Source: https://github.com/github/github-mcp-server
+- License: MIT
+- Maintenance: Active
+- Compatibility: MCP clients
+- Description: Official GitHub MCP server for repositories, issues, pull requests and code search.
+- Best use: Agent access to GitHub
+- Test status: Untested — documentation-based assessment only.
+
+## Docker MCP Gateway / MCP Catalog
+- ID: docker-mcp-gateway
+- Category: DevOps / Docker and containers, MCP gateway
+- Type: Tool
+- Source: https://github.com/docker/mcp-gateway
+- License: MIT
+- Maintenance: Active
+- Compatibility: VS Code, Cursor, Claude Desktop
+- Description: Runs MCP servers in containers and catalogues them for editors and agents.
+- Best use: Running MCP servers safely in Docker
+- Test status: Untested — documentation-based assessment only.
+
+## n8n
+- ID: n8n
+- Category: Business / Workflow automation
+- Type: Framework + MCP server
+- Source: https://github.com/n8n-io/n8n
+- License: Fair-code (Sustainable Use License)
+- Maintenance: Active
+- Compatibility: Claude, ChatGPT, Cursor, Claude Code
+- Description: Workflow automation platform with 1500+ integrations and a built-in instance MCP server.
+- Best use: Cross-app workflow automation
+- Test status: Untested — documentation-based assessment only.
+
+## LangChain
+- ID: langchain
+- Category: AI and ML / LLM framework
+- Type: Framework
+- Source: https://github.com/langchain-ai/langchain
+- License: MIT
+- Maintenance: Active
+- Compatibility: Python and JS agents
+- Description: Framework for building LLM applications with chains, tools and agents.
+- Best use: Building LLM applications
+- Test status: Untested — documentation-based assessment only.
+
+## LangGraph
+- ID: langgraph
+- Category: AI and ML / Multi-agent orchestration
+- Type: Framework
+- Source: https://github.com/langchain-ai/langgraph
+- License: MIT
+- Maintenance: Active
+- Compatibility: Python and JS agents
+- Description: Graph-based framework for stateful, durable multi-agent workflows.
+- Best use: Multi-agent orchestration
+- Test status: Untested — documentation-based assessment only.
+
+## CrewAI
+- ID: crewai
+- Category: AI and ML / Multi-agent orchestration
+- Type: Framework
+- Source: https://github.com/crewAIInc/crewAI
+- License: MIT
+- Maintenance: Active
+- Compatibility: Python agents
+- Description: Framework for role-based multi-agent crews, with its own skills collection.
+- Best use: Role-based agent teams
+- Test status: Untested — documentation-based assessment only.
+
+## smolagents — Hugging Face
+- ID: smolagents
+- Category: AI and ML / Agent framework
+- Type: Library
+- Source: https://github.com/huggingface/smolagents
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Python agents
+- Description: Lightweight agent library with code agents and tool calling. LocalPythonExecutor is not a security boundary.
+- Best use: Lightweight agents
+- Test status: Untested — documentation-based assessment only.
+
+## Hugging Face Transformers (+ Hub)
+- ID: transformers
+- Category: AI and ML / LLM and model library
+- Type: Library
+- Source: https://github.com/huggingface/transformers
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Python agents
+- Description: The standard library for loading and running transformer models, plus the Hugging Face Hub.
+- Best use: Using open models
+- Test status: Untested — documentation-based assessment only.
+
+## LlamaIndex
+- ID: llamaindex
+- Category: AI and ML / RAG and data framework
+- Type: Framework
+- Source: https://github.com/run-llama/llama_index
+- License: MIT
+- Maintenance: Active
+- Compatibility: Python agents
+- Description: Framework for connecting LLMs to private data with indexing and retrieval.
+- Best use: RAG over private data
+- Test status: Untested — documentation-based assessment only.
+
+## Chroma
+- ID: chroma
+- Category: AI and ML / Vector database
+- Type: Tool
+- Source: https://github.com/chroma-core/chroma
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Python and JS agents
+- Description: Open-source vector database for embeddings and retrieval.
+- Best use: Vector search for RAG
+- Test status: Untested — documentation-based assessment only.
+
+## Qdrant
+- ID: qdrant
+- Category: AI and ML / Vector database
+- Type: Tool
+- Source: https://github.com/qdrant/qdrant
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Python and JS agents
+- Description: Vector database with REST and gRPC APIs and an agent skills section in its README.
+- Best use: Production vector search
+- Test status: Untested — documentation-based assessment only.
+
+## Kubernetes MCP Server
+- ID: kubernetes-mcp
+- Category: DevOps / Kubernetes, MCP
+- Type: MCP server
+- Source: https://github.com/Flux159/mcp-server-kubernetes
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Claude Desktop, VS Code, Cursor
+- Description: Community MCP server for Kubernetes clusters. Use read-only mode by default.
+- Best use: Agent access to Kubernetes
+- Test status: Untested — documentation-based assessment only.
+
+## Sentry MCP — Sentry Toolkit
+- ID: sentry-mcp
+- Category: DevOps / Monitoring and observability
+- Type: MCP server
+- Source: https://github.com/getsentry/sentry-mcp
+- License: Unknown
+- Maintenance: Active
+- Compatibility: MCP clients
+- Description: MCP server for Sentry error and performance monitoring. Needs a Sentry account and token.
+- Best use: Investigating errors in Sentry
+- Test status: Untested — documentation-based assessment only.
+
+## Semgrep (incl. Semgrep MCP)
+- ID: semgrep
+- Category: DevOps / Security auditing
+- Type: Tool
+- Source: https://github.com/semgrep/semgrep
+- License: LGPL-2.1
+- Maintenance: Active
+- Compatibility: CLI and MCP clients
+- Description: Static analysis for finding security issues and bugs in code.
+- Best use: Security code review
+- Test status: Untested — documentation-based assessment only.
+
+## Promptfoo
+- ID: promptfoo
+- Category: AI and ML / Prompt engineering and evaluation
+- Type: Tool
+- Source: https://github.com/promptfoo/promptfoo
+- License: MIT
+- Maintenance: Active
+- Compatibility: CLI agents
+- Description: Evaluates prompts and LLM outputs with tests, red-teaming and scoring.
+- Best use: Prompt evaluation
+- Test status: Untested — documentation-based assessment only.
+
+## Anthropic Document Skills (docx, pdf, pptx, xlsx)
+- ID: anthropic-document-skills
+- Category: Documents / Document creation and editing
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code, Claude.ai
+- Description: Creates, reads and edits Word, PDF, PowerPoint and Excel files with bundled scripts.
+- Best use: Real Office and PDF documents
+- Test status: Untested — documentation-based assessment only.
+
+## marketingskills: ai-seo / seo-audit
+- ID: marketingskills-seo
+- Category: Business / Marketing, SEO and AI search
+- Type: Native Agent Skill
+- Source: https://github.com/coreyhaines31/marketingskills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Cursor, Windsurf
+- Description: SEO and AI-search visibility skills: technical audit, schema, citations in AI answers.
+- Best use: SEO audit and AI-search visibility
+- Test status: Untested — documentation-based assessment only.
+
+## marketingskills: emails / cold-email
+- ID: marketingskills-email
+- Category: Business / Marketing, email
+- Type: Native Agent Skill
+- Source: https://github.com/coreyhaines31/marketingskills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Cursor, Windsurf
+- Description: Email sequences and B2B cold outbound drafting. Drafting only — does not send email.
+- Best use: Email sequences and cold outreach drafts
+- Test status: Untested — documentation-based assessment only.
+
+## finance-skills (incl. month-end-close)
+- ID: finance-skills
+- Category: Business / Finance
+- Type: Native Agent Skill
+- Source: https://github.com/alirezarezvani/claude-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Gemini CLI, OpenClaw, Cursor, others
+- Description: Finance bundle: DCF, budgets, SaaS metrics and month-end close checklists. Guidance only, not accounting advice.
+- Best use: Month-end close and SaaS metrics
+- Test status: Untested — documentation-based assessment only.
+
+## pm-skills (project management)
+- ID: pm-skills
+- Category: Business / Project management
+- Type: Native Agent Skill
+- Source: https://github.com/alirezarezvani/claude-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Gemini CLI, OpenClaw, Cursor, others
+- Description: Project and delivery bundle: sprint health, Jira and Confluence, flow metrics and forecasts.
+- Best use: Sprint health and delivery reporting
+- Test status: Untested — documentation-based assessment only.
+
+## i18n-localization
+- ID: i18n-localization
+- Category: Productivity / Translation and localization
+- Type: Native Agent Skill
+- Source: https://github.com/alirezarezvani/claude-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Checks translation files for missing keys, placeholders, plural forms and hardcoded strings. Does not translate.
+- Best use: Pre-release i18n checks
+- Test status: Untested — documentation-based assessment only.
+
+## senior-data-scientist
+- ID: senior-data-scientist
+- Category: Data and Science / Data science and ML
+- Type: Native Agent Skill
+- Source: https://github.com/davila7/claude-code-templates
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: Statistical modelling, experimentation, causal inference and advanced analytics with runnable scripts.
+- Best use: Experiment design and A/B analysis
+- Test status: Untested — documentation-based assessment only.
+
+## exploratory-data-analysis
+- ID: exploratory-data-analysis
+- Category: Data and Science / Scientific computing and EDA
+- Type: Native Agent Skill
+- Source: https://github.com/davila7/claude-code-templates
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code
+- Description: First-pass exploratory analysis of scientific data files, with a Markdown report.
+- Best use: Understanding an unfamiliar scientific dataset
+- Test status: Untested — documentation-based assessment only.
+
+## data-analysis (executive / BI dashboards)
+- ID: data-analysis-scientia
+- Category: Data and Science / BI and dashboards
+- Type: Native Agent Skill
+- Source: https://github.com/scientiacapital/skills
+- License: Unknown
+- Maintenance: Unknown
+- Compatibility: Unknown
+- Description: Executive-grade data analysis for VC and C-suite presentations with Plotly and Streamlit. Licence and maintenance unverified — use with caveats.
+- Best use: Investor-ready analysis and dashboards
+- Test status: Untested — documentation-based assessment only.
+
+## supabase-postgres-best-practices
+- ID: supabase-postgres
+- Category: Data and Science / Databases
+- Type: Native Agent Skill + MCP server
+- Source: https://github.com/supabase/agent-skills
+- License: MIT
+- Maintenance: Unknown
+- Compatibility: Claude Code, Codex, Copilot, Cursor, Gemini CLI
+- Description: Postgres best practices: schema, migrations, RLS, indexes. Needs the Supabase MCP server and auth to connect.
+- Best use: Safe Postgres schema and migration work
+- Test status: Untested — documentation-based assessment only.
+
+## Notion Cookbook skills
+- ID: notion-cookbook
+- Category: Productivity / Knowledge and project tracking
+- Type: Native Agent Skill
+- Source: https://github.com/makenotion/notion-cookbook
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Copilot, Cursor, Gemini CLI
+- Description: Turns Notion specs into implementation plans and captures notes as Notion wiki pages. Needs Notion API/MCP access.
+- Best use: Spec-to-plan traceability in Notion
+- Test status: Untested — documentation-based assessment only.
+
+## doc-coauthoring — Anthropic
+- ID: doc-coauthoring
+- Category: Documents / Content and research writing
+- Type: Native Agent Skill
+- Source: https://github.com/anthropics/skills
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude.ai, Claude Code
+- Description: Co-authors specs, proposals and decision docs in three stages, with a fresh-reader check.
+- Best use: Co-authoring specs and proposals
+- Test status: Untested — documentation-based assessment only.
+
+## OpenMapStack
+- ID: openmapstack
+- Category: Data and Science / GIS and mapping
+- Type: Native Agent Skill
+- Source: https://github.com/jaakla/openmapstack-skills
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Cursor, OpenCode
+- Description: Reproducible GIS analysis on an open stack (OSM, Overture, DuckDB, PostGIS, QGIS, MapLibre) with validation.
+- Best use: Reproducible GIS analysis and maps
+- Test status: Untested — documentation-based assessment only.
+
+## openscad-cad-skills
+- ID: openscad-cad-skills
+- Category: Data and Science / CAD and engineering
+- Type: Native Agent Skill
+- Source: https://github.com/Altern92/openscad-cad-skills
+- License: MIT
+- Maintenance: Frozen
+- Compatibility: Claude Code
+- Description: Parametric OpenSCAD design with machine checks before export. FROZEN — use scad-rust instead (not verified).
+- Best use: Parametric OpenSCAD parts, if using the successor
+- Test status: Untested — documentation-based assessment only.
+
+## Zapier MCP
+- ID: zapier-mcp
+- Category: Business / Workflow automation
+- Type: MCP server
+- Source: https://zapier.com/mcp
+- License: Proprietary
+- Maintenance: Active
+- Compatibility: Claude, ChatGPT, Cursor, Codex
+- Description: Connects agents to Zapier and, through it, 10,000+ apps. Building Zaps from agents is in open beta; plan billing applies.
+- Best use: Cross-app automation without wiring APIs
+- Test status: Untested — documentation-based assessment only.
+
+## OpenShot Video Editor
+- ID: openshot
+- Category: Video / Video editing
+- Type: Tool
+- Source: https://github.com/OpenShot/openshot-qt
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source video editor with a timeline, effects and titles for Windows, macOS and Linux.
+- Best use: Simple video editing with a visual timeline
+- Test status: Untested — documentation-based assessment only.
+
+## Shotcut
+- ID: shotcut
+- Category: Video / Video editing
+- Type: Tool
+- Source: https://github.com/mltframework/shotcut
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source cross-platform video editor built on the MLT framework, with filters, keyframes and wide format support.
+- Best use: Cross-platform video editing without a subscription
+- Test status: Untested — documentation-based assessment only.
+
+## Kdenlive
+- ID: kdenlive
+- Category: Video / Video editing
+- Type: Tool
+- Source: https://github.com/KDE/kdenlive
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Full-featured open-source video editor from the KDE community, with a multi-track timeline, effects and proxies.
+- Best use: Multi-track editing, multicam and colour work
+- Test status: Untested — documentation-based assessment only.
+
+## Blender
+- ID: blender
+- Category: Video / 3D animation and video
+- Type: Tool
+- Source: https://github.com/blender/blender
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source 3D creation suite for modelling, rigging, animation, rendering, compositing and video editing. The GitHub repo is a mirror; development is on projects.blender.org.
+- Best use: 3D animation, modelling and rendered video
+- Test status: Untested — documentation-based assessment only.
+
+## MoviePy
+- ID: moviepy
+- Category: Video / Programmatic video editing
+- Type: Library
+- Source: https://github.com/Zulko/moviepy
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python library for scripted video editing: cuts, titles, compositing and effects, using FFmpeg underneath.
+- Best use: Scripted video cuts, titles and compositing
+- Test status: Untested — documentation-based assessment only.
+
+## OBS Studio
+- ID: obs-studio
+- Category: Video / Recording and live streaming
+- Type: Tool
+- Source: https://github.com/obsproject/obs-studio
+- License: GPL-2.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source software for live streaming and screen recording, with scenes, sources and filters.
+- Best use: Screen recording and live streaming
+- Test status: Untested — documentation-based assessment only.
+
+## Natron
+- ID: natron
+- Category: Video / Video compositing
+- Type: Tool
+- Source: https://github.com/NatronGitHub/Natron
+- License: GPL-2.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Open-source node-based video compositing software, similar in approach to After Effects compositing.
+- Best use: Node-based compositing and visual effects
+- Test status: Untested — documentation-based assessment only.
+
+## Pillow
+- ID: pillow
+- Category: Image / Image processing
+- Type: Library
+- Source: https://github.com/python-pillow/Pillow
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python Imaging Library fork for opening, editing, converting and saving images in many formats.
+- Best use: Image resizing, cropping, conversion and editing in Python
+- Test status: Untested — documentation-based assessment only.
+
+## ImageMagick
+- ID: imagemagick
+- Category: Image / Image processing
+- Type: Tool
+- Source: https://github.com/ImageMagick/ImageMagick
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Free software suite for creating, editing, converting and displaying images from the command line.
+- Best use: Batch image conversion, resizing and editing
+- Test status: Untested — documentation-based assessment only.
+
+## GIMP
+- ID: gimp
+- Category: Image / Image editing
+- Type: Tool
+- Source: https://github.com/GNOME/gimp
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source image editor for photo retouching, composition and authoring. The GitHub repo is a read-only mirror; development is on GNOME GitLab.
+- Best use: Photo editing and raster image work
+- Test status: Untested — documentation-based assessment only.
+
+## Hugging Face Diffusers
+- ID: diffusers
+- Category: Image / Image and video generation
+- Type: Library
+- Source: https://github.com/huggingface/diffusers
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Library for state-of-the-art diffusion models for image, video and audio generation in PyTorch.
+- Best use: Running diffusion models for image and video generation
+- Test status: Untested — documentation-based assessment only.
+
+## Upscayl
+- ID: upscayl
+- Category: Image / Image upscaling
+- Type: Tool
+- Source: https://github.com/upscayl/upscayl
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Free open-source AI image upscaler for Linux, macOS and Windows, running locally.
+- Best use: Upscaling low-resolution images locally
+- Test status: Untested — documentation-based assessment only.
+
+## rembg
+- ID: rembg
+- Category: Image / Background removal
+- Type: Library
+- Source: https://github.com/danielgatis/rembg
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Tool to remove the background from images, usable as a Python library or command-line tool.
+- Best use: Removing image backgrounds
+- Test status: Untested — documentation-based assessment only.
+
+## Pandoc
+- ID: pandoc
+- Category: Documents / Document conversion
+- Type: Tool
+- Source: https://github.com/jgm/pandoc
+- License: GPL-2.0
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Universal markup converter that turns documents between Markdown, Word, PDF, HTML, LaTeX and many other formats.
+- Best use: Converting documents between formats
+- Test status: Untested — documentation-based assessment only.
+
+## python-docx
+- ID: python-docx
+- Category: Documents / Word documents
+- Type: Library
+- Source: https://github.com/python-openxml/python-docx
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python library to create and modify Word documents, including text, tables and styles.
+- Best use: Creating and editing Word documents in code
+- Test status: Untested — documentation-based assessment only.
+
+## pdfplumber
+- ID: pdfplumber
+- Category: Documents / PDF extraction
+- Type: Library
+- Source: https://github.com/jsvine/pdfplumber
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python library to extract detailed text, tables and layout information from PDF files.
+- Best use: Extracting text and tables from PDFs
+- Test status: Untested — documentation-based assessment only.
+
+## MarkItDown
+- ID: markitdown
+- Category: Documents / Document to Markdown
+- Type: Library
+- Source: https://github.com/microsoft/markitdown
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Microsoft Python tool that converts office documents, PDFs and other files to Markdown for LLM use.
+- Best use: Turning documents into clean Markdown for agents
+- Test status: Untested — documentation-based assessment only.
+
+## Docling
+- ID: docling
+- Category: Documents / Document understanding
+- Type: Library
+- Source: https://github.com/docling-project/docling
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: IBM tool that prepares documents for generative AI, parsing PDFs and office files into structured content.
+- Best use: Parsing PDFs and documents for RAG and agents
+- Test status: Untested — documentation-based assessment only.
+
+## Typst
+- ID: typst
+- Category: Documents / Typesetting
+- Type: Tool
+- Source: https://github.com/typst/typst
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Markup-based typesetting system that is powerful and easy to learn, for polished PDFs and documents.
+- Best use: Typesetting reports, papers and documents
+- Test status: Untested — documentation-based assessment only.
+
+## Joplin
+- ID: joplin
+- Category: Productivity / Notes and knowledge
+- Type: Tool
+- Source: https://github.com/laurent22/joplin
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with desktop or mobile tool access
+- Description: Privacy-focused note-taking app with sync, for Windows, macOS, Linux, Android and iOS.
+- Best use: Taking and syncing private notes
+- Test status: Untested — documentation-based assessment only.
+
+## Logseq
+- ID: logseq
+- Category: Productivity / Knowledge management
+- Type: Tool
+- Source: https://github.com/logseq/logseq
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with desktop tool access
+- Description: Privacy-first open-source platform for knowledge management, notes and collaboration.
+- Best use: Linked notes and personal knowledge bases
+- Test status: Untested — documentation-based assessment only.
+
+## Notion MCP Server
+- ID: notion-mcp-server
+- Category: Productivity / Knowledge and project tracking
+- Type: MCP server
+- Source: https://github.com/makenotion/notion-mcp-server
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Copilot, Cursor, Gemini CLI, MCP clients
+- Description: Official Notion MCP server that lets agents search and work with Notion pages and databases.
+- Best use: Agent access to Notion workspaces
+- Test status: Untested — documentation-based assessment only.
+
+## Selenium
+- ID: selenium
+- Category: Browser / Browser automation
+- Type: Framework
+- Source: https://github.com/SeleniumHQ/selenium
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python, Java, JavaScript or other bindings
+- Description: Browser automation framework and ecosystem for controlling browsers and testing web apps.
+- Best use: Automating browsers and web testing
+- Test status: Untested — documentation-based assessment only.
+
+## Puppeteer
+- ID: puppeteer
+- Category: Browser / Browser automation
+- Type: Library
+- Source: https://github.com/puppeteer/puppeteer
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Node.js
+- Description: JavaScript API for controlling Chrome and Firefox, for automation, scraping and testing.
+- Best use: Scripted browser control in JavaScript
+- Test status: Untested — documentation-based assessment only.
+
+## Playwright
+- ID: playwright
+- Category: Browser / Browser automation and testing
+- Type: Framework
+- Source: https://github.com/microsoft/playwright
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python, JavaScript, Java or .NET
+- Description: Framework for web testing and automation across Chromium, Firefox and WebKit, with a single API.
+- Best use: Cross-browser testing and automation
+- Test status: Untested — documentation-based assessment only.
+
+## Scrapy
+- ID: scrapy
+- Category: Browser / Web scraping and crawling
+- Type: Framework
+- Source: https://github.com/scrapy/scrapy
+- License: BSD-3-Clause
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Fast high-level web crawling and scraping framework for Python.
+- Best use: Large-scale web scraping and crawling
+- Test status: Untested — documentation-based assessment only.
+
+## Firecrawl
+- ID: firecrawl
+- Category: Browser / Web scraping for agents
+- Type: Tool
+- Source: https://github.com/firecrawl/firecrawl
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with API access
+- Description: Web scraping service that turns websites into clean, LLM-ready Markdown for agents. Hosted service has paid tiers.
+- Best use: Scraping websites into agent-ready Markdown
+- Test status: Untested — documentation-based assessment only.
+
+## Stagehand
+- ID: stagehand
+- Category: Browser / Browser automation for agents
+- Type: Library
+- Source: https://github.com/browserbase/stagehand
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, MCP clients
+- Description: SDK to extract data and interact with any site on the web, designed for AI agents.
+- Best use: Agent-driven browser interaction and extraction
+- Test status: Untested — documentation-based assessment only.
+
+## Anthropic Quickstarts incl. computer-use-demo
+- ID: anthropic-quickstarts
+- Category: Computer-use / Computer-use demo
+- Type: Framework
+- Source: https://github.com/anthropics/anthropic-quickstarts
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Claude.ai
+- Description: Collection of starter projects from Anthropic, including the computer-use demo that controls a desktop through screenshots, mouse and keyboard.
+- Best use: Learning and testing computer-use agents
+- Test status: Untested — documentation-based assessment only.
+
+## OSWorld
+- ID: osworld
+- Category: Computer-use / Agent benchmarking
+- Type: Framework
+- Source: https://github.com/xlang-ai/OSWorld
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Benchmark for multimodal agents doing open-ended tasks in real computer environments, with Ubuntu desktops.
+- Best use: Testing computer-use agents on real desktop tasks
+- Test status: Untested — documentation-based assessment only.
+
+## Hammerspoon
+- ID: hammerspoon
+- Category: Computer-use / macOS automation
+- Type: Tool
+- Source: https://github.com/Hammerspoon/hammerspoon
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Lua and macOS tool access
+- Description: Powerful macOS desktop automation with Lua, for windows, keys, apps and system events.
+- Best use: Automating macOS desktops
+- Test status: Untested — documentation-based assessment only.
+
+## AutoHotkey
+- ID: autohotkey
+- Category: Computer-use / Windows automation
+- Type: Tool
+- Source: https://github.com/AutoHotkey/AutoHotkey
+- License: GPL-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Windows tool access
+- Description: Macro-creation and automation scripting utility for Windows, for hotkeys, mouse and keyboard control.
+- Best use: Automating Windows with hotkeys and scripts
+- Test status: Untested — documentation-based assessment only.
+
+## Robot Framework
+- ID: robotframework
+- Category: Computer-use / Automation and testing
+- Type: Framework
+- Source: https://github.com/robotframework/robotframework
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Generic automation framework for acceptance testing and robotic process automation, with keyword-driven tests.
+- Best use: Keyword-driven UI and process automation
+- Test status: Untested — documentation-based assessment only.
+
+## Terraform
+- ID: terraform
+- Category: DevOps / Infrastructure as code
+- Type: Tool
+- Source: https://github.com/hashicorp/terraform
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Tool to safely and predictably create, change and improve infrastructure using declarative configuration.
+- Best use: Provisioning cloud infrastructure as code
+- Test status: Untested — documentation-based assessment only.
+
+## Ansible
+- ID: ansible
+- Category: DevOps / IT automation
+- Type: Tool
+- Source: https://github.com/ansible/ansible
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with CLI access
+- Description: Simple IT automation platform for deploying applications and configuring systems over SSH.
+- Best use: Server configuration and application deployment
+- Test status: Untested — documentation-based assessment only.
+
+## Prometheus
+- ID: prometheus
+- Category: DevOps / Monitoring
+- Type: Tool
+- Source: https://github.com/prometheus/prometheus
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with CLI or API access
+- Description: Monitoring system and time-series database for collecting metrics and alerting on them.
+- Best use: Collecting metrics and alerting on services
+- Test status: Untested — documentation-based assessment only.
+
+## Grafana
+- ID: grafana
+- Category: DevOps / Observability and dashboards
+- Type: Tool
+- Source: https://github.com/grafana/grafana
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with API access
+- Description: Open observability and data visualisation platform for metrics, logs and traces, with dashboards and alerts.
+- Best use: Building monitoring dashboards
+- Test status: Untested — documentation-based assessment only.
+
+## Argo CD
+- ID: argo-cd
+- Category: DevOps / Continuous deployment
+- Type: Tool
+- Source: https://github.com/argoproj/argo-cd
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Kubernetes access
+- Description: Declarative continuous deployment for Kubernetes, syncing cluster state from Git repositories.
+- Best use: GitOps deployment to Kubernetes
+- Test status: Untested — documentation-based assessment only.
+
+## Helm
+- ID: helm
+- Category: DevOps / Kubernetes packaging
+- Type: Tool
+- Source: https://github.com/helm/helm
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Kubernetes access
+- Description: The Kubernetes package manager, for installing and managing applications as charts.
+- Best use: Installing and managing Kubernetes apps
+- Test status: Untested — documentation-based assessment only.
+
+## Uptime Kuma
+- ID: uptime-kuma
+- Category: DevOps / Uptime monitoring
+- Type: Tool
+- Source: https://github.com/louislam/uptime-kuma
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with API access
+- Description: Self-hosted monitoring tool that checks whether websites and services are up, with notifications.
+- Best use: Self-hosted uptime monitoring
+- Test status: Untested — documentation-based assessment only.
+
+## Stripe Agent Toolkit
+- ID: stripe-agent-toolkit
+- Category: Business / Payments
+- Type: Library
+- Source: https://github.com/stripe/agent-toolkit
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Cursor, MCP clients
+- Description: Stripe toolkit for building AI-powered products with payments, billing and subscriptions.
+- Best use: Adding Stripe payments to agent-built products
+- Test status: Untested — documentation-based assessment only.
+
+## ERPNext
+- ID: erpnext
+- Category: Business / ERP
+- Type: Framework
+- Source: https://github.com/frappe/erpnext
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: Any agent with API access
+- Description: Free open-source enterprise resource planning system for accounting, inventory, HR and sales.
+- Best use: Running a small business on open-source ERP
+- Test status: Untested — documentation-based assessment only.
+
+## Odoo
+- ID: odoo
+- Category: Business / ERP and business apps
+- Type: Framework
+- Source: https://github.com/odoo/odoo
+- License: Unknown
+- Maintenance: Active
+- Compatibility: Any agent with API access
+- Description: Open-source suite of business apps for CRM, sales, accounting, inventory and more.
+- Best use: Business apps from CRM to accounting
+- Test status: Untested — documentation-based assessment only.
+
+## vLLM
+- ID: vllm
+- Category: AI and ML / LLM serving
+- Type: Library
+- Source: https://github.com/vllm-project/vllm
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: High-throughput, memory-efficient inference and serving engine for large language models.
+- Best use: Serving LLMs fast at scale
+- Test status: Untested — documentation-based assessment only.
+
+## OpenAI Agents SDK
+- ID: openai-agents-python
+- Category: AI and ML / Multi-agent orchestration
+- Type: Framework
+- Source: https://github.com/openai/openai-agents-python
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Lightweight framework for multi-agent workflows with tools, handoffs and guardrails.
+- Best use: Building multi-agent workflows
+- Test status: Untested — documentation-based assessment only.
+
+## Mem0
+- ID: mem0
+- Category: AI and ML / Agent memory
+- Type: Library
+- Source: https://github.com/mem0ai/mem0
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Memory layer for AI agents that stores and recalls context across conversations and sessions.
+- Best use: Giving agents persistent memory
+- Test status: Untested — documentation-based assessment only.
+
+## Ollama
+- ID: ollama
+- Category: AI and ML / Local LLM deployment
+- Type: Tool
+- Source: https://ollama.com
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with local tool access
+- Description: Tool to run large language models locally, with a simple API. Code is on GitHub under ollama/ollama, verified via the GitHub API on 2026-12-06.
+- Best use: Running LLMs locally without a cloud API
+- Test status: Untested — documentation-based assessment only.
+
+## Milvus
+- ID: milvus
+- Category: AI and ML / Vector database
+- Type: Tool
+- Source: https://github.com/milvus-io/milvus
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: High-performance cloud-native vector database for scalable similarity search.
+- Best use: Vector search at scale for RAG
+- Test status: Untested — documentation-based assessment only.
+
+## DSPy
+- ID: dspy
+- Category: AI and ML / Prompt programming
+- Type: Framework
+- Source: https://github.com/stanfordnlp/dspy
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Framework for programming language models with structured modules instead of hand-written prompts, with optimisation.
+- Best use: Building reliable LLM pipelines
+- Test status: Untested — documentation-based assessment only.
+
+## Haystack
+- ID: haystack
+- Category: AI and ML / RAG and LLM orchestration
+- Type: Framework
+- Source: https://github.com/deepset-ai/haystack
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Open-source AI orchestration framework for building production LLM applications, including RAG pipelines.
+- Best use: Building RAG and LLM applications
+- Test status: Untested — documentation-based assessment only.
+
+## Pydantic AI
+- ID: pydantic-ai
+- Category: AI and ML / Agent framework
+- Type: Framework
+- Source: https://github.com/pydantic/pydantic-ai
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: Python agent framework from the Pydantic team, with typed agents, tools and model support.
+- Best use: Building typed Python AI agents
+- Test status: Untested — documentation-based assessment only.
+
+## OpenCV
+- ID: opencv
+- Category: AI and ML / Computer vision
+- Type: Library
+- Source: https://github.com/opencv/opencv
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Python or C++
+- Description: Open-source computer vision library for image processing, object detection and video analysis.
+- Best use: Computer vision in images and video
+- Test status: Untested — documentation-based assessment only.
+
+## ESLint
+- ID: eslint
+- Category: Development / Linting
+- Type: Tool
+- Source: https://github.com/eslint/eslint
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Node.js
+- Description: Tool to find and fix problems in JavaScript and TypeScript code, with configurable rules.
+- Best use: Linting JavaScript and TypeScript
+- Test status: Untested — documentation-based assessment only.
+
+## Prettier
+- ID: prettier
+- Category: Development / Code formatting
+- Type: Tool
+- Source: https://github.com/prettier/prettier
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Node.js
+- Description: Opinionated code formatter that rewrites JavaScript, TypeScript, CSS and other files in a consistent style.
+- Best use: Formatting code consistently
+- Test status: Untested — documentation-based assessment only.
+
+## Vitest
+- ID: vitest
+- Category: Development / Testing
+- Type: Framework
+- Source: https://github.com/vitest-dev/vitest
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Node.js
+- Description: Next-generation testing framework powered by Vite, for fast unit and integration tests in JavaScript.
+- Best use: Fast JavaScript and TypeScript testing
+- Test status: Untested — documentation-based assessment only.
+
+## FastAPI
+- ID: fastapi
+- Category: Development / Backend, APIs
+- Type: Framework
+- Source: https://github.com/fastapi/fastapi
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Python
+- Description: High-performance Python web framework for building APIs quickly, with automatic docs and type checking.
+- Best use: Building fast Python APIs
+- Test status: Untested — documentation-based assessment only.
+
+## Tailwind CSS
+- ID: tailwindcss
+- Category: Development / Frontend, CSS
+- Type: Framework
+- Source: https://github.com/tailwindlabs/tailwindcss
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any agent with Node.js or CSS tooling
+- Description: Utility-first CSS framework for rapidly building custom interfaces without writing much CSS.
+- Best use: Styling websites with utility classes
+- Test status: Untested — documentation-based assessment only.
+
+## Prisma
+- ID: prisma
+- Category: Development / Backend, databases
+- Type: Library
+- Source: https://github.com/prisma/prisma
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Any agent with Node.js
+- Description: TypeScript ORM that lets apps query databases with readable, type-safe code instead of raw SQL.
+- Best use: Type-safe database access in TypeScript
+- Test status: Untested — documentation-based assessment only.
+
+## MCP Toolbox for Databases
+- ID: mcp-toolbox
+- Category: MCP / Databases, MCP
+- Type: MCP server
+- Source: https://github.com/googleapis/mcp-toolbox
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: Claude Code, Codex, Gemini CLI, Google Antigravity, MCP clients
+- Description: Open-source MCP server from Google that connects agents to databases such as Postgres, MySQL, BigQuery and Spanner. Formerly genai-toolbox.
+- Best use: Giving agents safe, structured database access
+- Test status: Untested — documentation-based assessment only.
+

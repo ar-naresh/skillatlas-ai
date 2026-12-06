@@ -1,0 +1,18 @@
+{
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "category": "DevOps",
+  "subcategory": "Uptime monitoring",
+  "type": "Tool",
+  "source": "https://github.com/louislam/uptime-kuma",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Self-hosted monitoring tool that checks whether websites and services are up, with notifications.",
+  "compatibility": "Any agent with API access",
+  "best_use": "Self-hosted uptime monitoring",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

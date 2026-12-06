@@ -1,0 +1,18 @@
+{
+  "id": "zapier-mcp",
+  "name": "Zapier MCP",
+  "category": "Business",
+  "subcategory": "Workflow automation",
+  "type": "MCP server",
+  "source": "https://zapier.com/mcp",
+  "license": "Proprietary",
+  "maintenance": "Active",
+  "description": "Connects agents to Zapier and, through it, 10,000+ apps. Building Zaps from agents is in open beta; plan billing applies.",
+  "compatibility": "Claude, ChatGPT, Cursor, Codex",
+  "best_use": "Cross-app automation without wiring APIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

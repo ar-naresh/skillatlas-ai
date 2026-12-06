@@ -1,0 +1,70 @@
+[
+  {
+    "name": "AI and ML",
+    "count": 20
+  },
+  {
+    "name": "Audio",
+    "count": 3
+  },
+  {
+    "name": "Browser",
+    "count": 10
+  },
+  {
+    "name": "Business",
+    "count": 9
+  },
+  {
+    "name": "Computer-use",
+    "count": 10
+  },
+  {
+    "name": "Data and Science",
+    "count": 6
+  },
+  {
+    "name": "Design",
+    "count": 5
+  },
+  {
+    "name": "DevOps",
+    "count": 12
+  },
+  {
+    "name": "Development",
+    "count": 21
+  },
+  {
+    "name": "Documents",
+    "count": 8
+  },
+  {
+    "name": "Image",
+    "count": 8
+  },
+  {
+    "name": "Image and Video",
+    "count": 1
+  },
+  {
+    "name": "Image, Video and Audio",
+    "count": 1
+  },
+  {
+    "name": "MCP",
+    "count": 3
+  },
+  {
+    "name": "Productivity",
+    "count": 5
+  },
+  {
+    "name": "Video",
+    "count": 9
+  },
+  {
+    "name": "Video and Audio",
+    "count": 1
+  }
+]

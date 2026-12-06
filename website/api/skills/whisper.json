@@ -1,0 +1,18 @@
+{
+  "id": "whisper",
+  "name": "OpenAI Whisper",
+  "category": "Audio",
+  "subcategory": "Speech-to-text",
+  "type": "Library",
+  "source": "https://github.com/openai/whisper",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Speech recognition model that transcribes audio in many languages.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Transcribing audio and video",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

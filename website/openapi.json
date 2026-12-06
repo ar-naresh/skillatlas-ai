@@ -1,0 +1,35 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SkillAtlas AI API (static)",
+    "version": "1.0.0",
+    "description": "Static pre-generated files. These are not dynamic endpoints on the static host. /api/skills, /api/search and /api/resolve are documented here and implemented by the local MCP server and the in-browser finder."
+  },
+  "paths": {
+    "/skills.json": {
+      "get": {
+        "summary": "Full catalogue"
+      }
+    },
+    "/api/skills": {
+      "get": {
+        "summary": "List skills (static equivalent: /skills.json)"
+      }
+    },
+    "/api/search": {
+      "get": {
+        "summary": "Search skills (static equivalent: client-side search over /skills.json)"
+      }
+    },
+    "/api/resolve": {
+      "get": {
+        "summary": "Resolve project requirements (static equivalent: in-browser AI Skill Finder)"
+      }
+    },
+    "/api/skills/{id}": {
+      "get": {
+        "summary": "One skill (static equivalent: /skills/{id} via skills.json)"
+      }
+    }
+  }
+}

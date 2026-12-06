@@ -1,0 +1,18 @@
+{
+  "id": "vitest",
+  "name": "Vitest",
+  "category": "Development",
+  "subcategory": "Testing",
+  "type": "Framework",
+  "source": "https://github.com/vitest-dev/vitest",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Next-generation testing framework powered by Vite, for fast unit and integration tests in JavaScript.",
+  "compatibility": "Any agent with Node.js",
+  "best_use": "Fast JavaScript and TypeScript testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

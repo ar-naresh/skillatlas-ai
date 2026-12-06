@@ -1,0 +1,18 @@
+{
+  "id": "vllm",
+  "name": "vLLM",
+  "category": "AI and ML",
+  "subcategory": "LLM serving",
+  "type": "Library",
+  "source": "https://github.com/vllm-project/vllm",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "High-throughput, memory-efficient inference and serving engine for large language models.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Serving LLMs fast at scale",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

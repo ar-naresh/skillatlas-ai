@@ -1,0 +1,18 @@
+{
+  "id": "upscayl",
+  "name": "Upscayl",
+  "category": "Image",
+  "subcategory": "Image upscaling",
+  "type": "Tool",
+  "source": "https://github.com/upscayl/upscayl",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Free open-source AI image upscaler for Linux, macOS and Windows, running locally.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Upscaling low-resolution images locally",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
