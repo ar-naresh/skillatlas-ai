@@ -1,0 +1,18 @@
+{
+  "id": "omniparser",
+  "name": "OmniParser (+ OmniTool)",
+  "category": "Computer-use",
+  "subcategory": "Screen understanding",
+  "type": "Library",
+  "source": "https://github.com/microsoft/OmniParser",
+  "license": "CC-BY-4.0 / MIT models",
+  "maintenance": "Active",
+  "description": "Parses screenshots into structured UI elements so agents can understand screens.",
+  "compatibility": "Any agent with vision models",
+  "best_use": "Grounding screen understanding for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

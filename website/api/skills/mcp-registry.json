@@ -1,0 +1,18 @@
+{
+  "id": "mcp-registry",
+  "name": "Official MCP Registry",
+  "category": "MCP",
+  "subcategory": "Registry and discovery",
+  "type": "API / Registry",
+  "source": "https://registry.modelcontextprotocol.io/",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Official registry for discovering MCP servers. Page contents were not fully verified in the 2026-12-06 fetch.",
+  "compatibility": "MCP clients",
+  "best_use": "Discovering MCP servers",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

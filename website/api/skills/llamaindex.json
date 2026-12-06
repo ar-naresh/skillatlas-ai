@@ -1,0 +1,18 @@
+{
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "category": "AI and ML",
+  "subcategory": "RAG and data framework",
+  "type": "Framework",
+  "source": "https://github.com/run-llama/llama_index",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Framework for connecting LLMs to private data with indexing and retrieval.",
+  "compatibility": "Python agents",
+  "best_use": "RAG over private data",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "natron",
+  "name": "Natron",
+  "category": "Video",
+  "subcategory": "Video compositing",
+  "type": "Tool",
+  "source": "https://github.com/NatronGitHub/Natron",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Open-source node-based video compositing software, similar in approach to After Effects compositing.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Node-based compositing and visual effects",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

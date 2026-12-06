@@ -1,0 +1,18 @@
+{
+  "id": "nutjs",
+  "name": "nut.js",
+  "category": "Computer-use",
+  "subcategory": "Desktop automation",
+  "type": "Library",
+  "source": "https://github.com/nut-tree/nut.js",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Cross-platform desktop automation library for mouse, keyboard and screen control. Wayland not supported.",
+  "compatibility": "Node.js agents",
+  "best_use": "Desktop automation on Windows, macOS, Linux (X11)",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "moviepy",
+  "name": "MoviePy",
+  "category": "Video",
+  "subcategory": "Programmatic video editing",
+  "type": "Library",
+  "source": "https://github.com/Zulko/moviepy",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Python library for scripted video editing: cuts, titles, compositing and effects, using FFmpeg underneath.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Scripted video cuts, titles and compositing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

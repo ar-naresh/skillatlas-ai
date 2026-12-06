@@ -1,0 +1,18 @@
+{
+  "id": "mcp-toolbox",
+  "name": "MCP Toolbox for Databases",
+  "category": "MCP",
+  "subcategory": "Databases, MCP",
+  "type": "MCP server",
+  "source": "https://github.com/googleapis/mcp-toolbox",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open-source MCP server from Google that connects agents to databases such as Postgres, MySQL, BigQuery and Spanner. Formerly genai-toolbox.",
+  "compatibility": "Claude Code, Codex, Gemini CLI, Google Antigravity, MCP clients",
+  "best_use": "Giving agents safe, structured database access",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

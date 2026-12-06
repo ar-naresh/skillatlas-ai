@@ -1,0 +1,18 @@
+{
+  "id": "obs-studio",
+  "name": "OBS Studio",
+  "category": "Video",
+  "subcategory": "Recording and live streaming",
+  "type": "Tool",
+  "source": "https://github.com/obsproject/obs-studio",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Free open-source software for live streaming and screen recording, with scenes, sources and filters.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Screen recording and live streaming",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

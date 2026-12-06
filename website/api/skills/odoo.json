@@ -1,0 +1,18 @@
+{
+  "id": "odoo",
+  "name": "Odoo",
+  "category": "Business",
+  "subcategory": "ERP and business apps",
+  "type": "Framework",
+  "source": "https://github.com/odoo/odoo",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Open-source suite of business apps for CRM, sales, accounting, inventory and more.",
+  "compatibility": "Any agent with API access",
+  "best_use": "Business apps from CRM to accounting",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

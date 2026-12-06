@@ -1,0 +1,18 @@
+{
+  "id": "mcp-reference-servers",
+  "name": "MCP Reference Servers",
+  "category": "MCP",
+  "subcategory": "Reference servers",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers",
+  "license": "Apache-2.0 / MIT",
+  "maintenance": "Active",
+  "description": "Reference MCP servers (Filesystem, Fetch, Git, Memory, Sequential Thinking, Time). Reference only, not production-ready.",
+  "compatibility": "MCP clients",
+  "best_use": "Learning MCP and local reference use",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

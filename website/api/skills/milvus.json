@@ -1,0 +1,18 @@
+{
+  "id": "milvus",
+  "name": "Milvus",
+  "category": "AI and ML",
+  "subcategory": "Vector database",
+  "type": "Tool",
+  "source": "https://github.com/milvus-io/milvus",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "High-performance cloud-native vector database for scalable similarity search.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Vector search at scale for RAG",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

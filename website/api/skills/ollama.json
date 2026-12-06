@@ -1,0 +1,18 @@
+{
+  "id": "ollama",
+  "name": "Ollama",
+  "category": "AI and ML",
+  "subcategory": "Local LLM deployment",
+  "type": "Tool",
+  "source": "https://ollama.com",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Tool to run large language models locally, with a simple API. Code is on GitHub under ollama/ollama, verified via the GitHub API on 2026-12-06.",
+  "compatibility": "Any agent with local tool access",
+  "best_use": "Running LLMs locally without a cloud API",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

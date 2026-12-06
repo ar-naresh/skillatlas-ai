@@ -1,0 +1,18 @@
+{
+  "id": "notion-cookbook",
+  "name": "Notion Cookbook skills",
+  "category": "Productivity",
+  "subcategory": "Knowledge and project tracking",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/makenotion/notion-cookbook",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Turns Notion specs into implementation plans and captures notes as Notion wiki pages. Needs Notion API/MCP access.",
+  "compatibility": "Claude Code, Codex, Copilot, Cursor, Gemini CLI",
+  "best_use": "Spec-to-plan traceability in Notion",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

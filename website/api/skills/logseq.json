@@ -1,0 +1,18 @@
+{
+  "id": "logseq",
+  "name": "Logseq",
+  "category": "Productivity",
+  "subcategory": "Knowledge management",
+  "type": "Tool",
+  "source": "https://github.com/logseq/logseq",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Privacy-first open-source platform for knowledge management, notes and collaboration.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Linked notes and personal knowledge bases",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

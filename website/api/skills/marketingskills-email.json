@@ -1,0 +1,18 @@
+{
+  "id": "marketingskills-email",
+  "name": "marketingskills: emails / cold-email",
+  "category": "Business",
+  "subcategory": "Marketing, email",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Email sequences and B2B cold outbound drafting. Drafting only \u2014 does not send email.",
+  "compatibility": "Claude Code, Codex, Cursor, Windsurf",
+  "best_use": "Email sequences and cold outreach drafts",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

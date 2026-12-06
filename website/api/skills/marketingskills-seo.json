@@ -1,0 +1,18 @@
+{
+  "id": "marketingskills-seo",
+  "name": "marketingskills: ai-seo / seo-audit",
+  "category": "Business",
+  "subcategory": "Marketing, SEO and AI search",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "SEO and AI-search visibility skills: technical audit, schema, citations in AI answers.",
+  "compatibility": "Claude Code, Codex, Cursor, Windsurf",
+  "best_use": "SEO audit and AI-search visibility",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

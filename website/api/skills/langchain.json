@@ -1,0 +1,18 @@
+{
+  "id": "langchain",
+  "name": "LangChain",
+  "category": "AI and ML",
+  "subcategory": "LLM framework",
+  "type": "Framework",
+  "source": "https://github.com/langchain-ai/langchain",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Framework for building LLM applications with chains, tools and agents.",
+  "compatibility": "Python and JS agents",
+  "best_use": "Building LLM applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

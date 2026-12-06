@@ -1,0 +1,18 @@
+{
+  "id": "mcp-builder",
+  "name": "mcp-builder \u2014 Anthropic",
+  "category": "Development",
+  "subcategory": "MCP tooling",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Guides building MCP servers that expose tools to AI agents.",
+  "compatibility": "Claude Code",
+  "best_use": "Building MCP servers",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

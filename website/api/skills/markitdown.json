@@ -1,0 +1,18 @@
+{
+  "id": "markitdown",
+  "name": "MarkItDown",
+  "category": "Documents",
+  "subcategory": "Document to Markdown",
+  "type": "Library",
+  "source": "https://github.com/microsoft/markitdown",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Microsoft Python tool that converts office documents, PDFs and other files to Markdown for LLM use.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Turning documents into clean Markdown for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

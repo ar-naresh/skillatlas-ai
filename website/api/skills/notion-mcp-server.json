@@ -1,0 +1,18 @@
+{
+  "id": "notion-mcp-server",
+  "name": "Notion MCP Server",
+  "category": "Productivity",
+  "subcategory": "Knowledge and project tracking",
+  "type": "MCP server",
+  "source": "https://github.com/makenotion/notion-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Official Notion MCP server that lets agents search and work with Notion pages and databases.",
+  "compatibility": "Claude Code, Codex, Copilot, Cursor, Gemini CLI, MCP clients",
+  "best_use": "Agent access to Notion workspaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

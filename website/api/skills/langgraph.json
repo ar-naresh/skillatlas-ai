@@ -1,0 +1,18 @@
+{
+  "id": "langgraph",
+  "name": "LangGraph",
+  "category": "AI and ML",
+  "subcategory": "Multi-agent orchestration",
+  "type": "Framework",
+  "source": "https://github.com/langchain-ai/langgraph",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Graph-based framework for stateful, durable multi-agent workflows.",
+  "compatibility": "Python and JS agents",
+  "best_use": "Multi-agent orchestration",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
