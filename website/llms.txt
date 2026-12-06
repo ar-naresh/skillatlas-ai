@@ -6,8 +6,8 @@ SkillAtlas AI is an AI-native capability discovery platform. Humans and AI agent
 
 ## Catalogue
 
-- Total published skills in this initial catalogue: 368
-- Researched resources: 940 (2026-12-06)
+- Total published skills in this initial catalogue: 410
+- Researched resources: 1061 (2026-12-06)
 - Test status: Untested — documentation-based assessment only. No stars, scores, downloads or test results are claimed unless a source is cited.
 - Compatibility: agent-agnostic — proprietary agents (Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, VS Code) and open-source agents/models (LangChain, LlamaIndex, CrewAI, Microsoft AutoGen, OpenHands, AutoGPT, MetaGPT, Ollama, llama.cpp, vLLM). Check each skill's compatibility field; never assume support. See /agents.json and /agent-guide.md for the full list and integration routes (MCP, native SKILL.md, plain API/JSON).
 - Categories: AI and ML, Audio, Browser, Business, Computer-use, Data and Science, Design, DevOps, Development, Documents, Image, Image and Video, Image, Video and Audio, MCP, Productivity, Security, Testing, Video, Video and Audio

@@ -4416,3 +4416,507 @@
 - Best use: Multi-provider desktop AI workspace
 - Test status: Untested — documentation-based assessment only.
 
+## Trilium Notes
+- ID: trilium-notes
+- Category: Productivity / Note-taking
+- Type: Tool
+- Source: https://github.com/TriliumNext/Trilium
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Hierarchical personal knowledge base with notes, scripting and sync in a local-first desktop and web app.
+- Best use: Personal knowledge base
+- Test status: Untested — documentation-based assessment only.
+
+## AppFlowy
+- ID: appflowy
+- Category: Productivity / Note-taking
+- Type: Tool
+- Source: https://github.com/AppFlowy-IO/AppFlowy
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Open-source Notion alternative with docs, boards, databases and wikis in a local-first Flutter and Rust app.
+- Best use: Notion alternative workspace
+- Test status: Untested — documentation-based assessment only.
+
+## SiYuan
+- ID: siyuan
+- Category: Productivity / Note-taking
+- Type: Tool
+- Source: https://github.com/siyuan-note/siyuan
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Block-based privacy-first personal knowledge manager with backlinks, daily notes and an HTTP API.
+- Best use: Block-based note-taking
+- Test status: Untested — documentation-based assessment only.
+
+## Outline
+- ID: outline
+- Category: Productivity / Wikis and Docs
+- Type: Tool
+- Source: https://github.com/outline/outline
+- License: BSL-1.1
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Team wiki with realtime Markdown editing, collections and permissions for shared company knowledge.
+- Best use: Team wiki
+- Test status: Untested — documentation-based assessment only.
+
+## Vikunja
+- ID: vikunja
+- Category: Productivity / Task Management
+- Type: Tool
+- Source: https://github.com/go-vikunja/vikunja
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: To-do and project app with lists, Kanban, Gantt and tables plus CalDAV sync and a built-in MCP server.
+- Best use: Personal and team tasks
+- Test status: Untested — documentation-based assessment only.
+
+## Super Productivity
+- ID: super-productivity
+- Category: Productivity / Task Management
+- Type: Tool
+- Source: https://github.com/super-productivity/super-productivity
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Local-first task manager with time tracking, Pomodoro and timeboxing that syncs with Jira, GitHub and GitLab.
+- Best use: Daily task and time management
+- Test status: Untested — documentation-based assessment only.
+
+## Taskwarrior
+- ID: taskwarrior
+- Category: Productivity / Task Management
+- Type: Tool
+- Source: https://github.com/GothenburgBitFactory/taskwarrior
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Command-line task manager with filters, custom reports and hooks for scripted personal workflows.
+- Best use: CLI task management
+- Test status: Untested — documentation-based assessment only.
+
+## Thunderbird
+- ID: thunderbird
+- Category: Productivity / Email
+- Type: Tool
+- Source: https://github.com/thunderbird/thunderbird-desktop
+- License: MPL-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Free email, calendar and contacts app with IMAP, POP and Exchange support plus OpenPGP and S-MIME encryption.
+- Best use: Desktop email and calendar
+- Test status: Untested — documentation-based assessment only.
+
+## SnappyMail
+- ID: snappymail
+- Category: Productivity / Email
+- Type: Tool
+- Source: https://github.com/the-djmaze/snappymail
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Lightweight self-hosted webmail client for any IMAP and SMTP server with no database required.
+- Best use: Self-hosted webmail
+- Test status: Untested — documentation-based assessment only.
+
+## Zettlr
+- ID: zettlr
+- Category: Productivity / Note-taking
+- Type: Tool
+- Source: https://github.com/Zettlr/Zettlr
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Markdown editor for academic writing with Zettelkasten linking, citations and Pandoc export.
+- Best use: Academic Markdown writing
+- Test status: Untested — documentation-based assessment only.
+
+## Docmost
+- ID: docmost
+- Category: Productivity / Wikis and Docs
+- Type: Tool
+- Source: https://github.com/docmost/docmost
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Collaborative wiki and documentation software with spaces, realtime editing, comments and page history.
+- Best use: Team documentation wiki
+- Test status: Untested — documentation-based assessment only.
+
+## TiddlyWiki
+- ID: tiddlywiki
+- Category: Productivity / Wikis and Docs
+- Type: Tool
+- Source: https://github.com/TiddlyWiki/TiddlyWiki5
+- License: BSD-3-Clause
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Non-linear personal web notebook stored in a single HTML file that runs in a browser or under Node.js.
+- Best use: Personal non-linear notebook
+- Test status: Untested — documentation-based assessment only.
+
+## Plane
+- ID: plane
+- Category: Business / Project Management
+- Type: Tool
+- Source: https://github.com/makeplane/plane
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Open-source issue tracker and project manager with cycles, modules and boards as a Jira and Linear alternative.
+- Best use: Agile issue tracking
+- Test status: Untested — documentation-based assessment only.
+
+## OpenProject
+- ID: openproject
+- Category: Business / Project Management
+- Type: Tool
+- Source: https://github.com/opf/openproject
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Project management platform with Gantt charts, agile boards and time and cost tracking for teams.
+- Best use: Team project planning
+- Test status: Untested — documentation-based assessment only.
+
+## Twenty
+- ID: twenty
+- Category: Business / CRM
+- Type: Tool
+- Source: https://github.com/twentyhq/twenty
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Modern open-source CRM with contacts, companies, deals and workflows built on TypeScript and PostgreSQL.
+- Best use: Startup CRM
+- Test status: Untested — documentation-based assessment only.
+
+## EspoCRM
+- ID: espocrm
+- Category: Business / CRM
+- Type: Tool
+- Source: https://github.com/espocrm/espocrm
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: PHP CRM for leads, contacts, accounts and opportunities with a REST API and extension system.
+- Best use: Small business CRM
+- Test status: Untested — documentation-based assessment only.
+
+## Invoice Ninja
+- ID: invoice-ninja
+- Category: Business / Accounting and Invoicing
+- Type: Tool
+- Source: https://github.com/invoiceninja/invoiceninja
+- License: Elastic-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Invoicing, quotes, expenses and time tracking app for freelancers and small businesses with a REST API.
+- Best use: Freelancer invoicing
+- Test status: Untested — documentation-based assessment only.
+
+## Firefly III
+- ID: firefly-iii
+- Category: Business / Finance
+- Type: Tool
+- Source: https://github.com/firefly-iii/firefly-iii
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Self-hosted personal finance manager with double-entry bookkeeping, budgets and a REST API.
+- Best use: Personal finance tracking
+- Test status: Untested — documentation-based assessment only.
+
+## Actual Budget
+- ID: actual-budget
+- Category: Business / Finance
+- Type: Tool
+- Source: https://github.com/actualbudget/actual
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Local-first envelope budgeting app with bank sync, scheduled transactions and a sync server.
+- Best use: Envelope budgeting
+- Test status: Untested — documentation-based assessment only.
+
+## Mautic
+- ID: mautic
+- Category: Business / Marketing Automation
+- Type: Tool
+- Source: https://github.com/mautic/mautic
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Open-source marketing automation platform for contacts, segments, campaigns and email.
+- Best use: Email marketing automation
+- Test status: Untested — documentation-based assessment only.
+
+## Matomo
+- ID: matomo
+- Category: Business / Analytics
+- Type: Tool
+- Source: https://github.com/matomo-org/matomo
+- License: GPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Privacy-first web analytics platform that keeps visitor data on your own server as a Google Analytics alternative.
+- Best use: Self-hosted web analytics
+- Test status: Untested — documentation-based assessment only.
+
+## Dolibarr
+- ID: dolibarr
+- Category: Business / ERP and CRM
+- Type: Tool
+- Source: https://github.com/Dolibarr/dolibarr
+- License: GPL-3.0-or-later
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Modular ERP and CRM covering customers, quotes, invoices, stock, accounting, projects and HR.
+- Best use: Small business ERP
+- Test status: Untested — documentation-based assessment only.
+
+## Ghostfolio
+- ID: ghostfolio
+- Category: Business / Finance
+- Type: Tool
+- Source: https://github.com/ghostfolio/ghostfolio
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Self-hosted wealth management app tracking stocks, ETFs, crypto, dividends and portfolio allocation.
+- Best use: Investment portfolio tracking
+- Test status: Untested — documentation-based assessment only.
+
+## CiviCRM
+- ID: civicrm
+- Category: Business / CRM
+- Type: Tool
+- Source: https://github.com/civicrm/civicrm-core
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Constituent relationship management platform for nonprofits with contacts, contributions, events and memberships.
+- Best use: Nonprofit constituent management
+- Test status: Untested — documentation-based assessment only.
+
+## Umami
+- ID: umami
+- Category: Business / Analytics
+- Type: Tool
+- Source: https://github.com/umami-software/umami
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Privacy-focused web analytics with a simple dashboard and an MCP endpoint for querying traffic data.
+- Best use: Privacy-friendly analytics
+- Test status: Untested — documentation-based assessment only.
+
+## Kaneo
+- ID: kaneo
+- Category: Business / Project Management
+- Type: Tool
+- Source: https://github.com/usekaneo/kaneo
+- License: MIT
+- Maintenance: Active
+- Compatibility: Any MCP client
+- Description: Lightweight project management platform with Kanban boards, Gantt charts, backlogs and an MCP interface.
+- Best use: Lightweight Kanban projects
+- Test status: Untested — documentation-based assessment only.
+
+## Beancount.io
+- ID: beancount-io
+- Category: Business / Accounting
+- Type: Tool
+- Source: https://github.com/bex-co/beancount-io
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex
+- Description: Plain-text double-entry ledger app with reports and a CLI built on Beancount and Fava.
+- Best use: Plain-text accounting
+- Test status: Untested — documentation-based assessment only.
+
+## Stirling PDF
+- ID: stirling-pdf
+- Category: Documents / PDF Tools
+- Type: Tool
+- Source: https://github.com/Stirling-Tools/Stirling-PDF
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Web app with more than 50 PDF tools for merging, splitting, converting, signing and OCR with a REST API.
+- Best use: Everyday PDF tasks
+- Test status: Untested — documentation-based assessment only.
+
+## pdf-lib
+- ID: pdf-lib
+- Category: Documents / PDF Tools
+- Type: Library
+- Source: https://github.com/Hopding/pdf-lib
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: JavaScript library to create and modify PDF documents in the browser and Node.js.
+- Best use: Programmatic PDF editing in JS
+- Test status: Untested — documentation-based assessment only.
+
+## PyMuPDF
+- ID: pymupdf
+- Category: Documents / PDF Tools
+- Type: Library
+- Source: https://github.com/pymupdf/PyMuPDF
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Python PDF and document engine for extraction, rendering and layout-aware Markdown for RAG workflows.
+- Best use: PDF extraction and RAG prep
+- Test status: Untested — documentation-based assessment only.
+
+## Slidev
+- ID: slidev
+- Category: Documents / Presentations
+- Type: Framework
+- Source: https://github.com/slidevjs/slidev
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Developer presentation framework that turns Markdown into slides with Vue 3 and exports PDF, PPTX and PNG.
+- Best use: Developer slide decks
+- Test status: Untested — documentation-based assessment only.
+
+## ONLYOFFICE Docs
+- ID: onlyoffice-docs
+- Category: Documents / Office Suites
+- Type: Tool
+- Source: https://github.com/ONLYOFFICE/DocumentServer
+- License: AGPL-3.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Collaborative online office suite with editors for text, spreadsheets, presentations, forms and PDF.
+- Best use: Collaborative office editing
+- Test status: Untested — documentation-based assessment only.
+
+## Etherpad
+- ID: etherpad
+- Category: Documents / Collaborative Editing
+- Type: Tool
+- Source: https://github.com/ether/etherpad
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Realtime collaborative text editor with authorship colours, revision history and a plugin system.
+- Best use: Realtime shared writing
+- Test status: Untested — documentation-based assessment only.
+
+## PDF.js
+- ID: pdf-js
+- Category: Documents / PDF Tools
+- Type: Library
+- Source: https://github.com/mozilla/pdf.js
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Mozilla JavaScript library that renders and parses PDF documents in the browser.
+- Best use: In-browser PDF viewing
+- Test status: Untested — documentation-based assessment only.
+
+## OCRmyPDF
+- ID: ocrmypdf
+- Category: Documents / PDF Tools
+- Type: Tool
+- Source: https://github.com/ocrmypdf/OCRmyPDF
+- License: MPL-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Command-line tool that adds a searchable OCR text layer to scanned PDFs with PDF/A output.
+- Best use: OCR for scanned PDFs
+- Test status: Untested — documentation-based assessment only.
+
+## Apache PDFBox
+- ID: pdfbox
+- Category: Documents / PDF Tools
+- Type: Library
+- Source: https://github.com/apache/pdfbox
+- License: Apache-2.0
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Apache Java library for creating, rendering, splitting, merging and extracting text from PDF files.
+- Best use: Java PDF processing
+- Test status: Untested — documentation-based assessment only.
+
+## WeasyPrint
+- ID: weasyprint
+- Category: Documents / PDF Tools
+- Type: Library
+- Source: https://github.com/Kozea/WeasyPrint
+- License: BSD-3-Clause
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Python visual rendering engine that turns HTML and CSS into paginated PDF documents.
+- Best use: HTML to PDF reports
+- Test status: Untested — documentation-based assessment only.
+
+## Lucide
+- ID: lucide
+- Category: Design / Icons
+- Type: Library
+- Source: https://github.com/lucide-icons/lucide
+- License: ISC
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Open-source SVG icon library with packages for React, Vue, Svelte, Angular and other frameworks.
+- Best use: UI icon sets
+- Test status: Untested — documentation-based assessment only.
+
+## Tabler Icons
+- ID: tabler-icons
+- Category: Design / Icons
+- Type: Library
+- Source: https://github.com/tabler/tabler-icons
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Free SVG icon set of more than 6,500 icons on a 24 by 24 grid with a 2px stroke.
+- Best use: UI icon sets
+- Test status: Untested — documentation-based assessment only.
+
+## Font Awesome
+- ID: font-awesome
+- Category: Design / Icons
+- Type: Library
+- Source: https://github.com/FortAwesome/Font-Awesome
+- License: CC BY 4.0, SIL OFL 1.1, MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Icon toolkit with thousands of free icons, fonts and CSS for web and app interfaces.
+- Best use: Web icon toolkit
+- Test status: Untested — documentation-based assessment only.
+
+## Storybook
+- ID: storybook
+- Category: Design / UI Development
+- Type: Tool
+- Source: https://github.com/storybookjs/storybook
+- License: MIT
+- Maintenance: Active
+- Compatibility: Claude Code, Codex
+- Description: UI component workshop for developing, testing and documenting components in isolation.
+- Best use: Component development
+- Test status: Untested — documentation-based assessment only.
+
+## Bootstrap Icons
+- ID: bootstrap-icons
+- Category: Design / Icons
+- Type: Library
+- Source: https://github.com/twbs/icons
+- License: MIT
+- Maintenance: Active
+- Compatibility: See official source
+- Description: Free MIT icon library of more than 2,000 SVG icons usable with or without Bootstrap.
+- Best use: Bootstrap project icons
+- Test status: Untested — documentation-based assessment only.
+
