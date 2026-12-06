@@ -1,0 +1,18 @@
+{
+  "id": "haystack",
+  "name": "Haystack",
+  "category": "AI and ML",
+  "subcategory": "RAG and LLM orchestration",
+  "type": "Framework",
+  "source": "https://github.com/deepset-ai/haystack",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open-source AI orchestration framework for building production LLM applications, including RAG pipelines.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Building RAG and LLM applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "frontend-ui-engineering",
+  "name": "frontend-ui-engineering \u2014 Addy Osmani",
+  "category": "Development",
+  "subcategory": "Frontend engineering",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Frontend engineering guidance for accessible, performant, production-quality interfaces.",
+  "compatibility": "Claude Code, Cursor, Codex, Copilot, Gemini CLI, Windsurf, OpenCode",
+  "best_use": "Production frontend engineering",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

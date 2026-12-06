@@ -1,0 +1,18 @@
+{
+  "id": "kdenlive",
+  "name": "Kdenlive",
+  "category": "Video",
+  "subcategory": "Video editing",
+  "type": "Tool",
+  "source": "https://github.com/KDE/kdenlive",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Full-featured open-source video editor from the KDE community, with a multi-track timeline, effects and proxies.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Multi-track editing, multicam and colour work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

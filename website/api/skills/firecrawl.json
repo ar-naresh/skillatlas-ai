@@ -1,0 +1,18 @@
+{
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "category": "Browser",
+  "subcategory": "Web scraping for agents",
+  "type": "Tool",
+  "source": "https://github.com/firecrawl/firecrawl",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Web scraping service that turns websites into clean, LLM-ready Markdown for agents. Hosted service has paid tiers.",
+  "compatibility": "Any agent with API access",
+  "best_use": "Scraping websites into agent-ready Markdown",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

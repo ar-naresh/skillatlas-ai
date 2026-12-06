@@ -1,0 +1,18 @@
+{
+  "id": "github-mcp",
+  "name": "GitHub MCP Server",
+  "category": "DevOps",
+  "subcategory": "Git and GitHub, MCP",
+  "type": "MCP server",
+  "source": "https://github.com/github/github-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Official GitHub MCP server for repositories, issues, pull requests and code search.",
+  "compatibility": "MCP clients",
+  "best_use": "Agent access to GitHub",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "joplin",
+  "name": "Joplin",
+  "category": "Productivity",
+  "subcategory": "Notes and knowledge",
+  "type": "Tool",
+  "source": "https://github.com/laurent22/joplin",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Privacy-focused note-taking app with sync, for Windows, macOS, Linux, Android and iOS.",
+  "compatibility": "Any agent with desktop or mobile tool access",
+  "best_use": "Taking and syncing private notes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

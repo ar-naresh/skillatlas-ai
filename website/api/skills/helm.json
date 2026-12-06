@@ -1,0 +1,18 @@
+{
+  "id": "helm",
+  "name": "Helm",
+  "category": "DevOps",
+  "subcategory": "Kubernetes packaging",
+  "type": "Tool",
+  "source": "https://github.com/helm/helm",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "The Kubernetes package manager, for installing and managing applications as charts.",
+  "compatibility": "Any agent with Kubernetes access",
+  "best_use": "Installing and managing Kubernetes apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

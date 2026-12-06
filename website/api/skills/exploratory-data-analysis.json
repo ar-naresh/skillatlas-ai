@@ -1,0 +1,18 @@
+{
+  "id": "exploratory-data-analysis",
+  "name": "exploratory-data-analysis",
+  "category": "Data and Science",
+  "subcategory": "Scientific computing and EDA",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/davila7/claude-code-templates",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "First-pass exploratory analysis of scientific data files, with a Markdown report.",
+  "compatibility": "Claude Code",
+  "best_use": "Understanding an unfamiliar scientific dataset",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

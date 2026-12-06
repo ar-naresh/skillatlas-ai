@@ -1,0 +1,18 @@
+{
+  "id": "figma-mcp",
+  "name": "Figma MCP Server + Figma Skills",
+  "category": "Design",
+  "subcategory": "Design-to-code, Figma",
+  "type": "MCP server + Native Agent Skill",
+  "source": "https://github.com/figma/mcp-server-guide",
+  "license": "Unknown (Figma Terms)",
+  "maintenance": "Active (Beta)",
+  "description": "Gives agents design context from Figma files and writes native Figma content back to the canvas.",
+  "compatibility": "Claude Code, Codex, Cursor, Gemini CLI, VS Code",
+  "best_use": "Turning an existing Figma design into faithful code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

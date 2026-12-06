@@ -1,0 +1,18 @@
+{
+  "id": "kokoro",
+  "name": "Kokoro-82M",
+  "category": "Audio",
+  "subcategory": "Text-to-speech",
+  "type": "Library",
+  "source": "https://github.com/hexgrad/kokoro",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Compact 82M-parameter text-to-speech model with natural voices.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Local text-to-speech",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

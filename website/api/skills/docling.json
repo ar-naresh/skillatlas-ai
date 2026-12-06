@@ -1,0 +1,18 @@
+{
+  "id": "docling",
+  "name": "Docling",
+  "category": "Documents",
+  "subcategory": "Document understanding",
+  "type": "Library",
+  "source": "https://github.com/docling-project/docling",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "IBM tool that prepares documents for generative AI, parsing PDFs and office files into structured content.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Parsing PDFs and documents for RAG and agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

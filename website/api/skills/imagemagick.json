@@ -1,0 +1,18 @@
+{
+  "id": "imagemagick",
+  "name": "ImageMagick",
+  "category": "Image",
+  "subcategory": "Image processing",
+  "type": "Tool",
+  "source": "https://github.com/ImageMagick/ImageMagick",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Free software suite for creating, editing, converting and displaying images from the command line.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Batch image conversion, resizing and editing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

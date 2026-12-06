@@ -1,0 +1,18 @@
+{
+  "id": "i18n-localization",
+  "name": "i18n-localization",
+  "category": "Productivity",
+  "subcategory": "Translation and localization",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Checks translation files for missing keys, placeholders, plural forms and hardcoded strings. Does not translate.",
+  "compatibility": "Claude Code",
+  "best_use": "Pre-release i18n checks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

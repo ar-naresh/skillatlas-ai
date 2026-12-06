@@ -1,0 +1,18 @@
+{
+  "id": "hammerspoon",
+  "name": "Hammerspoon",
+  "category": "Computer-use",
+  "subcategory": "macOS automation",
+  "type": "Tool",
+  "source": "https://github.com/Hammerspoon/hammerspoon",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Powerful macOS desktop automation with Lua, for windows, keys, apps and system events.",
+  "compatibility": "Any agent with Lua and macOS tool access",
+  "best_use": "Automating macOS desktops",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

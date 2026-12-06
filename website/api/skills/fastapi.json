@@ -1,0 +1,18 @@
+{
+  "id": "fastapi",
+  "name": "FastAPI",
+  "category": "Development",
+  "subcategory": "Backend, APIs",
+  "type": "Framework",
+  "source": "https://github.com/fastapi/fastapi",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "High-performance Python web framework for building APIs quickly, with automatic docs and type checking.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Building fast Python APIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

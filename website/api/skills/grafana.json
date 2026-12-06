@@ -1,0 +1,18 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "category": "DevOps",
+  "subcategory": "Observability and dashboards",
+  "type": "Tool",
+  "source": "https://github.com/grafana/grafana",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Open observability and data visualisation platform for metrics, logs and traces, with dashboards and alerts.",
+  "compatibility": "Any agent with API access",
+  "best_use": "Building monitoring dashboards",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

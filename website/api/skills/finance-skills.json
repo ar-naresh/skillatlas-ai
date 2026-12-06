@@ -1,0 +1,18 @@
+{
+  "id": "finance-skills",
+  "name": "finance-skills (incl. month-end-close)",
+  "category": "Business",
+  "subcategory": "Finance",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Finance bundle: DCF, budgets, SaaS metrics and month-end close checklists. Guidance only, not accounting advice.",
+  "compatibility": "Claude Code, Codex, Gemini CLI, OpenClaw, Cursor, others",
+  "best_use": "Month-end close and SaaS metrics",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

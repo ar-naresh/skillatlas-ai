@@ -1,0 +1,18 @@
+{
+  "id": "elevenlabs-mcp",
+  "name": "ElevenLabs MCP Server",
+  "category": "Audio",
+  "subcategory": "Text-to-speech, voice cloning",
+  "type": "MCP server",
+  "source": "https://github.com/elevenlabs/elevenlabs-mcp",
+  "license": "Unknown",
+  "maintenance": "Active (local server deprecated)",
+  "description": "Connects agents to ElevenLabs voices, TTS and STT. Use the hosted MCP server, not the deprecated local one.",
+  "compatibility": "Claude Code, MCP clients",
+  "best_use": "High-quality voices and cloning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

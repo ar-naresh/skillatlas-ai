@@ -1,0 +1,18 @@
+{
+  "id": "frontend-design",
+  "name": "Anthropic frontend-design",
+  "category": "Design",
+  "subcategory": "Frontend design",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Guides an agent to choose a distinctive visual direction before writing UI code.",
+  "compatibility": "Claude Code, Claude.ai",
+  "best_use": "Landing pages with a distinctive hero and typography",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

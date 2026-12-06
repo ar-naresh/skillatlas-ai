@@ -1,0 +1,18 @@
+{
+  "id": "dspy",
+  "name": "DSPy",
+  "category": "AI and ML",
+  "subcategory": "Prompt programming",
+  "type": "Framework",
+  "source": "https://github.com/stanfordnlp/dspy",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Framework for programming language models with structured modules instead of hand-written prompts, with optimisation.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Building reliable LLM pipelines",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

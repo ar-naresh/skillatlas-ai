@@ -1,0 +1,18 @@
+{
+  "id": "ffmpeg",
+  "name": "FFmpeg",
+  "category": "Video and Audio",
+  "subcategory": "Media processing",
+  "type": "Tool",
+  "source": "https://ffmpeg.org",
+  "license": "LGPL",
+  "maintenance": "Active",
+  "description": "Industry-standard command-line tool for converting, cutting and processing audio and video.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Video and audio conversion and editing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

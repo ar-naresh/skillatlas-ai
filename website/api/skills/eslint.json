@@ -1,0 +1,18 @@
+{
+  "id": "eslint",
+  "name": "ESLint",
+  "category": "Development",
+  "subcategory": "Linting",
+  "type": "Tool",
+  "source": "https://github.com/eslint/eslint",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Tool to find and fix problems in JavaScript and TypeScript code, with configurable rules.",
+  "compatibility": "Any agent with Node.js",
+  "best_use": "Linting JavaScript and TypeScript",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

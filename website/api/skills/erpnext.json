@@ -1,0 +1,18 @@
+{
+  "id": "erpnext",
+  "name": "ERPNext",
+  "category": "Business",
+  "subcategory": "ERP",
+  "type": "Framework",
+  "source": "https://github.com/frappe/erpnext",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Free open-source enterprise resource planning system for accounting, inventory, HR and sales.",
+  "compatibility": "Any agent with API access",
+  "best_use": "Running a small business on open-source ERP",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

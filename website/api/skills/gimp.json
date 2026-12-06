@@ -1,0 +1,18 @@
+{
+  "id": "gimp",
+  "name": "GIMP",
+  "category": "Image",
+  "subcategory": "Image editing",
+  "type": "Tool",
+  "source": "https://github.com/GNOME/gimp",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Free open-source image editor for photo retouching, composition and authoring. The GitHub repo is a read-only mirror; development is on GNOME GitLab.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "Photo editing and raster image work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
