@@ -1,0 +1,18 @@
+{
+  "id": "goose",
+  "name": "Goose",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/aaif-goose/goose",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open source AI agent that automates engineering tasks from the terminal or desktop with MCP extensions.",
+  "compatibility": "Anthropic Claude, OpenAI, Google and 15 plus LLM providers",
+  "best_use": "Automating engineering tasks with an agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

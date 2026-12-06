@@ -1,0 +1,18 @@
+{
+  "id": "github-cli",
+  "name": "GitHub CLI",
+  "category": "Development",
+  "subcategory": "Version Control",
+  "type": "Tool",
+  "source": "https://github.com/cli/cli",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "GitHub CLI brings pull requests, issues, releases and Actions to the terminal next to git.",
+  "compatibility": "See official source",
+  "best_use": "Managing GitHub pull requests and issues from the terminal",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

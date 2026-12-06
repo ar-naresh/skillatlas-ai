@@ -1,0 +1,18 @@
+{
+  "id": "gitlab-mcp",
+  "name": "GitLab MCP Server",
+  "category": "Development",
+  "subcategory": "Version Control",
+  "type": "MCP server",
+  "source": "https://github.com/jmrplens/gitlab-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "GitLab MCP Server exposes GitLab REST and GraphQL APIs as tools so agents can manage projects merge requests pipelines and issues.",
+  "compatibility": "Claude, Cursor, VS Code, Codex, Any MCP client",
+  "best_use": "Managing GitLab projects and merge requests",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

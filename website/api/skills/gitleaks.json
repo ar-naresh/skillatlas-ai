@@ -1,0 +1,18 @@
+{
+  "id": "gitleaks",
+  "name": "Gitleaks",
+  "category": "Security",
+  "subcategory": "Secret Scanning",
+  "type": "Tool",
+  "source": "https://github.com/gitleaks/gitleaks",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Gitleaks is a fast scanner that detects passwords, API keys and tokens in git repositories, files and stdin.",
+  "compatibility": "See official source",
+  "best_use": "Blocking committed secrets in git history and CI",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

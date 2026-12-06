@@ -1,0 +1,18 @@
+{
+  "id": "google-adk",
+  "name": "Google Agent Development Kit",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/google/adk-python",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Google framework for building and deploying AI agents with tools, sessions and multi-agent orchestration.",
+  "compatibility": "Google Gemini, Vertex AI, Anthropic, Meta Llama and Mistral via LiteLLM",
+  "best_use": "Building production agents on Google Cloud",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

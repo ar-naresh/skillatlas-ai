@@ -1,0 +1,18 @@
+{
+  "id": "doubt-driven-development",
+  "name": "Doubt-Driven Development",
+  "category": "Development",
+  "subcategory": "Quality Assurance",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Run adversarial fresh-context review of non-trivial decisions using claim extract doubt reconcile and stop steps.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Challenging risky decisions",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

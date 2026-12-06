@@ -1,0 +1,18 @@
+{
+  "id": "filesystem-mcp",
+  "name": "MCP Filesystem Server",
+  "category": "Development",
+  "subcategory": "Filesystems",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Filesystem Server gives agents secure read and write access to explicitly allowed local directories.",
+  "compatibility": "Any MCP client",
+  "best_use": "Controlled local filesystem access for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "geopandas",
+  "name": "GeoPandas",
+  "category": "Data and Science",
+  "subcategory": "Geospatial",
+  "type": "Library",
+  "source": "https://github.com/geopandas/geopandas",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "GeoPandas extends pandas with support for geospatial data and geometric operations.",
+  "compatibility": "See official source",
+  "best_use": "Geospatial data analysis",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hermes-agent",
+  "name": "Hermes Agent",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Open source agentic coding CLI from Nous Research for autonomous software development tasks.",
+  "compatibility": "OpenRouter, OpenAI, Anthropic, Google, DeepSeek, xAI and local models",
+  "best_use": "Autonomous coding with open models",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

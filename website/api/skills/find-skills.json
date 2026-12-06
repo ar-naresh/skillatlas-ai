@@ -1,0 +1,18 @@
+{
+  "id": "find-skills",
+  "name": "Find Skills",
+  "category": "Productivity",
+  "subcategory": "Skill Discovery",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Discover and install specialized agent skills from the open ecosystem when a task needs extended capabilities.",
+  "compatibility": "OpenCode, Claude Code, Codex, Cursor",
+  "best_use": "Finding skills for a task",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

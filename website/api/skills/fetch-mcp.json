@@ -1,0 +1,18 @@
+{
+  "id": "fetch-mcp",
+  "name": "MCP Fetch Server",
+  "category": "Development",
+  "subcategory": "Web",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Fetch Server fetches web content and converts HTML to markdown for LLM consumption.",
+  "compatibility": "Any MCP client",
+  "best_use": "Fetching web pages as markdown for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

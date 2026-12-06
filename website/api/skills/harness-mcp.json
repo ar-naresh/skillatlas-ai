@@ -1,0 +1,18 @@
+{
+  "id": "harness-mcp",
+  "name": "Harness MCP Server",
+  "category": "DevOps",
+  "subcategory": "CI CD",
+  "type": "MCP server",
+  "source": "https://github.com/harness/mcp-server",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Harness MCP Server lets agents work with Harness CI CD pipelines deployments GitOps and platform engineering workflows.",
+  "compatibility": "Any MCP client",
+  "best_use": "CI CD and deployment workflows in Harness",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

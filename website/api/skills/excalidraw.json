@@ -1,0 +1,18 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "category": "Image",
+  "subcategory": "Diagramming",
+  "type": "Tool",
+  "source": "https://github.com/excalidraw/excalidraw",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Excalidraw is an open-source hand-drawn style whiteboard for diagrams and sketches in the browser.",
+  "compatibility": "See official source",
+  "best_use": "Hand-drawn diagrams, wireframes and architecture sketches",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

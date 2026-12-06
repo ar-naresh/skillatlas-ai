@@ -1,0 +1,18 @@
+{
+  "id": "flask",
+  "name": "Flask",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/pallets/flask",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Flask is a lightweight Python micro framework for building web applications.",
+  "compatibility": "See official source",
+  "best_use": "Building small Python web services and APIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

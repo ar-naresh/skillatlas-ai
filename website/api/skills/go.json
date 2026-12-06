@@ -1,0 +1,18 @@
+{
+  "id": "go",
+  "name": "Go",
+  "category": "Development",
+  "subcategory": "Languages",
+  "type": "Tool",
+  "source": "https://github.com/golang/go",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Go is an open source programming language for building simple, reliable and efficient software.",
+  "compatibility": "See official source",
+  "best_use": "Building fast compiled services and CLIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

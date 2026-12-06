@@ -1,0 +1,18 @@
+{
+  "id": "faiss",
+  "name": "FAISS",
+  "category": "AI and ML",
+  "subcategory": "Embeddings and Search",
+  "type": "Library",
+  "source": "https://github.com/facebookresearch/faiss",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "FAISS is a library for efficient similarity search and clustering of dense vectors.",
+  "compatibility": "See official source",
+  "best_use": "Fast nearest-neighbour search",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

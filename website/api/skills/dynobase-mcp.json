@@ -1,0 +1,18 @@
+{
+  "id": "dynobase-mcp",
+  "name": "Dynobase MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://dynobase.dev/dynamodb-mcp-server/",
+  "license": "Unknown",
+  "maintenance": "Unknown",
+  "description": "Dynobase MCP Server lets agents list DynamoDB tables and read schemas and run queries through existing AWS profiles with read-only defaults.",
+  "compatibility": "Any MCP client",
+  "best_use": "Querying DynamoDB tables from an agent",
+  "verified": false,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

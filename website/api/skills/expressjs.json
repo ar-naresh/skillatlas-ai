@@ -1,0 +1,18 @@
+{
+  "id": "expressjs",
+  "name": "Express.js",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/expressjs/express",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Express.js is a fast, unopinionated and minimalist web framework for Node.js.",
+  "compatibility": "See official source",
+  "best_use": "Building Node.js APIs and web servers quickly",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

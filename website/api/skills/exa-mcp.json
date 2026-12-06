@@ -1,0 +1,18 @@
+{
+  "id": "exa-mcp",
+  "name": "Exa MCP Server",
+  "category": "Development",
+  "subcategory": "Search",
+  "type": "MCP server",
+  "source": "https://github.com/exa-labs/exa-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Exa MCP Server gives agents real-time web search and content fetching and multi-step research through the Exa search API.",
+  "compatibility": "Claude Desktop, Cursor, VS Code, Windsurf, Any MCP client",
+  "best_use": "Web search and research for AI agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

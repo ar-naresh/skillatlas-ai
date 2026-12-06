@@ -1,0 +1,18 @@
+{
+  "id": "handbrake",
+  "name": "HandBrake",
+  "category": "Video",
+  "subcategory": "Video transcoding",
+  "type": "Tool",
+  "source": "https://github.com/HandBrake/HandBrake",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "HandBrake is a free open-source video transcoder for Linux, Mac and Windows.",
+  "compatibility": "See official source",
+  "best_use": "Converting video to modern MP4, MKV or WebM formats",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

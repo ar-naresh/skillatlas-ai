@@ -1,0 +1,18 @@
+{
+  "id": "git",
+  "name": "Git",
+  "category": "Development",
+  "subcategory": "Version Control",
+  "type": "Tool",
+  "source": "https://git-scm.com",
+  "license": "GPL-2.0-only",
+  "maintenance": "Active",
+  "description": "Git is a distributed version control system for tracking changes in source code during software development.",
+  "compatibility": "See official source",
+  "best_use": "Version control and collaboration on source code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

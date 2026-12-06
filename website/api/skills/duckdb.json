@@ -1,0 +1,18 @@
+{
+  "id": "duckdb",
+  "name": "DuckDB",
+  "category": "Data and Science",
+  "subcategory": "Data Analysis",
+  "type": "Tool",
+  "source": "https://github.com/duckdb/duckdb",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "DuckDB is an in-process analytical SQL database for querying local and remote data.",
+  "compatibility": "See official source",
+  "best_use": "Analytical SQL on local data",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

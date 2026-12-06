@@ -1,0 +1,18 @@
+{
+  "id": "fralapo-awesome-agent-skills",
+  "name": "Fralapo Awesome Agent Skills",
+  "category": "Design",
+  "subcategory": "Creative Work",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/fralapo/awesome-agent-skills",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Use 74 production-grade skills mined from real corpora for design presentations marketing image video and code work.",
+  "compatibility": "Agent Skills-compatible agents",
+  "best_use": "Creative and marketing agent work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

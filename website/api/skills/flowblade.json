@@ -1,0 +1,18 @@
+{
+  "id": "flowblade",
+  "name": "Flowblade",
+  "category": "Video",
+  "subcategory": "Video editing",
+  "type": "Tool",
+  "source": "https://jliljebl.github.io/flowblade/",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Flowblade is a multitrack non-linear video editor for Linux with effects, transitions and compositing.",
+  "compatibility": "See official source",
+  "best_use": "Multitrack video editing on Linux",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

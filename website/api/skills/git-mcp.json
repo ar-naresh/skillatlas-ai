@@ -1,0 +1,18 @@
+{
+  "id": "git-mcp",
+  "name": "MCP Git Server",
+  "category": "Development",
+  "subcategory": "Version Control",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Git Server lets agents read search and manipulate local Git repositories through MCP tools.",
+  "compatibility": "Any MCP client",
+  "best_use": "Local Git repository operations for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

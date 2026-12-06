@@ -1,0 +1,18 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "category": "DevOps",
+  "subcategory": "Containers",
+  "type": "Tool",
+  "source": "https://github.com/moby/moby",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Docker Engine is a container runtime that packages applications and their dependencies into portable containers.",
+  "compatibility": "See official source",
+  "best_use": "Containerising and running applications consistently",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

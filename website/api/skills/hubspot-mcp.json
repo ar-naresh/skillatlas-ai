@@ -1,0 +1,18 @@
+{
+  "id": "hubspot-mcp",
+  "name": "HubSpot MCP Server",
+  "category": "Business",
+  "subcategory": "CRM",
+  "type": "MCP server",
+  "source": "https://github.com/shinzo-labs/hubspot-mcp",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "HubSpot MCP Server gives agents a standard interface to access and manage HubSpot CRM contacts companies deals and quotes.",
+  "compatibility": "Any MCP client",
+  "best_use": "Querying and managing HubSpot CRM data",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
