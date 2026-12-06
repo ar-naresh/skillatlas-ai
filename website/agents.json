@@ -1,0 +1,15 @@
+{
+  "agents": [
+    "Claude Code",
+    "OpenAI Codex",
+    "Antigravity",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot",
+    "OpenCode",
+    "Muse",
+    "Windsurf",
+    "VS Code"
+  ],
+  "note": "Compatibility is as documented in each skill source; verify per-skill before use."
+}
