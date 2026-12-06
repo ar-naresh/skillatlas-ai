@@ -1,0 +1,18 @@
+{
+  "id": "code-review-and-quality",
+  "name": "code-review-and-quality \u2014 Addy Osmani",
+  "category": "Development",
+  "subcategory": "Code review",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Structured code review guidance focused on correctness, security and maintainability.",
+  "compatibility": "Claude Code, Cursor, Codex, Copilot, Gemini CLI",
+  "best_use": "Reviewing pull requests and code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

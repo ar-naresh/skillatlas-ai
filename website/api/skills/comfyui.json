@@ -1,0 +1,18 @@
+{
+  "id": "comfyui",
+  "name": "ComfyUI",
+  "category": "Image",
+  "subcategory": "Image generation and editing",
+  "type": "Framework",
+  "source": "https://github.com/Comfy-Org/ComfyUI",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Node-based interface for generating and editing images with diffusion models.",
+  "compatibility": "Any agent with local tool access",
+  "best_use": "Local image generation workflows",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

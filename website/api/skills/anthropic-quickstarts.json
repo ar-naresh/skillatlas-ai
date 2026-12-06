@@ -1,0 +1,18 @@
+{
+  "id": "anthropic-quickstarts",
+  "name": "Anthropic Quickstarts incl. computer-use-demo",
+  "category": "Computer-use",
+  "subcategory": "Computer-use demo",
+  "type": "Framework",
+  "source": "https://github.com/anthropics/anthropic-quickstarts",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Collection of starter projects from Anthropic, including the computer-use demo that controls a desktop through screenshots, mouse and keyboard.",
+  "compatibility": "Claude Code, Claude.ai",
+  "best_use": "Learning and testing computer-use agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

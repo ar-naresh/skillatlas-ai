@@ -1,0 +1,18 @@
+{
+  "id": "browser-use",
+  "name": "Browser-Use",
+  "category": "Browser",
+  "subcategory": "Browser automation, computer-use",
+  "type": "Framework",
+  "source": "https://github.com/browser-use/browser-use",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Framework that lets AI agents control a browser to complete web tasks.",
+  "compatibility": "Claude Code, Codex, Hermes, OpenClaw",
+  "best_use": "Agent-driven browser tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

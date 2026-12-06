@@ -1,0 +1,18 @@
+{
+  "id": "doc-coauthoring",
+  "name": "doc-coauthoring \u2014 Anthropic",
+  "category": "Documents",
+  "subcategory": "Content and research writing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Co-authors specs, proposals and decision docs in three stages, with a fresh-reader check.",
+  "compatibility": "Claude.ai, Claude Code",
+  "best_use": "Co-authoring specs and proposals",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

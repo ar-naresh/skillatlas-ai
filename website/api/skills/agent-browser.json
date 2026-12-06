@@ -1,0 +1,18 @@
+{
+  "id": "agent-browser",
+  "name": "agent-browser \u2014 Vercel",
+  "category": "Development",
+  "subcategory": "Browser automation",
+  "type": "Tool + Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-browser",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "A fast browser automation CLI with a thin agent skill, for scripted browser tasks.",
+  "compatibility": "Claude Code",
+  "best_use": "Scripted browser automation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

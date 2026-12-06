@@ -1,0 +1,18 @@
+{
+  "id": "crewai",
+  "name": "CrewAI",
+  "category": "AI and ML",
+  "subcategory": "Multi-agent orchestration",
+  "type": "Framework",
+  "source": "https://github.com/crewAIInc/crewAI",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Framework for role-based multi-agent crews, with its own skills collection.",
+  "compatibility": "Python agents",
+  "best_use": "Role-based agent teams",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

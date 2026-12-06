@@ -1,0 +1,18 @@
+{
+  "id": "debugging-and-error-recovery",
+  "name": "debugging-and-error-recovery \u2014 Addy Osmani",
+  "category": "Development",
+  "subcategory": "Debugging",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Systematic debugging and error-recovery workflow for production issues.",
+  "compatibility": "Claude Code, Cursor, Codex, Copilot, Gemini CLI",
+  "best_use": "Diagnosing bugs and failures",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

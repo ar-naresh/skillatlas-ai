@@ -1,0 +1,18 @@
+{
+  "id": "autohotkey",
+  "name": "AutoHotkey",
+  "category": "Computer-use",
+  "subcategory": "Windows automation",
+  "type": "Tool",
+  "source": "https://github.com/AutoHotkey/AutoHotkey",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Macro-creation and automation scripting utility for Windows, for hotkeys, mouse and keyboard control.",
+  "compatibility": "Any agent with Windows tool access",
+  "best_use": "Automating Windows with hotkeys and scripts",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

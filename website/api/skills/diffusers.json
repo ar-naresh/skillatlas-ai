@@ -1,0 +1,18 @@
+{
+  "id": "diffusers",
+  "name": "Hugging Face Diffusers",
+  "category": "Image",
+  "subcategory": "Image and video generation",
+  "type": "Library",
+  "source": "https://github.com/huggingface/diffusers",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Library for state-of-the-art diffusion models for image, video and audio generation in PyTorch.",
+  "compatibility": "Any agent with Python",
+  "best_use": "Running diffusion models for image and video generation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

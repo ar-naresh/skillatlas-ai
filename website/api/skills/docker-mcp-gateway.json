@@ -1,0 +1,18 @@
+{
+  "id": "docker-mcp-gateway",
+  "name": "Docker MCP Gateway / MCP Catalog",
+  "category": "DevOps",
+  "subcategory": "Docker and containers, MCP gateway",
+  "type": "Tool",
+  "source": "https://github.com/docker/mcp-gateway",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Runs MCP servers in containers and catalogues them for editors and agents.",
+  "compatibility": "VS Code, Cursor, Claude Desktop",
+  "best_use": "Running MCP servers safely in Docker",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

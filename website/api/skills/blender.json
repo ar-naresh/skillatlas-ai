@@ -1,0 +1,18 @@
+{
+  "id": "blender",
+  "name": "Blender",
+  "category": "Video",
+  "subcategory": "3D animation and video",
+  "type": "Tool",
+  "source": "https://github.com/blender/blender",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Free open-source 3D creation suite for modelling, rigging, animation, rendering, compositing and video editing. The GitHub repo is a mirror; development is on projects.blender.org.",
+  "compatibility": "Any agent with desktop tool access",
+  "best_use": "3D animation, modelling and rendered video",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

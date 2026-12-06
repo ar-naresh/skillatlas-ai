@@ -1,0 +1,18 @@
+{
+  "id": "comfy-mcp",
+  "name": "Comfy MCP",
+  "category": "Image and Video",
+  "subcategory": "MCP bridge",
+  "type": "MCP server",
+  "source": "https://github.com/Comfy-Org/comfy-mcp",
+  "license": "Unknown",
+  "maintenance": "Active (Beta)",
+  "description": "Exposes ComfyUI workflows to AI agents through MCP.",
+  "compatibility": "Claude Code, Claude Desktop, Cursor, Codex",
+  "best_use": "Agent-driven ComfyUI image generation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

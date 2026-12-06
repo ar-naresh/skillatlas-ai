@@ -1,0 +1,18 @@
+{
+  "id": "api-and-interface-design",
+  "name": "api-and-interface-design \u2014 Addy Osmani",
+  "category": "Development",
+  "subcategory": "Backend, API design",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "API and interface design guidance for clean, consistent, versioned APIs.",
+  "compatibility": "Claude Code, Cursor, Codex, Copilot, Gemini CLI",
+  "best_use": "Designing REST and GraphQL APIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

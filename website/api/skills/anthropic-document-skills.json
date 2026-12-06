@@ -1,0 +1,18 @@
+{
+  "id": "anthropic-document-skills",
+  "name": "Anthropic Document Skills (docx, pdf, pptx, xlsx)",
+  "category": "Documents",
+  "subcategory": "Document creation and editing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Creates, reads and edits Word, PDF, PowerPoint and Excel files with bundled scripts.",
+  "compatibility": "Claude Code, Claude.ai",
+  "best_use": "Real Office and PDF documents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

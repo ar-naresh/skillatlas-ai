@@ -1,0 +1,18 @@
+{
+  "id": "crawl4ai",
+  "name": "Crawl4AI",
+  "category": "Browser",
+  "subcategory": "Web scraping and crawling",
+  "type": "Library",
+  "source": "https://github.com/unclecode/crawl4ai",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "LLM-friendly web crawler that extracts clean Markdown from websites.",
+  "compatibility": "Claude Code, Cursor, Codex",
+  "best_use": "Web scraping for RAG and research",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

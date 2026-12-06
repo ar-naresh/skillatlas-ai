@@ -1,0 +1,18 @@
+{
+  "id": "data-analysis-scientia",
+  "name": "data-analysis (executive / BI dashboards)",
+  "category": "Data and Science",
+  "subcategory": "BI and dashboards",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/scientiacapital/skills",
+  "license": "Unknown",
+  "maintenance": "Unknown",
+  "description": "Executive-grade data analysis for VC and C-suite presentations with Plotly and Streamlit. Licence and maintenance unverified \u2014 use with caveats.",
+  "compatibility": "Unknown",
+  "best_use": "Investor-ready analysis and dashboards",
+  "verified": false,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

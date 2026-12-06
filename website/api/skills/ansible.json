@@ -1,0 +1,18 @@
+{
+  "id": "ansible",
+  "name": "Ansible",
+  "category": "DevOps",
+  "subcategory": "IT automation",
+  "type": "Tool",
+  "source": "https://github.com/ansible/ansible",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Simple IT automation platform for deploying applications and configuring systems over SSH.",
+  "compatibility": "Any agent with CLI access",
+  "best_use": "Server configuration and application deployment",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

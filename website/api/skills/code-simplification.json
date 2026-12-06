@@ -1,0 +1,18 @@
+{
+  "id": "code-simplification",
+  "name": "code-simplification \u2014 Addy Osmani",
+  "category": "Development",
+  "subcategory": "Refactoring",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Simplifies code without changing behaviour, removing unnecessary complexity.",
+  "compatibility": "Claude Code, Cursor, Codex, Copilot, Gemini CLI",
+  "best_use": "Refactoring and cleanup",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

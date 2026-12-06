@@ -1,0 +1,18 @@
+{
+  "id": "agentskills-standard",
+  "name": "Agent Skills \u2014 Open Standard",
+  "category": "AI and ML",
+  "subcategory": "Agent Skills, standard",
+  "type": "Native Agent Skill (specification)",
+  "source": "https://github.com/agentskills/agentskills",
+  "license": "Apache-2.0 / CC-BY-4.0",
+  "maintenance": "Active",
+  "description": "The open SKILL.md specification that defines how agent skills are packaged and discovered.",
+  "compatibility": "All Agent Skills agents",
+  "best_use": "Understanding and authoring skills",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

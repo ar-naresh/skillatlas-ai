@@ -1,0 +1,18 @@
+{
+  "id": "desktop-commander",
+  "name": "Desktop Commander MCP",
+  "category": "Computer-use",
+  "subcategory": "Terminal and filesystem",
+  "type": "MCP server",
+  "source": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Gives Claude Desktop terminal and filesystem access on the user's own computer.",
+  "compatibility": "Claude Desktop",
+  "best_use": "Local file and terminal tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

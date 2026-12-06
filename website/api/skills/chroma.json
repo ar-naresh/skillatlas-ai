@@ -1,0 +1,18 @@
+{
+  "id": "chroma",
+  "name": "Chroma",
+  "category": "AI and ML",
+  "subcategory": "Vector database",
+  "type": "Tool",
+  "source": "https://github.com/chroma-core/chroma",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open-source vector database for embeddings and retrieval.",
+  "compatibility": "Python and JS agents",
+  "best_use": "Vector search for RAG",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

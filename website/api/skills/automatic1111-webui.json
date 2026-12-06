@@ -1,0 +1,18 @@
+{
+  "id": "automatic1111-webui",
+  "name": "AUTOMATIC1111 Stable Diffusion WebUI",
+  "category": "Image",
+  "subcategory": "Image generation",
+  "type": "Tool",
+  "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Popular web interface for Stable Diffusion image generation.",
+  "compatibility": "Any agent with local tool access",
+  "best_use": "Local Stable Diffusion image generation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

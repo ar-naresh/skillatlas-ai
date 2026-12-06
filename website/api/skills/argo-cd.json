@@ -1,0 +1,18 @@
+{
+  "id": "argo-cd",
+  "name": "Argo CD",
+  "category": "DevOps",
+  "subcategory": "Continuous deployment",
+  "type": "Tool",
+  "source": "https://github.com/argoproj/argo-cd",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Declarative continuous deployment for Kubernetes, syncing cluster state from Git repositories.",
+  "compatibility": "Any agent with Kubernetes access",
+  "best_use": "GitOps deployment to Kubernetes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
