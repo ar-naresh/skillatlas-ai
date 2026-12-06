@@ -1,0 +1,18 @@
+{
+  "id": "letta-code",
+  "name": "Letta Code",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/letta-ai/letta-code",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Terminal coding agent from Letta with persistent memory and a stateful agentic loop.",
+  "compatibility": "See official source",
+  "best_use": "Coding with a memory-enabled agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

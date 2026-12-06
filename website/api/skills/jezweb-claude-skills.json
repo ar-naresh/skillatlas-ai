@@ -1,0 +1,18 @@
+{
+  "id": "jezweb-claude-skills",
+  "name": "Jezweb Claude Skills",
+  "category": "Development",
+  "subcategory": "Developer Tools",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/jezweb/claude-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Use project health release documentation UX audit and git workflow skills for solo developers and small teams.",
+  "compatibility": "Claude Code, Cursor",
+  "best_use": "Managing releases docs and UX audits",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

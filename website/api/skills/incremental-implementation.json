@@ -1,0 +1,18 @@
+{
+  "id": "incremental-implementation",
+  "name": "Incremental Implementation",
+  "category": "Development",
+  "subcategory": "Implementation",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/incremental-implementation",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Implement thin vertical slices with testing verification and commit after each slice.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Building features incrementally",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

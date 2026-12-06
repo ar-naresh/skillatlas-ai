@@ -1,0 +1,18 @@
+{
+  "id": "lightgbm",
+  "name": "LightGBM",
+  "category": "AI and ML",
+  "subcategory": "Machine Learning",
+  "type": "Library",
+  "source": "https://github.com/lightgbm-org/LightGBM",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "LightGBM is a gradient boosting framework for fast and efficient machine learning on large datasets.",
+  "compatibility": "See official source",
+  "best_use": "Fast gradient boosting",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

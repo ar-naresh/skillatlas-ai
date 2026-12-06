@@ -1,0 +1,18 @@
+{
+  "id": "lighthouse",
+  "name": "Lighthouse",
+  "category": "Browser",
+  "subcategory": "Accessibility",
+  "type": "Tool",
+  "source": "https://github.com/GoogleChrome/lighthouse",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Lighthouse is Google's open-source auditing tool for performance, accessibility, SEO and best practices in Chrome.",
+  "compatibility": "See official source",
+  "best_use": "Quick accessibility and performance audits of web pages",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

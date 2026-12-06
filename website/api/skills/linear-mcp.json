@@ -1,0 +1,18 @@
+{
+  "id": "linear-mcp",
+  "name": "Linear MCP Server",
+  "category": "Business",
+  "subcategory": "Project Management",
+  "type": "MCP server",
+  "source": "https://linear.app/docs/mcp",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Linear MCP Server is Linear hosted remote server that lets agents find create and update Linear issues projects and comments.",
+  "compatibility": "Claude Code, Cursor, VS Code, Any MCP client",
+  "best_use": "Managing Linear issues and projects",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

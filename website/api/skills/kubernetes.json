@@ -1,0 +1,18 @@
+{
+  "id": "kubernetes",
+  "name": "Kubernetes",
+  "category": "DevOps",
+  "subcategory": "Containers",
+  "type": "Tool",
+  "source": "https://github.com/kubernetes/kubernetes",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Kubernetes is a container orchestration platform that deploys, scales and manages containerised applications across clusters.",
+  "compatibility": "See official source",
+  "best_use": "Orchestrating containers at production scale",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

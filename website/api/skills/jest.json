@@ -1,0 +1,18 @@
+{
+  "id": "jest",
+  "name": "Jest",
+  "category": "Testing",
+  "subcategory": "Unit Testing",
+  "type": "Framework",
+  "source": "https://github.com/jestjs/jest",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Jest is a JavaScript testing framework with assertions, mocking and snapshot testing for JavaScript and TypeScript projects.",
+  "compatibility": "See official source",
+  "best_use": "Unit and snapshot testing JavaScript and TypeScript code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

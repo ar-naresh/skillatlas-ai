@@ -1,0 +1,18 @@
+{
+  "id": "k6",
+  "name": "k6",
+  "category": "Testing",
+  "subcategory": "Load Testing",
+  "type": "Tool",
+  "source": "https://github.com/grafana/k6",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "k6 is a load testing tool that runs JavaScript test scripts with virtual users against HTTP, WebSocket and gRPC targets.",
+  "compatibility": "See official source",
+  "best_use": "Load and performance testing APIs and web services",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

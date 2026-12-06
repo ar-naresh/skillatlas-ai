@@ -1,0 +1,18 @@
+{
+  "id": "lm-evaluation-harness",
+  "name": "lm-evaluation-harness",
+  "category": "AI and ML",
+  "subcategory": "Evaluation",
+  "type": "Framework",
+  "source": "https://github.com/EleutherAI/lm-evaluation-harness",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "lm-evaluation-harness is a framework for evaluating language models on standard benchmarks.",
+  "compatibility": "See official source",
+  "best_use": "Benchmarking language models",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

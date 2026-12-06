@@ -1,0 +1,18 @@
+{
+  "id": "krita",
+  "name": "Krita",
+  "category": "Image",
+  "subcategory": "Digital painting",
+  "type": "Tool",
+  "source": "https://invent.kde.org/graphics/krita",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Krita is a free open-source digital painting program for illustrators, concept artists and comic creators.",
+  "compatibility": "See official source",
+  "best_use": "Digital painting, illustration and frame-by-frame animation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

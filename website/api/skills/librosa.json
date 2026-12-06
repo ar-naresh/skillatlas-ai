@@ -1,0 +1,18 @@
+{
+  "id": "librosa",
+  "name": "librosa",
+  "category": "Audio",
+  "subcategory": "Audio analysis",
+  "type": "Library",
+  "source": "https://github.com/librosa/librosa",
+  "license": "ISC",
+  "maintenance": "Active",
+  "description": "librosa is a Python library for audio and music signal processing and music information retrieval.",
+  "compatibility": "See official source",
+  "best_use": "Audio feature extraction and music analysis in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

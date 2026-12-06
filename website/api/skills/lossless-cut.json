@@ -1,0 +1,18 @@
+{
+  "id": "lossless-cut",
+  "name": "LosslessCut",
+  "category": "Video",
+  "subcategory": "Video editing",
+  "type": "Tool",
+  "source": "https://github.com/mifi/lossless-cut",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "LosslessCut trims, splits and joins video and audio without re-encoding using FFmpeg.",
+  "compatibility": "See official source",
+  "best_use": "Fast lossless trimming of large recordings",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

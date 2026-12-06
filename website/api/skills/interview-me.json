@@ -1,0 +1,18 @@
+{
+  "id": "interview-me",
+  "name": "Interview Me",
+  "category": "Development",
+  "subcategory": "Requirements",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Interview the user one question at a time to extract real requirements until confidence is high.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Clarifying vague requirements",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

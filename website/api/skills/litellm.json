@@ -1,0 +1,18 @@
+{
+  "id": "litellm",
+  "name": "LiteLLM",
+  "category": "AI and ML",
+  "subcategory": "LLM Frameworks",
+  "type": "Library",
+  "source": "https://github.com/BerriAI/litellm",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "LiteLLM is a library for calling many LLM providers through a unified OpenAI-compatible interface.",
+  "compatibility": "LangChain, LlamaIndex, Anthropic, Mistral, Ollama-based local agents, any OpenAI SDK client",
+  "best_use": "Unified access to LLM providers",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

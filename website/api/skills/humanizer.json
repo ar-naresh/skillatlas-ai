@@ -1,0 +1,18 @@
+{
+  "id": "humanizer",
+  "name": "Humanizer",
+  "category": "Documents",
+  "subcategory": "Writing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/blader/humanizer",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Remove signs of AI-generated writing from text using Wikipedia Signs of AI writing patterns without changing meaning.",
+  "compatibility": "Claude Code, Codex, Claude.ai, Claude Desktop, Pi",
+  "best_use": "Making AI-written prose sound human",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

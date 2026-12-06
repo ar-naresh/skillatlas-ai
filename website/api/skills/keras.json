@@ -1,0 +1,18 @@
+{
+  "id": "keras",
+  "name": "Keras",
+  "category": "AI and ML",
+  "subcategory": "Deep Learning",
+  "type": "Framework",
+  "source": "https://github.com/keras-team/keras",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Keras is a high-level deep learning API that runs on JAX, TensorFlow or PyTorch backends.",
+  "compatibility": "See official source",
+  "best_use": "Multi-backend deep learning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

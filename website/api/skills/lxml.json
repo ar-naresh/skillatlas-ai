@@ -1,0 +1,18 @@
+{
+  "id": "lxml",
+  "name": "lxml",
+  "category": "Browser",
+  "subcategory": "Web scraping",
+  "type": "Library",
+  "source": "https://github.com/lxml/lxml",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "lxml is a fast Python binding to libxml2 and libxslt for XML and HTML parsing, XPath and XSLT.",
+  "compatibility": "See official source",
+  "best_use": "Fast XPath and CSS parsing in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

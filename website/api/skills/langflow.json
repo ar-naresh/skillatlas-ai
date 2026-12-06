@@ -1,0 +1,18 @@
+{
+  "id": "langflow",
+  "name": "Langflow",
+  "category": "AI and ML",
+  "subcategory": "Visual Agent Builders",
+  "type": "Tool",
+  "source": "https://github.com/langflow-ai/langflow",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Visual builder for creating AI agents and workflows by dragging and connecting components.",
+  "compatibility": "OpenAI, Anthropic and Ollama via LangChain components",
+  "best_use": "Building agents visually without code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

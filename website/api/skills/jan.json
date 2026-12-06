@@ -1,0 +1,18 @@
+{
+  "id": "jan",
+  "name": "Jan",
+  "category": "AI and ML",
+  "subcategory": "Local LLM Runtimes",
+  "type": "Tool",
+  "source": "https://github.com/janhq/jan",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open source desktop application for running large language models locally with an OpenAI-compatible server.",
+  "compatibility": "Llama, Gemma, Qwen, GPT-oss, OpenAI, Anthropic, Mistral and Groq",
+  "best_use": "Running local models on the desktop",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "llama-cpp",
+  "name": "llama.cpp",
+  "category": "AI and ML",
+  "subcategory": "Local LLM Runtimes",
+  "type": "Library",
+  "source": "https://github.com/ggml-org/llama.cpp",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "High performance C and C++ inference engine for running large language models locally on CPU and GPU.",
+  "compatibility": "LLaMA, Llama 2, Llama 3, Gemma and GGUF models from Hugging Face",
+  "best_use": "Running LLMs locally with low latency",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

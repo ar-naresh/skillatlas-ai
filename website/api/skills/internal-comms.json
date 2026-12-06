@@ -1,0 +1,18 @@
+{
+  "id": "internal-comms",
+  "name": "Internal Communications",
+  "category": "Business",
+  "subcategory": "Communications",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Draft clear internal communications for teams following consistent structure tone and audience guidance.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Writing internal team communications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

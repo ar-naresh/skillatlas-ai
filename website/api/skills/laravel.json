@@ -1,0 +1,18 @@
+{
+  "id": "laravel",
+  "name": "Laravel",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/laravel/framework",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Laravel is a PHP web application framework with expressive and elegant syntax.",
+  "compatibility": "See official source",
+  "best_use": "Building full-featured PHP web applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

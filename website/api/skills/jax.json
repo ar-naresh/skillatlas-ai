@@ -1,0 +1,18 @@
+{
+  "id": "jax",
+  "name": "JAX",
+  "category": "AI and ML",
+  "subcategory": "Deep Learning",
+  "type": "Library",
+  "source": "https://github.com/jax-ml/jax",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "JAX is a library for accelerated numerical computing and machine learning with composable transformations.",
+  "compatibility": "See official source",
+  "best_use": "Accelerated numerical computing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

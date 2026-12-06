@@ -1,0 +1,18 @@
+{
+  "id": "lmms",
+  "name": "LMMS",
+  "category": "Audio",
+  "subcategory": "Digital audio workstation",
+  "type": "Tool",
+  "source": "https://github.com/LMMS/lmms",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "LMMS is a cross-platform open-source digital audio workstation for composing, arranging and mixing music.",
+  "compatibility": "See official source",
+  "best_use": "Beat making and MIDI music composition",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

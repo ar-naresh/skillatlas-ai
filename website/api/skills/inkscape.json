@@ -1,0 +1,18 @@
+{
+  "id": "inkscape",
+  "name": "Inkscape",
+  "category": "Image",
+  "subcategory": "Vector graphics",
+  "type": "Tool",
+  "source": "https://gitlab.com/inkscape/inkscape",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Inkscape is a free open-source vector graphics editor using SVG as its native format.",
+  "compatibility": "See official source",
+  "best_use": "SVG illustration, logos and print graphics",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

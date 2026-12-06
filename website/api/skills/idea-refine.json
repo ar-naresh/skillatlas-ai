@@ -1,0 +1,18 @@
+{
+  "id": "idea-refine",
+  "name": "Idea Refine",
+  "category": "Business",
+  "subcategory": "Product Ideation",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Turn vague ideas into concrete proposals through structured divergent and convergent thinking.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Refining product ideas",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

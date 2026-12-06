@@ -1,0 +1,18 @@
+{
+  "id": "llama-factory",
+  "name": "LLaMA Factory",
+  "category": "AI and ML",
+  "subcategory": "Fine-tuning",
+  "type": "Framework",
+  "source": "https://github.com/hiyouga/LlamaFactory",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "LLaMA Factory is a framework for fine-tuning large language models across many training methods.",
+  "compatibility": "See official source",
+  "best_use": "LLM fine-tuning with many methods",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

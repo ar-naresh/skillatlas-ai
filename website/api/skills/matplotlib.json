@@ -1,0 +1,18 @@
+{
+  "id": "matplotlib",
+  "name": "Matplotlib",
+  "category": "Data and Science",
+  "subcategory": "Visualisation",
+  "type": "Library",
+  "source": "https://github.com/matplotlib/matplotlib",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Matplotlib is a library for creating static, animated and interactive visualisations in Python.",
+  "compatibility": "See official source",
+  "best_use": "Static and interactive plots",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

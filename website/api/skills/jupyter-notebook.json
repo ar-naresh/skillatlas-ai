@@ -1,0 +1,18 @@
+{
+  "id": "jupyter-notebook",
+  "name": "Jupyter Notebook",
+  "category": "Data and Science",
+  "subcategory": "Notebooks",
+  "type": "Tool",
+  "source": "https://github.com/jupyter/notebook",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Jupyter Notebook is a web-based environment for creating and sharing interactive computational notebooks.",
+  "compatibility": "See official source",
+  "best_use": "Interactive computational notebooks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
