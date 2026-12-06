@@ -1,0 +1,18 @@
+{
+  "id": "bootstrap-icons",
+  "name": "Bootstrap Icons",
+  "category": "Design",
+  "subcategory": "Icons",
+  "type": "Library",
+  "source": "https://github.com/twbs/icons",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Free MIT icon library of more than 2,000 SVG icons usable with or without Bootstrap.",
+  "compatibility": "See official source",
+  "best_use": "Bootstrap project icons",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

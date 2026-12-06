@@ -1,0 +1,18 @@
+{
+  "id": "plane",
+  "name": "Plane",
+  "category": "Business",
+  "subcategory": "Project Management",
+  "type": "Tool",
+  "source": "https://github.com/makeplane/plane",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Open-source issue tracker and project manager with cycles, modules and boards as a Jira and Linear alternative.",
+  "compatibility": "See official source",
+  "best_use": "Agile issue tracking",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

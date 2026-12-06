@@ -1,0 +1,18 @@
+{
+  "id": "umami",
+  "name": "Umami",
+  "category": "Business",
+  "subcategory": "Analytics",
+  "type": "Tool",
+  "source": "https://github.com/umami-software/umami",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Privacy-focused web analytics with a simple dashboard and an MCP endpoint for querying traffic data.",
+  "compatibility": "Any MCP client",
+  "best_use": "Privacy-friendly analytics",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

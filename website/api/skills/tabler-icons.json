@@ -1,0 +1,18 @@
+{
+  "id": "tabler-icons",
+  "name": "Tabler Icons",
+  "category": "Design",
+  "subcategory": "Icons",
+  "type": "Library",
+  "source": "https://github.com/tabler/tabler-icons",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Free SVG icon set of more than 6,500 icons on a 24 by 24 grid with a 2px stroke.",
+  "compatibility": "See official source",
+  "best_use": "UI icon sets",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pdf-lib",
+  "name": "pdf-lib",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Library",
+  "source": "https://github.com/Hopding/pdf-lib",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "JavaScript library to create and modify PDF documents in the browser and Node.js.",
+  "compatibility": "See official source",
+  "best_use": "Programmatic PDF editing in JS",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

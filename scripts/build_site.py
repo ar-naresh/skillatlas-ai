@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT/"data"/"skills.csv"
 OUT = ROOT/"website"
 OUT.mkdir(parents=True, exist_ok=True)
-RESEARCHED = 940
+RESEARCHED = 1061
 rows = list(csv.DictReader(open(DATA), delimiter='|'))
 for r in rows:
     r['verified'] = r['maintenance'] not in ('Unknown',)

@@ -1,0 +1,18 @@
+{
+  "id": "kaneo",
+  "name": "Kaneo",
+  "category": "Business",
+  "subcategory": "Project Management",
+  "type": "Tool",
+  "source": "https://github.com/usekaneo/kaneo",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Lightweight project management platform with Kanban boards, Gantt charts, backlogs and an MCP interface.",
+  "compatibility": "Any MCP client",
+  "best_use": "Lightweight Kanban projects",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

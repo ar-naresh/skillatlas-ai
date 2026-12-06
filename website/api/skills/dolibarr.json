@@ -1,0 +1,18 @@
+{
+  "id": "dolibarr",
+  "name": "Dolibarr",
+  "category": "Business",
+  "subcategory": "ERP and CRM",
+  "type": "Tool",
+  "source": "https://github.com/Dolibarr/dolibarr",
+  "license": "GPL-3.0-or-later",
+  "maintenance": "Active",
+  "description": "Modular ERP and CRM covering customers, quotes, invoices, stock, accounting, projects and HR.",
+  "compatibility": "Any MCP client",
+  "best_use": "Small business ERP",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

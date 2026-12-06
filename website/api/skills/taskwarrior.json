@@ -1,0 +1,18 @@
+{
+  "id": "taskwarrior",
+  "name": "Taskwarrior",
+  "category": "Productivity",
+  "subcategory": "Task Management",
+  "type": "Tool",
+  "source": "https://github.com/GothenburgBitFactory/taskwarrior",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Command-line task manager with filters, custom reports and hooks for scripted personal workflows.",
+  "compatibility": "See official source",
+  "best_use": "CLI task management",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

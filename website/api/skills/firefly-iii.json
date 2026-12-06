@@ -1,0 +1,18 @@
+{
+  "id": "firefly-iii",
+  "name": "Firefly III",
+  "category": "Business",
+  "subcategory": "Finance",
+  "type": "Tool",
+  "source": "https://github.com/firefly-iii/firefly-iii",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Self-hosted personal finance manager with double-entry bookkeeping, budgets and a REST API.",
+  "compatibility": "See official source",
+  "best_use": "Personal finance tracking",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

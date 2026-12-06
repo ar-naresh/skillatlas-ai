@@ -1,0 +1,18 @@
+{
+  "id": "ocrmypdf",
+  "name": "OCRmyPDF",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Tool",
+  "source": "https://github.com/ocrmypdf/OCRmyPDF",
+  "license": "MPL-2.0",
+  "maintenance": "Active",
+  "description": "Command-line tool that adds a searchable OCR text layer to scanned PDFs with PDF/A output.",
+  "compatibility": "See official source",
+  "best_use": "OCR for scanned PDFs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

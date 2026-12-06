@@ -1,0 +1,18 @@
+{
+  "id": "vikunja",
+  "name": "Vikunja",
+  "category": "Productivity",
+  "subcategory": "Task Management",
+  "type": "Tool",
+  "source": "https://github.com/go-vikunja/vikunja",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "To-do and project app with lists, Kanban, Gantt and tables plus CalDAV sync and a built-in MCP server.",
+  "compatibility": "Any MCP client",
+  "best_use": "Personal and team tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

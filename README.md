@@ -3,7 +3,7 @@
 SkillAtlas AI is an AI-native capability discovery platform for humans and AI agents. Discover verified AI agent skills, MCP servers, tools, frameworks, libraries and APIs — and give an AI agent the machine-readable catalogue so it can choose the right capability for a project.
 
 **Live site:** GitHub Pages — https://ar-naresh.github.io/skillatlas-ai/ (verify after Pages is enabled; see Deployment below)
-**Current catalogue:** 368 published entries, from 940 researched resources (2026-12-06)
+**Current catalogue:** 410 published entries, from 1,061 researched resources (2026-12-06)
 **Categories:** 19 · **Native Agent Skills:** 82 · **MCP entries:** 55
 **Test status:** Untested — documentation-based assessment only. No stars, scores, downloads or test results are claimed.
 
@@ -47,7 +47,7 @@ cd website && python3 -m http.server 8000
 - No hands-on tests were run for any entry. All quality notes are documentation-based.
 - No GitHub stars, download counts, scores or reviews are presented as verified.
 - The Muse web-artifact builder was unavailable in this environment (`failed to spawn web artifact builder: subagent bootstrap is no longer authorized`), so the site was hand-authored as static files and deployed via GitHub Pages instead. See `docs/deployment.md`.
-- Catalogue target: 300–500 published entries is met (368). Researched resources are 940 of the 1,000+ target — 60 short. All entries are documentation-based / Untested; no hands-on tests run. See `research/RESEARCH_LOG.md`.
+- Catalogue target: 300–500 published entries is met (410) and 1,000+ researched resources is met (1,061). All entries are documentation-based / Untested; no hands-on tests run. See `research/RESEARCH_LOG.md`.
 
 ## License
 

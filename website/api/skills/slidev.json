@@ -1,0 +1,18 @@
+{
+  "id": "slidev",
+  "name": "Slidev",
+  "category": "Documents",
+  "subcategory": "Presentations",
+  "type": "Framework",
+  "source": "https://github.com/slidevjs/slidev",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Developer presentation framework that turns Markdown into slides with Vue 3 and exports PDF, PPTX and PNG.",
+  "compatibility": "See official source",
+  "best_use": "Developer slide decks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

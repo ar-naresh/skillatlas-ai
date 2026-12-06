@@ -1,0 +1,18 @@
+{
+  "id": "outline",
+  "name": "Outline",
+  "category": "Productivity",
+  "subcategory": "Wikis and Docs",
+  "type": "Tool",
+  "source": "https://github.com/outline/outline",
+  "license": "BSL-1.1",
+  "maintenance": "Active",
+  "description": "Team wiki with realtime Markdown editing, collections and permissions for shared company knowledge.",
+  "compatibility": "Any MCP client",
+  "best_use": "Team wiki",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "openproject",
+  "name": "OpenProject",
+  "category": "Business",
+  "subcategory": "Project Management",
+  "type": "Tool",
+  "source": "https://github.com/opf/openproject",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Project management platform with Gantt charts, agile boards and time and cost tracking for teams.",
+  "compatibility": "See official source",
+  "best_use": "Team project planning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "espocrm",
+  "name": "EspoCRM",
+  "category": "Business",
+  "subcategory": "CRM",
+  "type": "Tool",
+  "source": "https://github.com/espocrm/espocrm",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "PHP CRM for leads, contacts, accounts and opportunities with a REST API and extension system.",
+  "compatibility": "See official source",
+  "best_use": "Small business CRM",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "invoice-ninja",
+  "name": "Invoice Ninja",
+  "category": "Business",
+  "subcategory": "Accounting and Invoicing",
+  "type": "Tool",
+  "source": "https://github.com/invoiceninja/invoiceninja",
+  "license": "Elastic-2.0",
+  "maintenance": "Active",
+  "description": "Invoicing, quotes, expenses and time tracking app for freelancers and small businesses with a REST API.",
+  "compatibility": "See official source",
+  "best_use": "Freelancer invoicing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

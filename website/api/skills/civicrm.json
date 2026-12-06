@@ -1,0 +1,18 @@
+{
+  "id": "civicrm",
+  "name": "CiviCRM",
+  "category": "Business",
+  "subcategory": "CRM",
+  "type": "Tool",
+  "source": "https://github.com/civicrm/civicrm-core",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Constituent relationship management platform for nonprofits with contacts, contributions, events and memberships.",
+  "compatibility": "See official source",
+  "best_use": "Nonprofit constituent management",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

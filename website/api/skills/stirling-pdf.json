@@ -1,0 +1,18 @@
+{
+  "id": "stirling-pdf",
+  "name": "Stirling PDF",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Tool",
+  "source": "https://github.com/Stirling-Tools/Stirling-PDF",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Web app with more than 50 PDF tools for merging, splitting, converting, signing and OCR with a REST API.",
+  "compatibility": "See official source",
+  "best_use": "Everyday PDF tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

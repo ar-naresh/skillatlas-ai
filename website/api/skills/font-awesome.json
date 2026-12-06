@@ -1,0 +1,18 @@
+{
+  "id": "font-awesome",
+  "name": "Font Awesome",
+  "category": "Design",
+  "subcategory": "Icons",
+  "type": "Library",
+  "source": "https://github.com/FortAwesome/Font-Awesome",
+  "license": "CC BY 4.0, SIL OFL 1.1, MIT",
+  "maintenance": "Active",
+  "description": "Icon toolkit with thousands of free icons, fonts and CSS for web and app interfaces.",
+  "compatibility": "See official source",
+  "best_use": "Web icon toolkit",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "matomo",
+  "name": "Matomo",
+  "category": "Business",
+  "subcategory": "Analytics",
+  "type": "Tool",
+  "source": "https://github.com/matomo-org/matomo",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Privacy-first web analytics platform that keeps visitor data on your own server as a Google Analytics alternative.",
+  "compatibility": "See official source",
+  "best_use": "Self-hosted web analytics",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

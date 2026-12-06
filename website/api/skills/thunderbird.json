@@ -1,0 +1,18 @@
+{
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "category": "Productivity",
+  "subcategory": "Email",
+  "type": "Tool",
+  "source": "https://github.com/thunderbird/thunderbird-desktop",
+  "license": "MPL-2.0",
+  "maintenance": "Active",
+  "description": "Free email, calendar and contacts app with IMAP, POP and Exchange support plus OpenPGP and S-MIME encryption.",
+  "compatibility": "See official source",
+  "best_use": "Desktop email and calendar",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

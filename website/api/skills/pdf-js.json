@@ -1,0 +1,18 @@
+{
+  "id": "pdf-js",
+  "name": "PDF.js",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Library",
+  "source": "https://github.com/mozilla/pdf.js",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Mozilla JavaScript library that renders and parses PDF documents in the browser.",
+  "compatibility": "See official source",
+  "best_use": "In-browser PDF viewing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

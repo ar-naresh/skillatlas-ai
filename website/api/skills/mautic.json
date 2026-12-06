@@ -1,0 +1,18 @@
+{
+  "id": "mautic",
+  "name": "Mautic",
+  "category": "Business",
+  "subcategory": "Marketing Automation",
+  "type": "Tool",
+  "source": "https://github.com/mautic/mautic",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Open-source marketing automation platform for contacts, segments, campaigns and email.",
+  "compatibility": "See official source",
+  "best_use": "Email marketing automation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

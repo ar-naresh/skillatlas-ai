@@ -1,0 +1,18 @@
+{
+  "id": "snappymail",
+  "name": "SnappyMail",
+  "category": "Productivity",
+  "subcategory": "Email",
+  "type": "Tool",
+  "source": "https://github.com/the-djmaze/snappymail",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Lightweight self-hosted webmail client for any IMAP and SMTP server with no database required.",
+  "compatibility": "See official source",
+  "best_use": "Self-hosted webmail",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

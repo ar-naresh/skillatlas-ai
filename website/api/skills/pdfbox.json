@@ -1,0 +1,18 @@
+{
+  "id": "pdfbox",
+  "name": "Apache PDFBox",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Library",
+  "source": "https://github.com/apache/pdfbox",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Apache Java library for creating, rendering, splitting, merging and extracting text from PDF files.",
+  "compatibility": "See official source",
+  "best_use": "Java PDF processing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

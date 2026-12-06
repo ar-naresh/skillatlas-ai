@@ -1,0 +1,18 @@
+{
+  "id": "appflowy",
+  "name": "AppFlowy",
+  "category": "Productivity",
+  "subcategory": "Note-taking",
+  "type": "Tool",
+  "source": "https://github.com/AppFlowy-IO/AppFlowy",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Open-source Notion alternative with docs, boards, databases and wikis in a local-first Flutter and Rust app.",
+  "compatibility": "See official source",
+  "best_use": "Notion alternative workspace",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

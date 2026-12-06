@@ -1,0 +1,18 @@
+{
+  "id": "docmost",
+  "name": "Docmost",
+  "category": "Productivity",
+  "subcategory": "Wikis and Docs",
+  "type": "Tool",
+  "source": "https://github.com/docmost/docmost",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Collaborative wiki and documentation software with spaces, realtime editing, comments and page history.",
+  "compatibility": "Any MCP client",
+  "best_use": "Team documentation wiki",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

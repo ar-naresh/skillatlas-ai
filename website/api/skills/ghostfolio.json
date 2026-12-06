@@ -1,0 +1,18 @@
+{
+  "id": "ghostfolio",
+  "name": "Ghostfolio",
+  "category": "Business",
+  "subcategory": "Finance",
+  "type": "Tool",
+  "source": "https://github.com/ghostfolio/ghostfolio",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Self-hosted wealth management app tracking stocks, ETFs, crypto, dividends and portfolio allocation.",
+  "compatibility": "See official source",
+  "best_use": "Investment portfolio tracking",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

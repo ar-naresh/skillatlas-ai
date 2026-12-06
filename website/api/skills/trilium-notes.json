@@ -1,0 +1,18 @@
+{
+  "id": "trilium-notes",
+  "name": "Trilium Notes",
+  "category": "Productivity",
+  "subcategory": "Note-taking",
+  "type": "Tool",
+  "source": "https://github.com/TriliumNext/Trilium",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Hierarchical personal knowledge base with notes, scripting and sync in a local-first desktop and web app.",
+  "compatibility": "See official source",
+  "best_use": "Personal knowledge base",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

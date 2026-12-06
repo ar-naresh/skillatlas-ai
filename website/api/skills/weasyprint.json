@@ -1,0 +1,18 @@
+{
+  "id": "weasyprint",
+  "name": "WeasyPrint",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Library",
+  "source": "https://github.com/Kozea/WeasyPrint",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Python visual rendering engine that turns HTML and CSS into paginated PDF documents.",
+  "compatibility": "See official source",
+  "best_use": "HTML to PDF reports",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

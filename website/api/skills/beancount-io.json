@@ -1,0 +1,18 @@
+{
+  "id": "beancount-io",
+  "name": "Beancount.io",
+  "category": "Business",
+  "subcategory": "Accounting",
+  "type": "Tool",
+  "source": "https://github.com/bex-co/beancount-io",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Plain-text double-entry ledger app with reports and a CLI built on Beancount and Fava.",
+  "compatibility": "Claude Code, Codex",
+  "best_use": "Plain-text accounting",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

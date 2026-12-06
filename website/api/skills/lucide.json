@@ -1,0 +1,18 @@
+{
+  "id": "lucide",
+  "name": "Lucide",
+  "category": "Design",
+  "subcategory": "Icons",
+  "type": "Library",
+  "source": "https://github.com/lucide-icons/lucide",
+  "license": "ISC",
+  "maintenance": "Active",
+  "description": "Open-source SVG icon library with packages for React, Vue, Svelte, Angular and other frameworks.",
+  "compatibility": "See official source",
+  "best_use": "UI icon sets",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

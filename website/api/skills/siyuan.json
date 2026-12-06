@@ -1,0 +1,18 @@
+{
+  "id": "siyuan",
+  "name": "SiYuan",
+  "category": "Productivity",
+  "subcategory": "Note-taking",
+  "type": "Tool",
+  "source": "https://github.com/siyuan-note/siyuan",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Block-based privacy-first personal knowledge manager with backlinks, daily notes and an HTTP API.",
+  "compatibility": "See official source",
+  "best_use": "Block-based note-taking",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

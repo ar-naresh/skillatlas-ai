@@ -1,0 +1,18 @@
+{
+  "id": "etherpad",
+  "name": "Etherpad",
+  "category": "Documents",
+  "subcategory": "Collaborative Editing",
+  "type": "Tool",
+  "source": "https://github.com/ether/etherpad",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Realtime collaborative text editor with authorship colours, revision history and a plugin system.",
+  "compatibility": "See official source",
+  "best_use": "Realtime shared writing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

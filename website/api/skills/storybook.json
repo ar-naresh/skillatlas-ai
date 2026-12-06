@@ -1,0 +1,18 @@
+{
+  "id": "storybook",
+  "name": "Storybook",
+  "category": "Design",
+  "subcategory": "UI Development",
+  "type": "Tool",
+  "source": "https://github.com/storybookjs/storybook",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "UI component workshop for developing, testing and documenting components in isolation.",
+  "compatibility": "Claude Code, Codex",
+  "best_use": "Component development",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

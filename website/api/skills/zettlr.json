@@ -1,0 +1,18 @@
+{
+  "id": "zettlr",
+  "name": "Zettlr",
+  "category": "Productivity",
+  "subcategory": "Note-taking",
+  "type": "Tool",
+  "source": "https://github.com/Zettlr/Zettlr",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Markdown editor for academic writing with Zettelkasten linking, citations and Pandoc export.",
+  "compatibility": "See official source",
+  "best_use": "Academic Markdown writing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

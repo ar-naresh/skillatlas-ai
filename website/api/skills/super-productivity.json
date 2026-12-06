@@ -1,0 +1,18 @@
+{
+  "id": "super-productivity",
+  "name": "Super Productivity",
+  "category": "Productivity",
+  "subcategory": "Task Management",
+  "type": "Tool",
+  "source": "https://github.com/super-productivity/super-productivity",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Local-first task manager with time tracking, Pomodoro and timeboxing that syncs with Jira, GitHub and GitLab.",
+  "compatibility": "Any MCP client",
+  "best_use": "Daily task and time management",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

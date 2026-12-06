@@ -25,3 +25,15 @@
 - agents.json: 28 agents (10 proprietary + 18 open-source)
 - website/skills/*.md: 368 files; website/api/skills/*.json: 368 files
 - Not tested: live GitHub Pages URL after push (pending), real browser rendering, Lighthouse scores
+
+## 2026-12-06 17:30 IST — v0.2.0 push + live verification (coordinator)
+- Push: 769 files in 16 batches of 50 (last batch 19), all exit 0. Batch commits 1-16: 0f36f62, 5901595, d8c02f7, 6e76431, 2d80bcf, e0395ac, 84b7994, e34e103, 30fb587, b003fec, 695f8df, f489973, 59fd3ad, 1f483a8, 47d2692, 2a41d4f. One earlier batch-1 attempt was interrupted by a service restart before landing; it was re-run from scratch and landed as 0f36f62. No .github/workflows/* file was in any batch (validate.yml and maintenance.yml remain local-only; pages.yml is remote-only, created via browser).
+- Remote verification: data/skills.json count 368, researched_resources 940.
+- Live verification: https://ar-naresh.github.io/skillatlas-ai/ 200; /skills.json count 368; /agents.json 200 with 28 agents (18 open-source); /agent-guide.md 200; /llms.txt 200. Pages redeployed automatically from main.
+
+## 2026-12-06 17:40 IST — v0.2.1 local test run (coordinator)
+- validate.py: skills=410 errors=0; skills.json parses OK, researched_resources 1061
+- Local http.server on website/: / , /skills.json, /categories.json, /agents.json, /skills/storybook.md, /api/skills/storybook.json — all HTTP 200
+- MCP server.py search_skills "video": ok; check_compatibility storybook vs Claude Code: ok, matches true
+- website/skills/*.md: 410 files; website/api/skills/*.json: 410 files
+- Not tested: live GitHub Pages URL after push (pending), real browser rendering, Lighthouse scores

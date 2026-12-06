@@ -180,3 +180,10 @@ All-agents compatibility: agents.json lists 28 agents (10 proprietary + 18 open-
 
 ### Category breakdown after expansion (368 total)
 AI and ML 80, Development 79, Data and Science 43, DevOps 23, Browser 21, Business 17, Image 17, Video 15, Computer-use 12, Design 12, Audio 11, Productivity 11, Documents 10, Security 6, Testing 5, MCP 3, Image and Video 1, Image, Video and Audio 1, Video and Audio 1. Categories (distinct category strings): 19.
+
+## Expansion 2026-12-06 (evening, v0.2.1) — +42 new entries, 368 to 410 skills
+
+Productivity/Business/Documents/Design batch (121 candidates researched): trilium-notes, appflowy, siyuan, outline, vikunja, super-productivity, taskwarrior, thunderbird, snappymail, zettlr, docmost, tiddlywiki, plane, openproject, twenty, espocrm, invoice-ninja, firefly-iii, actual-budget, mautic, matomo, dolibarr, ghostfolio, civicrm, umami, kaneo, beancount-io, stirling-pdf, pdf-lib, pymupdf, slidev, onlyoffice-docs, etherpad, pdf-js, ocrmypdf, pdfbox, weasyprint, lucide, tabler-icons, font-awesome, storybook, bootstrap-icons. Duplicates dropped: penpot, excalidraw, inkscape (already in catalogue). Rejected: Focalboard (unmaintained since Sept 2023), ExcelJS (stalled), SheetJS (frozen mirror), Handsontable (relicensed commercial), Luckysheet (archived), Feather Icons (no release since May 2024), NocoDB (licence conflict, needs re-verification), tldraw (non-standard licence). Licence cautions recorded as stated: Outline BSL-1.1, Invoice Ninja Elastic-2.0. Total researched now 1,061; published 410 — both catalogue targets met.
+
+### Category breakdown after expansion (410 total)
+AI and ML 80, Development 79, Data and Science 43, Business 32, DevOps 23, Productivity 23, Browser 21, Documents 20, Image 17, Design 17, Video 15, Computer-use 12, Audio 11, Security 6, Testing 5, MCP 3, Image and Video 1, Image, Video and Audio 1, Video and Audio 1. Categories (distinct category strings): 19.

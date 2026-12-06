@@ -1,0 +1,18 @@
+{
+  "id": "pymupdf",
+  "name": "PyMuPDF",
+  "category": "Documents",
+  "subcategory": "PDF Tools",
+  "type": "Library",
+  "source": "https://github.com/pymupdf/PyMuPDF",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Python PDF and document engine for extraction, rendering and layout-aware Markdown for RAG workflows.",
+  "compatibility": "See official source",
+  "best_use": "PDF extraction and RAG prep",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

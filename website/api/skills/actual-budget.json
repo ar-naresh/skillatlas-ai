@@ -1,0 +1,18 @@
+{
+  "id": "actual-budget",
+  "name": "Actual Budget",
+  "category": "Business",
+  "subcategory": "Finance",
+  "type": "Tool",
+  "source": "https://github.com/actualbudget/actual",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Local-first envelope budgeting app with bank sync, scheduled transactions and a sync server.",
+  "compatibility": "See official source",
+  "best_use": "Envelope budgeting",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

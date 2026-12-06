@@ -1,0 +1,18 @@
+{
+  "id": "tiddlywiki",
+  "name": "TiddlyWiki",
+  "category": "Productivity",
+  "subcategory": "Wikis and Docs",
+  "type": "Tool",
+  "source": "https://github.com/TiddlyWiki/TiddlyWiki5",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Non-linear personal web notebook stored in a single HTML file that runs in a browser or under Node.js.",
+  "compatibility": "See official source",
+  "best_use": "Personal non-linear notebook",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
