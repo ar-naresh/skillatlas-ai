@@ -1,0 +1,18 @@
+{
+  "id": "web-artifacts-builder",
+  "name": "Web Artifacts Builder",
+  "category": "Development",
+  "subcategory": "Web Development",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Build elaborate multi-component web artifacts with modern frontend technologies in Claude.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Building interactive web artifacts",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

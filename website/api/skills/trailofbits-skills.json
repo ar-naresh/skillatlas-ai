@@ -1,0 +1,18 @@
+{
+  "id": "trailofbits-skills",
+  "name": "Trail of Bits Skills",
+  "category": "Development",
+  "subcategory": "Security Auditing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/trailofbits/skills",
+  "license": "CC-BY-SA-4.0",
+  "maintenance": "Active",
+  "description": "Use security research skills for smart contract auditing code review malware analysis and verification workflows.",
+  "compatibility": "Claude Code, Codex",
+  "best_use": "Security auditing and vulnerability detection",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

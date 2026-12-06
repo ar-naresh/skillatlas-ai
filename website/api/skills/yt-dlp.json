@@ -1,0 +1,18 @@
+{
+  "id": "yt-dlp",
+  "name": "yt-dlp",
+  "category": "Video",
+  "subcategory": "Media download",
+  "type": "Tool",
+  "source": "https://github.com/yt-dlp/yt-dlp",
+  "license": "Unlicense",
+  "maintenance": "Active",
+  "description": "yt-dlp is a command-line tool for downloading video and audio from supported sites.",
+  "compatibility": "See official source",
+  "best_use": "Downloading and archiving online video and audio",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

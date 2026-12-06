@@ -1,0 +1,18 @@
+{
+  "id": "writing-guidelines",
+  "name": "Writing Guidelines",
+  "category": "Documents",
+  "subcategory": "Technical Writing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Review docs and prose against the Vercel writing handbook covering voice structure and code samples.",
+  "compatibility": "Agent Skills-compatible agents",
+  "best_use": "Reviewing documentation prose",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

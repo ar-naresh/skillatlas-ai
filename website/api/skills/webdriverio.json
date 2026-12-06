@@ -1,0 +1,18 @@
+{
+  "id": "webdriverio",
+  "name": "WebdriverIO",
+  "category": "Browser",
+  "subcategory": "Browser automation",
+  "type": "Framework",
+  "source": "https://github.com/webdriverio/webdriverio",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "WebdriverIO is a next-generation browser and mobile automation test framework for Node.js.",
+  "compatibility": "Any MCP client via WebdriverIO MCP",
+  "best_use": "End-to-end browser and mobile automation testing",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

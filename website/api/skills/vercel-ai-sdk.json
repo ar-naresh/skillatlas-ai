@@ -1,0 +1,18 @@
+{
+  "id": "vercel-ai-sdk",
+  "name": "Vercel AI SDK",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Library",
+  "source": "https://github.com/vercel/ai",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "TypeScript library for building AI applications with a unified interface across LLM providers.",
+  "compatibility": "OpenAI, Anthropic, Google, xAI, Mistral and DeepSeek",
+  "best_use": "Building AI apps in TypeScript",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

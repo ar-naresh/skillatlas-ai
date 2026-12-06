@@ -1,0 +1,18 @@
+{
+  "id": "weaviate",
+  "name": "Weaviate",
+  "category": "AI and ML",
+  "subcategory": "Vector Databases",
+  "type": "Tool",
+  "source": "https://github.com/weaviate/weaviate",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Weaviate is an open-source vector database for storing and searching embeddings and objects with hybrid and generative search.",
+  "compatibility": "Any MCP client",
+  "best_use": "Vector search for RAG and AI apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

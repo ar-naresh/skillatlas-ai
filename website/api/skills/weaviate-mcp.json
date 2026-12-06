@@ -1,0 +1,18 @@
+{
+  "id": "weaviate-mcp",
+  "name": "Weaviate MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Vector Databases",
+  "type": "MCP server",
+  "source": "https://github.com/weaviate/weaviate",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Weaviate MCP Server is built into Weaviate and lets agents use Weaviate collections for knowledge retrieval and chat memory storage.",
+  "compatibility": "Any MCP client",
+  "best_use": "Vector search and memory in Weaviate",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "using-agent-skills",
+  "name": "Using Agent Skills",
+  "category": "Development",
+  "subcategory": "Workflow Routing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/using-agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Route incoming work to the right engineering skill workflow using a shared decision tree and operating rules.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Choosing the right engineering skill",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

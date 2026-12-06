@@ -1,0 +1,18 @@
+{
+  "id": "xgboost",
+  "name": "XGBoost",
+  "category": "AI and ML",
+  "subcategory": "Machine Learning",
+  "type": "Library",
+  "source": "https://github.com/dmlc/xgboost",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "XGBoost is a library for fast gradient-boosted decision trees for classification and regression.",
+  "compatibility": "See official source",
+  "best_use": "Gradient-boosted trees",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

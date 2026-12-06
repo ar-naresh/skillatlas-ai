@@ -1,0 +1,18 @@
+{
+  "id": "trivy",
+  "name": "Trivy",
+  "category": "Security",
+  "subcategory": "Vulnerability Scanning",
+  "type": "Tool",
+  "source": "https://github.com/aquasecurity/trivy",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Trivy is a security scanner that finds vulnerabilities, misconfigurations, secrets and licences in containers, code and Kubernetes.",
+  "compatibility": "See official source",
+  "best_use": "Scanning container images and code for vulnerabilities",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

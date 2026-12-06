@@ -1,0 +1,18 @@
+{
+  "id": "unsloth",
+  "name": "Unsloth",
+  "category": "AI and ML",
+  "subcategory": "Fine-tuning",
+  "type": "Library",
+  "source": "https://github.com/unslothai/unsloth",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Unsloth is a library for fast fine-tuning of large language models with lower memory use.",
+  "compatibility": "See official source",
+  "best_use": "Fast LLM fine-tuning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

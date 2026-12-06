@@ -1,0 +1,18 @@
+{
+  "id": "xarray",
+  "name": "Xarray",
+  "category": "Data and Science",
+  "subcategory": "Scientific Computing",
+  "type": "Library",
+  "source": "https://github.com/pydata/xarray",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Xarray is a library for labelled multidimensional arrays and datasets in Python.",
+  "compatibility": "See official source",
+  "best_use": "Labelled multidimensional arrays",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

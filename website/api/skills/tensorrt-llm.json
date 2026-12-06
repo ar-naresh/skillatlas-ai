@@ -1,0 +1,18 @@
+{
+  "id": "tensorrt-llm",
+  "name": "TensorRT-LLM",
+  "category": "AI and ML",
+  "subcategory": "LLM Serving",
+  "type": "Library",
+  "source": "https://github.com/NVIDIA/TensorRT-LLM",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "NVIDIA library for optimised inference of large language models on NVIDIA GPUs.",
+  "compatibility": "Hugging Face models on NVIDIA GPUs",
+  "best_use": "Optimising LLM inference on NVIDIA GPUs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

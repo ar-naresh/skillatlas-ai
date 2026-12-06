@@ -1,0 +1,18 @@
+{
+  "id": "tronghieu-agent-skills",
+  "name": "Tronghieu Agent Skills",
+  "category": "Business",
+  "subcategory": "Knowledge Work",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/tronghieu/agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Use 19 method-driven skills for brainstorming critical thinking market research data analysis documentation and slides.",
+  "compatibility": "Claude Code, Codex, Cursor",
+  "best_use": "Method-driven knowledge work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

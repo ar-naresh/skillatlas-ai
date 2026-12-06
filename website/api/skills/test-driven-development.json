@@ -1,0 +1,18 @@
+{
+  "id": "test-driven-development",
+  "name": "Test-Driven Development",
+  "category": "Development",
+  "subcategory": "Testing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/test-driven-development",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Build features and fix bugs test-first with red-green-refactor enforced and a test pyramid.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Test-first feature development",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "txtai",
+  "name": "txtai",
+  "category": "AI and ML",
+  "subcategory": "Embeddings and Search",
+  "type": "Library",
+  "source": "https://github.com/neuml/txtai",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "txtai is an all-in-one embeddings database for semantic search, retrieval and LLM workflows.",
+  "compatibility": "smolagents",
+  "best_use": "Semantic search and RAG pipelines",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "theme-factory",
+  "name": "Theme Factory",
+  "category": "Design",
+  "subcategory": "Design Systems",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Generate consistent complete themes and design systems from a base set of design tokens.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Generating themes and design tokens",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

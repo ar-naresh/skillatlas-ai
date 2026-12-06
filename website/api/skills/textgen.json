@@ -1,0 +1,18 @@
+{
+  "id": "textgen",
+  "name": "TextGen",
+  "category": "AI and ML",
+  "subcategory": "Local LLM Runtimes",
+  "type": "Tool",
+  "source": "https://github.com/oobabooga/textgen",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Web interface for running large language models locally with multiple inference backends.",
+  "compatibility": "llama.cpp GGUF, ExLlamaV3, Transformers and TensorRT-LLM models",
+  "best_use": "Running and chatting with local LLMs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

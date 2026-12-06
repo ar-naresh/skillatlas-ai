@@ -1,0 +1,18 @@
+{
+  "id": "trufflehog",
+  "name": "TruffleHog",
+  "category": "Security",
+  "subcategory": "Secret Scanning",
+  "type": "Tool",
+  "source": "https://github.com/trufflesecurity/trufflehog",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "TruffleHog is a secrets scanner that finds and verifies leaked credentials in git history, filesystems, containers and cloud storage.",
+  "compatibility": "See official source",
+  "best_use": "Finding verified leaked secrets in code and infrastructure",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

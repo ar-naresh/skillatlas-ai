@@ -1,0 +1,18 @@
+{
+  "id": "wshobson-agents",
+  "name": "Wshobson Agents",
+  "category": "Development",
+  "subcategory": "Multi-Agent Development",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/wshobson/agents",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Use 94 plugins with 185 skills and 202 subagents for Python JavaScript testing infrastructure and security work.",
+  "compatibility": "Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Pi",
+  "best_use": "Building software across multiple coding agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

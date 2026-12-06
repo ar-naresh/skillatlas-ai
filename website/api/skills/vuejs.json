@@ -1,0 +1,18 @@
+{
+  "id": "vuejs",
+  "name": "Vue.js",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/vuejs/core",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Vue.js is a progressive JavaScript framework for building user interfaces on the web.",
+  "compatibility": "See official source",
+  "best_use": "Building reactive web user interfaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

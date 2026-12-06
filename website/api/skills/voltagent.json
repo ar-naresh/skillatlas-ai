@@ -1,0 +1,18 @@
+{
+  "id": "voltagent",
+  "name": "VoltAgent",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/VoltAgent/voltagent",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "TypeScript framework for building and observing AI agents with memory, tools and workflows.",
+  "compatibility": "Vercel AI SDK providers including OpenAI and Anthropic",
+  "best_use": "Building observable TypeScript agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

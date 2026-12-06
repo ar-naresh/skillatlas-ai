@@ -1,47 +1,47 @@
 [
   {
     "name": "AI and ML",
-    "count": 20
+    "count": 80
   },
   {
     "name": "Audio",
-    "count": 3
+    "count": 11
   },
   {
     "name": "Browser",
-    "count": 10
-  },
-  {
-    "name": "Business",
-    "count": 9
-  },
-  {
-    "name": "Computer-use",
-    "count": 10
-  },
-  {
-    "name": "Data and Science",
-    "count": 6
-  },
-  {
-    "name": "Design",
-    "count": 5
-  },
-  {
-    "name": "DevOps",
-    "count": 12
-  },
-  {
-    "name": "Development",
     "count": 21
   },
   {
+    "name": "Business",
+    "count": 17
+  },
+  {
+    "name": "Computer-use",
+    "count": 12
+  },
+  {
+    "name": "Data and Science",
+    "count": 43
+  },
+  {
+    "name": "Design",
+    "count": 12
+  },
+  {
+    "name": "DevOps",
+    "count": 23
+  },
+  {
+    "name": "Development",
+    "count": 79
+  },
+  {
     "name": "Documents",
-    "count": 8
+    "count": 10
   },
   {
     "name": "Image",
-    "count": 8
+    "count": 17
   },
   {
     "name": "Image and Video",
@@ -57,11 +57,19 @@
   },
   {
     "name": "Productivity",
+    "count": 11
+  },
+  {
+    "name": "Security",
+    "count": 6
+  },
+  {
+    "name": "Testing",
     "count": 5
   },
   {
     "name": "Video",
-    "count": 9
+    "count": 15
   },
   {
     "name": "Video and Audio",

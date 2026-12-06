@@ -1,0 +1,18 @@
+{
+  "id": "trl",
+  "name": "TRL",
+  "category": "AI and ML",
+  "subcategory": "Fine-tuning",
+  "type": "Library",
+  "source": "https://github.com/huggingface/trl",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "TRL is a library for post-training language models with supervised fine-tuning, RLHF and related methods.",
+  "compatibility": "See official source",
+  "best_use": "LLM post-training and RLHF",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "volt-agent-awesome-skills",
+  "name": "VoltAgent Awesome Agent Skills",
+  "category": "Development",
+  "subcategory": "Skill Discovery",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/VoltAgent/awesome-agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Browse a curated collection of more than 1000 agent skills from official dev teams and the community.",
+  "compatibility": "Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Finding official and community agent skills",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

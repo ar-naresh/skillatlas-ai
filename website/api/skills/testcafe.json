@@ -1,0 +1,18 @@
+{
+  "id": "testcafe",
+  "name": "TestCafe",
+  "category": "Browser",
+  "subcategory": "Browser testing",
+  "type": "Framework",
+  "source": "https://github.com/DevExpress/testcafe",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "TestCafe is a JavaScript and TypeScript end-to-end testing framework that runs browser tests without WebDriver.",
+  "compatibility": "See official source",
+  "best_use": "End-to-end browser testing without driver setup",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

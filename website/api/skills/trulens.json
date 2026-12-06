@@ -1,0 +1,18 @@
+{
+  "id": "trulens",
+  "name": "TruLens",
+  "category": "AI and ML",
+  "subcategory": "Evaluation",
+  "type": "Library",
+  "source": "https://github.com/truera/trulens",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "TruLens is a library for evaluating and tracing LLM, RAG and agent applications with feedback functions.",
+  "compatibility": "LangChain, LlamaIndex",
+  "best_use": "Evaluating RAG and agent apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "typescript",
+  "name": "TypeScript",
+  "category": "Development",
+  "subcategory": "Languages",
+  "type": "Tool",
+  "source": "https://github.com/microsoft/TypeScript",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "TypeScript is a typed superset of JavaScript that compiles to clean JavaScript output.",
+  "compatibility": "See official source",
+  "best_use": "Adding static types to large JavaScript codebases",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
