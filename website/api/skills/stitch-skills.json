@@ -1,0 +1,18 @@
+{
+  "id": "stitch-skills",
+  "name": "Stitch Skills",
+  "category": "Design",
+  "subcategory": "Design to Code",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Drive Google Stitch from a coding agent to generate screens apply design systems and convert designs to React code.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, Google Antigravity",
+  "best_use": "Turning Stitch designs into React code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

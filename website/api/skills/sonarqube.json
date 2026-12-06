@@ -1,0 +1,18 @@
+{
+  "id": "sonarqube",
+  "name": "SonarQube",
+  "category": "Development",
+  "subcategory": "Code Quality",
+  "type": "Tool",
+  "source": "https://github.com/SonarSource/sonarqube",
+  "license": "LGPL-3.0",
+  "maintenance": "Active",
+  "description": "SonarQube is a continuous inspection platform that analyses code quality and security issues across a codebase.",
+  "compatibility": "See official source",
+  "best_use": "Continuous code quality and security inspection",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "superpowers",
+  "name": "Superpowers",
+  "category": "Development",
+  "subcategory": "Software Methodology",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Apply a complete software development methodology with brainstorming planning TDD subagent development and review.",
+  "compatibility": "Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, Pi, Qwen Code, Hermes Agent",
+  "best_use": "Running disciplined agent-led development",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

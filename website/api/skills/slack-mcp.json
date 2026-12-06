@@ -1,0 +1,18 @@
+{
+  "id": "slack-mcp",
+  "name": "Slack MCP Server",
+  "category": "Business",
+  "subcategory": "Communication",
+  "type": "MCP server",
+  "source": "https://mcp.slack.com/mcp",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Slack MCP Server is Slack hosted remote server that lets agents search Slack and read channels and threads and post messages with user permissions.",
+  "compatibility": "Claude Code, Cursor, Any MCP client",
+  "best_use": "Searching and posting in Slack workspaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

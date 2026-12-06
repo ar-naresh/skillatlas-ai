@@ -1,0 +1,18 @@
+{
+  "id": "spec-driven-development",
+  "name": "Spec-Driven Development",
+  "category": "Development",
+  "subcategory": "Specification",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/spec-driven-development",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Write a complete PRD covering objectives structure code style testing and boundaries before any code.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Writing specs before coding",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

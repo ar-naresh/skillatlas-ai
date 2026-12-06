@@ -1,0 +1,18 @@
+{
+  "id": "sglang",
+  "name": "SGLang",
+  "category": "AI and ML",
+  "subcategory": "LLM Serving",
+  "type": "Framework",
+  "source": "https://github.com/sgl-project/sglang",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "SGLang is a framework for serving large language models with fast structured generation.",
+  "compatibility": "See official source",
+  "best_use": "Fast LLM serving",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

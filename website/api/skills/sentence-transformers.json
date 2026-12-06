@@ -1,0 +1,18 @@
+{
+  "id": "sentence-transformers",
+  "name": "sentence-transformers",
+  "category": "AI and ML",
+  "subcategory": "Embeddings",
+  "type": "Library",
+  "source": "https://github.com/huggingface/sentence-transformers",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "sentence-transformers provides pretrained models for computing sentence, text and image embeddings.",
+  "compatibility": "See official source",
+  "best_use": "Text and image embeddings",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

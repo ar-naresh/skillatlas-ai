@@ -1,0 +1,18 @@
+{
+  "id": "strands-agents",
+  "name": "Strands Agents",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/strands-agents/harness-sdk",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Model-driven agent SDK from AWS for building agents with a simple agent loop and tool use.",
+  "compatibility": "Amazon Bedrock, Anthropic Claude, Meta Llama and OpenAI-compatible models",
+  "best_use": "Building model-driven agents on AWS",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

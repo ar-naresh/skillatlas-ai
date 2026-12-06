@@ -1,0 +1,18 @@
+{
+  "id": "scribus",
+  "name": "Scribus",
+  "category": "Image",
+  "subcategory": "Desktop publishing",
+  "type": "Tool",
+  "source": "https://github.com/scribusproject/scribus",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "Scribus is a free open-source desktop publishing application for layout, print and PDF production.",
+  "compatibility": "See official source",
+  "best_use": "Print layout, brochures and books",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

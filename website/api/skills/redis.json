@@ -1,0 +1,18 @@
+{
+  "id": "redis",
+  "name": "Redis",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Tool",
+  "source": "https://github.com/redis/redis",
+  "license": "RSALv2 or SSPLv1 or AGPLv3",
+  "maintenance": "Active",
+  "description": "Redis is an in-memory data store used for caching, sessions, queues and real-time workloads.",
+  "compatibility": "See official source",
+  "best_use": "Low-latency caching, sessions and real-time data",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

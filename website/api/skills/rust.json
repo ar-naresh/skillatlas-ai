@@ -1,0 +1,18 @@
+{
+  "id": "rust",
+  "name": "Rust",
+  "category": "Development",
+  "subcategory": "Languages",
+  "type": "Tool",
+  "source": "https://github.com/rust-lang/rust",
+  "license": "MIT or Apache-2.0",
+  "maintenance": "Active",
+  "description": "Rust is a systems programming language that is fast and memory safe without a garbage collector.",
+  "compatibility": "See official source",
+  "best_use": "Building safe and fast systems software",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

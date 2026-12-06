@@ -1,0 +1,18 @@
+{
+  "id": "svelte",
+  "name": "Svelte",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/sveltejs/svelte",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Svelte is a compiler that turns declarative components into efficient JavaScript that updates the DOM directly.",
+  "compatibility": "See official source",
+  "best_use": "Building fast compiled web user interfaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

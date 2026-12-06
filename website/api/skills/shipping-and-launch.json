@@ -1,0 +1,18 @@
+{
+  "id": "shipping-and-launch",
+  "name": "Shipping and Launch",
+  "category": "DevOps",
+  "subcategory": "Release Management",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Ship to production with confidence using pre-launch checks rollback planning and verification steps.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Shipping releases safely",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

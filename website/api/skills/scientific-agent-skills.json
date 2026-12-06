@@ -1,0 +1,18 @@
+{
+  "id": "scientific-agent-skills",
+  "name": "Scientific Agent Skills",
+  "category": "Data and Science",
+  "subcategory": "Scientific Research",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Use 177 scientific research skills covering biology chemistry medicine physics engineering and Earth science.",
+  "compatibility": "Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity",
+  "best_use": "Doing scientific research with agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

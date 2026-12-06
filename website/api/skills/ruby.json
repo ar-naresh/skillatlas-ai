@@ -1,0 +1,18 @@
+{
+  "id": "ruby",
+  "name": "Ruby",
+  "category": "Development",
+  "subcategory": "Languages",
+  "type": "Tool",
+  "source": "https://github.com/ruby/ruby",
+  "license": "Ruby License",
+  "maintenance": "Active",
+  "description": "Ruby is an object-oriented programming language focused on programmer productivity and readable code.",
+  "compatibility": "See official source",
+  "best_use": "Building web applications and scripts in Ruby",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

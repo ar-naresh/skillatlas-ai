@@ -1,0 +1,18 @@
+{
+  "id": "tensorflow",
+  "name": "TensorFlow",
+  "category": "AI and ML",
+  "subcategory": "Deep Learning",
+  "type": "Framework",
+  "source": "https://github.com/tensorflow/tensorflow",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "TensorFlow is a machine learning framework for building and deploying models at scale.",
+  "compatibility": "See official source",
+  "best_use": "Machine learning at scale",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

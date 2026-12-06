@@ -1,0 +1,18 @@
+{
+  "id": "stability-ai-generative-models",
+  "name": "Stability AI Generative Models",
+  "category": "AI and ML",
+  "subcategory": "Generative Models",
+  "type": "Library",
+  "source": "https://github.com/Stability-AI/generative-models",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Generative Models by Stability AI is the reference PyTorch codebase for SDXL, Stable Video Diffusion and related diffusion models.",
+  "compatibility": "See official source",
+  "best_use": "Reference diffusion model code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "solidjs",
+  "name": "SolidJS",
+  "category": "Development",
+  "subcategory": "Web framework",
+  "type": "Framework",
+  "source": "https://github.com/solidjs/solid",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "SolidJS is a JavaScript framework with fine-grained reactivity and direct DOM updates without a virtual DOM.",
+  "compatibility": "See official source",
+  "best_use": "High-performance reactive web interfaces",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

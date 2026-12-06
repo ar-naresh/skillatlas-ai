@@ -1,0 +1,18 @@
+{
+  "id": "source-driven-development",
+  "name": "Source-Driven Development",
+  "category": "Development",
+  "subcategory": "Research",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/source-driven-development",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Ground framework decisions in official documentation with verification citations and unverified flags.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Writing source-cited code",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

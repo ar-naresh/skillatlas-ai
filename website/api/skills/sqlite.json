@@ -1,0 +1,18 @@
+{
+  "id": "sqlite",
+  "name": "SQLite",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Library",
+  "source": "https://sqlite.org",
+  "license": "Public Domain",
+  "maintenance": "Active",
+  "description": "SQLite is a self-contained, serverless, zero-configuration transactional SQL database engine in a single library.",
+  "compatibility": "See official source",
+  "best_use": "Embedded and local relational storage",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

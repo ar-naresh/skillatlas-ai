@@ -1,0 +1,18 @@
+{
+  "id": "sequential-thinking-mcp",
+  "name": "MCP Sequential Thinking Server",
+  "category": "Development",
+  "subcategory": "Reasoning",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Sequential Thinking Server provides structured step-by-step reasoning tools for agents solving complex problems.",
+  "compatibility": "Any MCP client",
+  "best_use": "Step-by-step reasoning for complex tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

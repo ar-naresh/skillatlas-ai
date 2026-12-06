@@ -1,0 +1,18 @@
+{
+  "id": "shapely",
+  "name": "Shapely",
+  "category": "Data and Science",
+  "subcategory": "Geospatial",
+  "type": "Library",
+  "source": "https://github.com/shapely/shapely",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Shapely is a library for manipulation and analysis of planar geometric objects.",
+  "compatibility": "See official source",
+  "best_use": "Geometric operations in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "redis-mcp",
+  "name": "Redis MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/redis/mcp-redis",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Redis MCP Server gives agents a natural language interface to manage and search Redis data including strings hashes lists sets streams JSON and vector search.",
+  "compatibility": "Any MCP client",
+  "best_use": "Reading and writing Redis data from an agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "slack-gif-creator",
+  "name": "Slack GIF Creator",
+  "category": "Design",
+  "subcategory": "Motion Graphics",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Create animated GIFs for Slack from a short prompt using guided design and animation steps.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Making Slack GIFs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

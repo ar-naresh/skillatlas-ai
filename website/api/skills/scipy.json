@@ -1,0 +1,18 @@
+{
+  "id": "scipy",
+  "name": "SciPy",
+  "category": "Data and Science",
+  "subcategory": "Scientific Computing",
+  "type": "Library",
+  "source": "https://github.com/scipy/scipy",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "SciPy is a library for scientific computing, including optimisation, signal processing and statistics.",
+  "compatibility": "See official source",
+  "best_use": "Scientific computing in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

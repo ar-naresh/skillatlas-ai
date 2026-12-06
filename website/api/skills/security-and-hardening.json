@@ -1,0 +1,18 @@
+{
+  "id": "security-and-hardening",
+  "name": "Security and Hardening",
+  "category": "Development",
+  "subcategory": "Security",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/security-and-hardening",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Apply security hardening checks and secure coding practices before shipping a feature.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Hardening code before release",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

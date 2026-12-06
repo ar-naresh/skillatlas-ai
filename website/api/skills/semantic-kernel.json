@@ -1,0 +1,18 @@
+{
+  "id": "semantic-kernel",
+  "name": "Semantic Kernel",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/microsoft/semantic-kernel",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Microsoft SDK for integrating AI models and plugins into applications in C Sharp, Python and Java.",
+  "compatibility": "OpenAI, Azure OpenAI, Google Gemini, Anthropic Claude and Mistral",
+  "best_use": "Adding AI plugins to enterprise apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

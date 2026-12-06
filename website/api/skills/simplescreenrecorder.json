@@ -1,0 +1,18 @@
+{
+  "id": "simplescreenrecorder",
+  "name": "SimpleScreenRecorder",
+  "category": "Video",
+  "subcategory": "Screen recording",
+  "type": "Tool",
+  "source": "https://github.com/MaartenBaert/ssr",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "SimpleScreenRecorder is a Linux screen recorder that records the entire screen or part of it and OpenGL applications.",
+  "compatibility": "See official source",
+  "best_use": "Screen recording on Linux",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

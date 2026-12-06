@@ -1,0 +1,18 @@
+{
+  "id": "sharex",
+  "name": "ShareX",
+  "category": "Video",
+  "subcategory": "Screen capture",
+  "type": "Tool",
+  "source": "https://github.com/ShareX/ShareX",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "ShareX is an open-source screen capture and file sharing tool with recording, editing and annotation features.",
+  "compatibility": "See official source",
+  "best_use": "Screen capture, recording and sharing on Windows",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "seaborn",
+  "name": "Seaborn",
+  "category": "Data and Science",
+  "subcategory": "Visualisation",
+  "type": "Library",
+  "source": "https://github.com/mwaskom/seaborn",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Seaborn is a library for statistical data visualisation built on Matplotlib.",
+  "compatibility": "See official source",
+  "best_use": "Statistical data visualisation",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

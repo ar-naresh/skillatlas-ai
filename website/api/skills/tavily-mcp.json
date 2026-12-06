@@ -1,0 +1,18 @@
+{
+  "id": "tavily-mcp",
+  "name": "Tavily MCP Server",
+  "category": "Development",
+  "subcategory": "Search",
+  "type": "MCP server",
+  "source": "https://github.com/tavily-ai/tavily-mcp",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Tavily MCP Server gives agents real-time web search and page extraction and site mapping and crawling through the Tavily API.",
+  "compatibility": "Claude Code, Claude Desktop, Cursor, VS Code, Any MCP client",
+  "best_use": "Real-time web search and research for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
