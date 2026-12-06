@@ -1,0 +1,18 @@
+{
+  "id": "claude-api",
+  "name": "Claude API",
+  "category": "Development",
+  "subcategory": "API Development",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Build debug and optimize Claude API and Anthropic SDK applications with guided workflows.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Building Claude API applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

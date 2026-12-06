@@ -1,0 +1,18 @@
+{
+  "id": "composio-awesome-claude-skills",
+  "name": "Awesome Claude Skills Composio",
+  "category": "Development",
+  "subcategory": "Skill Discovery",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Browse a curated list of Claude skills resources and tools for customizing Claude AI workflows.",
+  "compatibility": "Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity",
+  "best_use": "Discovering Claude skills",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

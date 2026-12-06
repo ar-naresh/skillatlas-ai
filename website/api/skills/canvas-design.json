@@ -1,0 +1,18 @@
+{
+  "id": "canvas-design",
+  "name": "Canvas Design",
+  "category": "Design",
+  "subcategory": "Visual Design",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Create beautiful visual art in PNG and PDF documents using design philosophy for posters and static pieces.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Creating posters and static visual art",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

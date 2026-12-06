@@ -1,0 +1,18 @@
+{
+  "id": "demucs",
+  "name": "Demucs",
+  "category": "Audio",
+  "subcategory": "Audio separation",
+  "type": "Library",
+  "source": "https://github.com/facebookresearch/demucs",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Demucs is Meta AI's open-source music source separation model that splits audio into vocals, drums, bass and other stems.",
+  "compatibility": "See official source",
+  "best_use": "Separating music into stems for remixing and practice",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cloudflare-mcp",
+  "name": "Cloudflare MCP Server",
+  "category": "DevOps",
+  "subcategory": "Cloud",
+  "type": "MCP server",
+  "source": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Cloudflare MCP Server connects agents to Cloudflare services including Workers DNS KV R2 and D1 through natural language.",
+  "compatibility": "Claude Desktop, Cursor, VS Code, Any MCP client",
+  "best_use": "Managing Cloudflare Workers DNS and storage",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

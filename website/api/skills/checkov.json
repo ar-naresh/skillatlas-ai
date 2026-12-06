@@ -1,0 +1,18 @@
+{
+  "id": "checkov",
+  "name": "Checkov",
+  "category": "Security",
+  "subcategory": "Infrastructure Security",
+  "type": "Tool",
+  "source": "https://github.com/bridgecrewio/checkov",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Checkov is a static analysis tool that finds security misconfigurations in infrastructure as code, container images and packages.",
+  "compatibility": "See official source",
+  "best_use": "Scanning Terraform and Kubernetes code before deployment",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

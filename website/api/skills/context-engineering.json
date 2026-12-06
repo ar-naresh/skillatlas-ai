@@ -1,0 +1,18 @@
+{
+  "id": "context-engineering",
+  "name": "Context Engineering",
+  "category": "Development",
+  "subcategory": "Agent Workflow",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/context-engineering",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Feed agents the right information at the right time using rules files context packing and MCP integrations.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Improving agent context quality",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

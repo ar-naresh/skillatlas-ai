@@ -1,0 +1,18 @@
+{
+  "id": "axe-core",
+  "name": "axe-core",
+  "category": "Browser",
+  "subcategory": "Accessibility",
+  "type": "Library",
+  "source": "https://github.com/dequelabs/axe-core",
+  "license": "MPL-2.0",
+  "maintenance": "Active",
+  "description": "axe-core is an open-source accessibility testing engine with rules covering WCAG 2.0, 2.1 and 2.2.",
+  "compatibility": "See official source",
+  "best_use": "Automated WCAG accessibility testing in code and CI",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "crawlee",
+  "name": "Crawlee",
+  "category": "Browser",
+  "subcategory": "Web scraping",
+  "type": "Library",
+  "source": "https://github.com/apify/crawlee",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Crawlee is a web scraping and browser automation library for Node.js and Python for building reliable crawlers.",
+  "compatibility": "See official source",
+  "best_use": "Production web crawling with proxy and session handling",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

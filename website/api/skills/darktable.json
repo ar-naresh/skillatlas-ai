@@ -1,0 +1,18 @@
+{
+  "id": "darktable",
+  "name": "darktable",
+  "category": "Image",
+  "subcategory": "Photo editing",
+  "type": "Tool",
+  "source": "https://github.com/darktable-org/darktable",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "darktable is a free open-source photography workflow application and non-destructive raw developer.",
+  "compatibility": "See official source",
+  "best_use": "Non-destructive raw photo development and library management",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

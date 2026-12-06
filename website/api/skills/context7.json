@@ -1,0 +1,18 @@
+{
+  "id": "context7",
+  "name": "Context7",
+  "category": "Development",
+  "subcategory": "Documentation",
+  "type": "MCP server",
+  "source": "https://github.com/upstash/context7",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Context7 gives coding agents current version-specific library documentation and code examples to stop hallucinated APIs.",
+  "compatibility": "Any MCP client",
+  "best_use": "Current library documentation for coding agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

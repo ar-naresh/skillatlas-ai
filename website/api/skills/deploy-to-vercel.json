@@ -1,0 +1,18 @@
+{
+  "id": "deploy-to-vercel",
+  "name": "Deploy to Vercel",
+  "category": "DevOps",
+  "subcategory": "Deployment",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Deploy applications to Vercel using git-push deploys with CLI fallback and temporary preview links.",
+  "compatibility": "Agent Skills-compatible agents",
+  "best_use": "Deploying apps to Vercel",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

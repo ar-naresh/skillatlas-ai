@@ -1,0 +1,18 @@
+{
+  "id": "deepeval",
+  "name": "DeepEval",
+  "category": "AI and ML",
+  "subcategory": "Evaluation",
+  "type": "Framework",
+  "source": "https://github.com/confident-ai/deepeval",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "DeepEval is a framework for evaluating large language model applications with pytest-style tests.",
+  "compatibility": "See official source",
+  "best_use": "Testing LLM applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

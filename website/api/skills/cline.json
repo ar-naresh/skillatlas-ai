@@ -1,0 +1,18 @@
+{
+  "id": "cline",
+  "name": "Cline",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/cline/cline",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open source autonomous coding agent that runs in VS Code, JetBrains, the terminal and desktop.",
+  "compatibility": "Any LLM provider via bring-your-own-key",
+  "best_use": "Autonomous coding inside the IDE",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

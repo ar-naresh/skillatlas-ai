@@ -1,0 +1,18 @@
+{
+  "id": "cypress",
+  "name": "Cypress",
+  "category": "Testing",
+  "subcategory": "End-to-End Testing",
+  "type": "Framework",
+  "source": "https://github.com/cypress-io/cypress",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Cypress is a JavaScript end-to-end testing framework for testing web applications running in a real browser.",
+  "compatibility": "See official source",
+  "best_use": "End-to-end and component testing of web applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

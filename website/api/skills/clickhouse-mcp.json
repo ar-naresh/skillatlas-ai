@@ -1,0 +1,18 @@
+{
+  "id": "clickhouse-mcp",
+  "name": "ClickHouse MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/ClickHouse/mcp-clickhouse",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "ClickHouse MCP Server lets agents list ClickHouse databases and tables and run read-only analytical SQL queries.",
+  "compatibility": "Any MCP client",
+  "best_use": "Analytical queries over ClickHouse clusters",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

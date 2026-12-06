@@ -1,0 +1,18 @@
+{
+  "id": "camel-ai",
+  "name": "CAMEL",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/camel-ai/camel",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Multi-agent framework that uses role-playing agents to solve tasks through structured conversation.",
+  "compatibility": "OpenAI, Anthropic and Google Gemini via ModelFactory",
+  "best_use": "Researching with role-playing agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

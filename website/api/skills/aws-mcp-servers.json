@@ -1,0 +1,18 @@
+{
+  "id": "aws-mcp-servers",
+  "name": "AWS MCP Servers",
+  "category": "DevOps",
+  "subcategory": "Cloud",
+  "type": "MCP server",
+  "source": "https://github.com/awslabs/mcp",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "AWS MCP Servers is a suite of specialised servers that give agents AWS documentation and tools for AWS services including Lambda and S3.",
+  "compatibility": "Any MCP client",
+  "best_use": "Working with AWS services from an agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

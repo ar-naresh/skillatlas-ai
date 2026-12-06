@@ -1,0 +1,18 @@
+{
+  "id": "azure-mcp",
+  "name": "Azure MCP Server",
+  "category": "DevOps",
+  "subcategory": "Cloud",
+  "type": "MCP server",
+  "source": "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Azure MCP Server lets agents list query and manage resources across more than 40 Azure service areas using Entra ID sign-in.",
+  "compatibility": "Claude Code, Cursor, VS Code, GitHub Copilot, Any MCP client",
+  "best_use": "Managing Azure resources from an agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

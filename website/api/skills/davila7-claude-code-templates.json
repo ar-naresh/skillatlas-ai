@@ -1,0 +1,18 @@
+{
+  "id": "davila7-claude-code-templates",
+  "name": "Claude Code Templates",
+  "category": "Development",
+  "subcategory": "Skill Discovery",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/davila7/claude-code-templates",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Browse and install more than 900 skills plus agents commands hooks and MCPs from an open Claude Code catalog.",
+  "compatibility": "Claude Code",
+  "best_use": "Installing Claude Code components",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

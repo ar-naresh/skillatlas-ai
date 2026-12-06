@@ -1,0 +1,18 @@
+{
+  "id": "chrome-devtools-mcp",
+  "name": "Chrome DevTools MCP",
+  "category": "Development",
+  "subcategory": "Browser Automation",
+  "type": "MCP server",
+  "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Chrome DevTools MCP lets coding agents control and inspect a live Chrome browser for debugging automation and performance work.",
+  "compatibility": "Claude Code, Cursor, Gemini CLI, Any MCP client",
+  "best_use": "Debugging and testing in live Chrome",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

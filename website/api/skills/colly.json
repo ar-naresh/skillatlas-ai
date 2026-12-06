@@ -1,0 +1,18 @@
+{
+  "id": "colly",
+  "name": "Colly",
+  "category": "Browser",
+  "subcategory": "Web scraping",
+  "type": "Library",
+  "source": "https://github.com/gocolly/colly",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Colly is a fast elegant scraping framework for Go with callbacks, throttling and async queues.",
+  "compatibility": "See official source",
+  "best_use": "High-throughput web crawling in Go",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

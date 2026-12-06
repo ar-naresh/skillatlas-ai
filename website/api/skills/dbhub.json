@@ -1,0 +1,18 @@
+{
+  "id": "dbhub",
+  "name": "DBHub",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/bytebase/dbhub",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "DBHub is a token-efficient gateway that lets agents run SQL and explore schemas across PostgreSQL MySQL SQL Server Oracle MariaDB SQLite and ClickHouse.",
+  "compatibility": "Claude Code, Cursor, VS Code, Any MCP client",
+  "best_use": "Querying multiple SQL databases through one server",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

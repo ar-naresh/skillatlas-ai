@@ -1,0 +1,18 @@
+{
+  "id": "cloudflare-security-audit",
+  "name": "Cloudflare Security Audit",
+  "category": "Development",
+  "subcategory": "Security Auditing",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/cloudflare/security-audit-skill",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Run a six-phase security audit with isolated hunter and verifier agents producing verified machine-readable findings.",
+  "compatibility": "Agent Skills-compatible agents",
+  "best_use": "Auditing code for vulnerabilities",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "brand-guidelines",
+  "name": "Brand Guidelines",
+  "category": "Design",
+  "subcategory": "Brand Identity",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Apply Anthropic official brand colors and typography to artifacts that need a consistent look and feel.",
+  "compatibility": "Claude Code, Claude.ai, Claude API",
+  "best_use": "Applying brand identity consistently",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

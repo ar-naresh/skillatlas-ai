@@ -1,0 +1,18 @@
+{
+  "id": "composition-patterns",
+  "name": "Composition Patterns",
+  "category": "Development",
+  "subcategory": "React Patterns",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Apply React composition patterns with compound components and state lifting to avoid boolean prop proliferation.",
+  "compatibility": "Agent Skills-compatible agents",
+  "best_use": "Refactoring React component APIs",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

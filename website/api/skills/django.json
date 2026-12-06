@@ -1,0 +1,18 @@
+{
+  "id": "django",
+  "name": "Django",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/django/django",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Django is a Python web framework for building database-driven applications with an ORM, authentication and admin interface.",
+  "compatibility": "See official source",
+  "best_use": "Building secure database-driven Python web applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

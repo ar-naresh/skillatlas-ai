@@ -1,0 +1,18 @@
+{
+  "id": "bokeh",
+  "name": "Bokeh",
+  "category": "Data and Science",
+  "subcategory": "Visualisation",
+  "type": "Library",
+  "source": "https://github.com/bokeh/bokeh",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Bokeh is a library for interactive data visualisation in modern web browsers from Python.",
+  "compatibility": "See official source",
+  "best_use": "Interactive browser plots",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

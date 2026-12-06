@@ -1,0 +1,18 @@
+{
+  "id": "brave-search-mcp",
+  "name": "Brave Search MCP Server",
+  "category": "Development",
+  "subcategory": "Search",
+  "type": "MCP server",
+  "source": "https://github.com/brave/brave-search-mcp-server",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Brave Search MCP Server connects agents to the Brave Search API for web news image video and local search from Brave independent index.",
+  "compatibility": "Claude Code, Codex, Cursor, Any MCP client",
+  "best_use": "Privacy-focused web search for agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

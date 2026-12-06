@@ -1,0 +1,18 @@
+{
+  "id": "axolotl",
+  "name": "Axolotl",
+  "category": "AI and ML",
+  "subcategory": "Fine-tuning",
+  "type": "Framework",
+  "source": "https://github.com/axolotl-ai-cloud/axolotl",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Axolotl is a framework for fine-tuning large language models with configurable training recipes.",
+  "compatibility": "See official source",
+  "best_use": "Config-driven LLM fine-tuning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

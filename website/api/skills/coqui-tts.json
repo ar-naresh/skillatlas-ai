@@ -1,0 +1,18 @@
+{
+  "id": "coqui-tts",
+  "name": "Coqui TTS",
+  "category": "Audio",
+  "subcategory": "Text to speech",
+  "type": "Library",
+  "source": "https://github.com/coqui-ai/TTS",
+  "license": "MPL-2.0",
+  "maintenance": "Active",
+  "description": "Coqui TTS is an open-source text-to-speech toolkit supporting multiple models and languages.",
+  "compatibility": "See official source",
+  "best_use": "Training and running custom text-to-speech voices",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

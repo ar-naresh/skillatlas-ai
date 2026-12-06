@@ -1,0 +1,18 @@
+{
+  "id": "cheerio",
+  "name": "Cheerio",
+  "category": "Browser",
+  "subcategory": "Web scraping",
+  "type": "Library",
+  "source": "https://github.com/cheeriojs/cheerio",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Cheerio is a fast flexible library for parsing and manipulating HTML and XML in Node.js.",
+  "compatibility": "See official source",
+  "best_use": "Fast server-side HTML parsing in JavaScript",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

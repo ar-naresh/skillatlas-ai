@@ -1,0 +1,18 @@
+{
+  "id": "digikam",
+  "name": "digiKam",
+  "category": "Image",
+  "subcategory": "Photo management",
+  "type": "Tool",
+  "source": "https://github.com/KDE/digikam",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "digiKam is an open-source photo manager for importing, organising, tagging and batch-processing large photo collections.",
+  "compatibility": "See official source",
+  "best_use": "Organising and batch-editing large photo libraries",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

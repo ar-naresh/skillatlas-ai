@@ -1,0 +1,18 @@
+{
+  "id": "cherry-studio",
+  "name": "Cherry Studio",
+  "category": "AI and ML",
+  "subcategory": "Local LLM Runtimes",
+  "type": "Tool",
+  "source": "https://github.com/CherryHQ/cherry-studio",
+  "license": "AGPL-3.0",
+  "maintenance": "Active",
+  "description": "Desktop AI workstation that puts chat, agents, knowledge bases and MCP tools behind one interface.",
+  "compatibility": "OpenAI, Anthropic, Google Gemini, DeepSeek, Qwen, Ollama and LM Studio",
+  "best_use": "Multi-provider desktop AI workspace",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
