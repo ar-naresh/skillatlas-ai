@@ -1,0 +1,18 @@
+{
+  "id": "nodejs",
+  "name": "Node.js",
+  "category": "Development",
+  "subcategory": "Runtimes",
+  "type": "Tool",
+  "source": "https://github.com/nodejs/node",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Node.js is a JavaScript runtime built on the V8 engine for building servers, tools and command-line applications.",
+  "compatibility": "See official source",
+  "best_use": "Running JavaScript outside the browser",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

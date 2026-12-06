@@ -1,0 +1,18 @@
+{
+  "id": "neo4j-mcp",
+  "name": "Neo4j MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/neo4j-contrib/mcp-neo4j",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Neo4j MCP Server lets agents run Cypher queries and maintain knowledge graph memory and manage Neo4j Aura instances.",
+  "compatibility": "Claude Desktop, VS Code, Cursor, Windsurf, Gemini CLI, Any MCP client",
+  "best_use": "Querying Neo4j graphs with Cypher",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

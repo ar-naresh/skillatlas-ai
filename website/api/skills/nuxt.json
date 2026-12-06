@@ -1,0 +1,18 @@
+{
+  "id": "nuxt",
+  "name": "Nuxt",
+  "category": "Development",
+  "subcategory": "Web framework",
+  "type": "Framework",
+  "source": "https://github.com/nuxt/nuxt",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Nuxt is a full-stack Vue framework with server rendering, static generation and file-based routing.",
+  "compatibility": "See official source",
+  "best_use": "Full-stack Vue web applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

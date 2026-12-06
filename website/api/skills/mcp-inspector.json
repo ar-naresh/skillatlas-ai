@@ -1,0 +1,18 @@
+{
+  "id": "mcp-inspector",
+  "name": "MCP Inspector",
+  "category": "Development",
+  "subcategory": "Testing",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/inspector",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Inspector is a visual testing tool for debugging MCP server capabilities and messages.",
+  "compatibility": "Any MCP client",
+  "best_use": "Testing and debugging MCP servers",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

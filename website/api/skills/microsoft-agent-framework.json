@@ -1,0 +1,18 @@
+{
+  "id": "microsoft-agent-framework",
+  "name": "Microsoft Agent Framework",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/microsoft/agent-framework",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Microsoft framework for building multi-agent applications in .NET and Python with shared workflows and tools.",
+  "compatibility": "OpenAI, Anthropic Claude, Google Gemini, Amazon Bedrock, Azure OpenAI and Ollama",
+  "best_use": "Building enterprise multi-agent apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

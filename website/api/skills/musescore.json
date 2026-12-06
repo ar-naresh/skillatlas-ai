@@ -1,0 +1,18 @@
+{
+  "id": "musescore",
+  "name": "MuseScore",
+  "category": "Audio",
+  "subcategory": "Music notation",
+  "type": "Tool",
+  "source": "https://github.com/musescore/MuseScore",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "MuseScore is an open-source free music notation and composition software.",
+  "compatibility": "See official source",
+  "best_use": "Writing, printing and playing back sheet music",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

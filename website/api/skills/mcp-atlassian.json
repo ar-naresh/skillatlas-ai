@@ -1,0 +1,18 @@
+{
+  "id": "mcp-atlassian",
+  "name": "MCP Atlassian",
+  "category": "Business",
+  "subcategory": "Project Management",
+  "type": "MCP server",
+  "source": "https://github.com/sooperset/mcp-atlassian",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Atlassian lets agents search create and update Jira issues and Confluence pages on Cloud and Server and Data Center.",
+  "compatibility": "Any MCP client",
+  "best_use": "Working with Jira and Confluence from an agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

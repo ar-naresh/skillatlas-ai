@@ -1,0 +1,18 @@
+{
+  "id": "neon-mcp",
+  "name": "Neon MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/neondatabase/mcp-server-neon",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Neon MCP Server lets agents manage Neon Postgres projects and branches and run SQL and safe migrations in natural language.",
+  "compatibility": "Any MCP client",
+  "best_use": "Managing Neon Postgres with natural language",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

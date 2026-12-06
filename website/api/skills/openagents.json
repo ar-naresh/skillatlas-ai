@@ -1,0 +1,18 @@
+{
+  "id": "openagents",
+  "name": "OpenAgents",
+  "category": "AI and ML",
+  "subcategory": "Agent Platforms",
+  "type": "Tool",
+  "source": "https://github.com/openagents-org/openagents",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Open collaboration workspace that brings Claude Code, Codex, Aider and other agents together in one place.",
+  "compatibility": "Claude Code, Codex, Aider and other coding agents",
+  "best_use": "Running multiple coding agents together",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

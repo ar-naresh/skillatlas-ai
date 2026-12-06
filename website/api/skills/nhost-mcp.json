@@ -1,0 +1,18 @@
+{
+  "id": "nhost-mcp",
+  "name": "Nhost MCP Server",
+  "category": "Development",
+  "subcategory": "Backend",
+  "type": "MCP server",
+  "source": "https://github.com/nhost/nhost/tree/main/cli",
+  "license": "Unknown",
+  "maintenance": "Unknown",
+  "description": "Nhost MCP Server lets agents read GraphQL schemas and run allowed queries and manage permissions and migrations in Nhost.",
+  "compatibility": "Any MCP client",
+  "best_use": "Working with Nhost GraphQL backends",
+  "verified": false,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

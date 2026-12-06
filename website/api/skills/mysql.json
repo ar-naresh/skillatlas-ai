@@ -1,0 +1,18 @@
+{
+  "id": "mysql",
+  "name": "MySQL",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Tool",
+  "source": "https://github.com/mysql/mysql-server",
+  "license": "GPL-2.0",
+  "maintenance": "Active",
+  "description": "MySQL is a widely used relational database server for web and application data storage.",
+  "compatibility": "See official source",
+  "best_use": "Relational storage for web and application workloads",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

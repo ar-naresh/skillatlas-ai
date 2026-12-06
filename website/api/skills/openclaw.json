@@ -1,0 +1,18 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Tool",
+  "source": "https://github.com/openclaw/openclaw",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Self-hosted personal AI assistant gateway that connects agents to messaging apps and tools.",
+  "compatibility": "Claude Code, Codex and local models",
+  "best_use": "Running a personal agent across messaging apps",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

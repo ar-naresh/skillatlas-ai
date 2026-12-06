@@ -1,0 +1,18 @@
+{
+  "id": "nginx",
+  "name": "NGINX",
+  "category": "DevOps",
+  "subcategory": "Web Servers",
+  "type": "Tool",
+  "source": "https://github.com/nginx/nginx",
+  "license": "BSD-2-Clause",
+  "maintenance": "Active",
+  "description": "NGINX is a high-performance web server, reverse proxy, load balancer and cache for web applications and APIs.",
+  "compatibility": "See official source",
+  "best_use": "Serving websites and proxying and load balancing traffic",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

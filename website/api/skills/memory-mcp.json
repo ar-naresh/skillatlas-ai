@@ -1,0 +1,18 @@
+{
+  "id": "memory-mcp",
+  "name": "MCP Memory Server",
+  "category": "Development",
+  "subcategory": "Memory",
+  "type": "MCP server",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MCP Memory Server stores persistent entities and relationships in a knowledge graph so agents retain context across sessions.",
+  "compatibility": "Any MCP client",
+  "best_use": "Persistent agent memory as a knowledge graph",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

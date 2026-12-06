@@ -1,0 +1,18 @@
+{
+  "id": "openhands",
+  "name": "OpenHands",
+  "category": "Computer-use",
+  "subcategory": "Coding agent",
+  "type": "Tool",
+  "source": "https://github.com/All-Hands-AI/OpenHands",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "OpenHands is an open-source autonomous software engineering agent that edits code, runs commands and browses the web.",
+  "compatibility": "Claude Code, Codex CLI, Gemini CLI",
+  "best_use": "Autonomous software development tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

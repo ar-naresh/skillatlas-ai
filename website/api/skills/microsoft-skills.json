@@ -1,0 +1,18 @@
+{
+  "id": "microsoft-skills",
+  "name": "Microsoft Skills",
+  "category": "Development",
+  "subcategory": "Cloud Development",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/microsoft/skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Use 126 skills for Azure and Microsoft Foundry development covering SDKs deployment agents and MCP servers.",
+  "compatibility": "GitHub Copilot, Claude Code, Cursor, OpenCode, Gemini CLI",
+  "best_use": "Building Azure and Foundry applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

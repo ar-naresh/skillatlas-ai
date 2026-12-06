@@ -1,0 +1,18 @@
+{
+  "id": "microsoftdocs-agent-skills",
+  "name": "Microsoft Learn Agent Skills",
+  "category": "Development",
+  "subcategory": "Cloud Documentation",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/MicrosoftDocs/agent-skills",
+  "license": "CC-BY-4.0",
+  "maintenance": "Active",
+  "description": "Use 193 Azure service skills that index authoritative Microsoft Learn content for accurate service guidance.",
+  "compatibility": "GitHub Copilot, Claude Code, Cursor, Gemini CLI, Codex",
+  "best_use": "Getting accurate Azure guidance",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mongodb-mcp",
+  "name": "MongoDB MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "MongoDB MCP Server lets agents inspect MongoDB schemas and run queries and manage Atlas clusters with configurable read-only controls.",
+  "compatibility": "Any MCP client",
+  "best_use": "Querying and managing MongoDB and Atlas",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

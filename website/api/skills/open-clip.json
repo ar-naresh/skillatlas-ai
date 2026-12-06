@@ -1,0 +1,18 @@
+{
+  "id": "open-clip",
+  "name": "OpenCLIP",
+  "category": "AI and ML",
+  "subcategory": "Multimodal Models",
+  "type": "Library",
+  "source": "https://github.com/mlfoundations/open_clip",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "OpenCLIP is an open-source implementation of the CLIP model for learning image and text representations.",
+  "compatibility": "See official source",
+  "best_use": "Image and text embeddings",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

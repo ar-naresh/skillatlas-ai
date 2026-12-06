@@ -1,0 +1,18 @@
+{
+  "id": "metagpt",
+  "name": "MetaGPT",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/FoundationAgents/MetaGPT",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Multi-agent framework that assigns software company roles to agents to build products from a single prompt.",
+  "compatibility": "OpenAI and multiple LLM providers",
+  "best_use": "Simulating a software team with agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

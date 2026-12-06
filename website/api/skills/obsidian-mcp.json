@@ -1,0 +1,18 @@
+{
+  "id": "obsidian-mcp",
+  "name": "Obsidian MCP Server",
+  "category": "Productivity",
+  "subcategory": "Note Taking",
+  "type": "MCP server",
+  "source": "https://github.com/StevenStavrakis/obsidian-mcp",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Obsidian MCP Server lets agents read search create edit move and tag Markdown notes inside explicitly configured local Obsidian vaults.",
+  "compatibility": "Claude Desktop, Claude Code, Codex, Any MCP client",
+  "best_use": "Reading and editing Obsidian vault notes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

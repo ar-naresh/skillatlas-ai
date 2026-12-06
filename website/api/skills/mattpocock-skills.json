@@ -1,0 +1,18 @@
+{
+  "id": "mattpocock-skills",
+  "name": "Matt Pocock Skills",
+  "category": "Development",
+  "subcategory": "Engineering Practice",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Use small composable engineering skills for grilling specs test-first implementation review and handover.",
+  "compatibility": "Claude Code, Codex, GitHub Copilot, Gemini CLI, Cursor, OpenCode, Windsurf, Pi",
+  "best_use": "Real-world engineering with coding agents",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

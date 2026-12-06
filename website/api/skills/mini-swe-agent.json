@@ -1,0 +1,18 @@
+{
+  "id": "mini-swe-agent",
+  "name": "mini-SWE-agent",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/SWE-agent/mini-swe-agent",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Minimal agent for fixing GitHub issues and running software engineering tasks in a sandbox.",
+  "compatibility": "Any model via LiteLLM and OpenRouter",
+  "best_use": "Fixing GitHub issues automatically",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "motherduck-mcp",
+  "name": "MotherDuck MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/motherduckdb/mcp-server-motherduck",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "MotherDuck MCP Server lets agents run analytical DuckDB SQL against local files in-memory databases S3 databases and MotherDuck cloud databases.",
+  "compatibility": "Claude Code, Any MCP client",
+  "best_use": "Analytical SQL over DuckDB and MotherDuck",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

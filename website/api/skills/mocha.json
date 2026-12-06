@@ -1,0 +1,18 @@
+{
+  "id": "mocha",
+  "name": "Mocha",
+  "category": "Testing",
+  "subcategory": "Unit Testing",
+  "type": "Framework",
+  "source": "https://github.com/mochajs/mocha",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Mocha is a feature-rich JavaScript test framework that runs on Node.js and in the browser.",
+  "compatibility": "See official source",
+  "best_use": "Running flexible JavaScript unit and integration tests",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

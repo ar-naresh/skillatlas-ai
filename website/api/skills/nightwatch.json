@@ -1,0 +1,18 @@
+{
+  "id": "nightwatch",
+  "name": "Nightwatch.js",
+  "category": "Browser",
+  "subcategory": "Browser testing",
+  "type": "Framework",
+  "source": "https://github.com/nightwatchjs/nightwatch",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Nightwatch.js is a Node.js-based end-to-end testing solution for browser-based apps and websites.",
+  "compatibility": "See official source",
+  "best_use": "WebDriver-based end-to-end testing in Node.js",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

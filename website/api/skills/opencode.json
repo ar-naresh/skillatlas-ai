@@ -1,0 +1,18 @@
+{
+  "id": "opencode",
+  "name": "OpenCode",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/anomalyco/opencode",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Terminal-based AI coding agent that works with many LLM providers and local models.",
+  "compatibility": "75 plus LLM providers via Models.dev including Claude, OpenAI, Google and local models",
+  "best_use": "Coding in the terminal with any model",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

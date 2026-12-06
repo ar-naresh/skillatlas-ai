@@ -1,0 +1,18 @@
+{
+  "id": "mongodb",
+  "name": "MongoDB",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Tool",
+  "source": "https://github.com/mongodb/mongo",
+  "license": "SSPLv1",
+  "maintenance": "Active",
+  "description": "MongoDB is a document-oriented database that stores data as flexible JSON-like documents with optional schemas.",
+  "compatibility": "See official source",
+  "best_use": "Storing flexible document-shaped application data",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

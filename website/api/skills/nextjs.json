@@ -1,0 +1,18 @@
+{
+  "id": "nextjs",
+  "name": "Next.js",
+  "category": "Development",
+  "subcategory": "Web Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/vercel/next.js",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Next.js is a React framework for building production web applications with routing, server rendering and static generation.",
+  "compatibility": "See official source",
+  "best_use": "Building full-stack React web applications",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

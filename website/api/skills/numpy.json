@@ -1,0 +1,18 @@
+{
+  "id": "numpy",
+  "name": "NumPy",
+  "category": "Data and Science",
+  "subcategory": "Scientific Computing",
+  "type": "Library",
+  "source": "https://github.com/numpy/numpy",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "NumPy is the foundational library for numerical computing with multidimensional arrays in Python.",
+  "compatibility": "See official source",
+  "best_use": "Numerical computing in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
