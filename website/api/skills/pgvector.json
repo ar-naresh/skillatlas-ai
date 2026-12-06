@@ -1,0 +1,18 @@
+{
+  "id": "pgvector",
+  "name": "pgvector",
+  "category": "AI and ML",
+  "subcategory": "Vector Databases",
+  "type": "Library",
+  "source": "https://github.com/pgvector/pgvector",
+  "license": "PostgreSQL License",
+  "maintenance": "Active",
+  "description": "pgvector adds vector similarity search to PostgreSQL for embeddings and retrieval workloads.",
+  "compatibility": "See official source",
+  "best_use": "Vector search inside PostgreSQL",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

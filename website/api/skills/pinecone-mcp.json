@@ -1,0 +1,18 @@
+{
+  "id": "pinecone-mcp",
+  "name": "Pinecone MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Vector Databases",
+  "type": "MCP server",
+  "source": "https://github.com/pinecone-io/pinecone-mcp",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Pinecone MCP Server lets agents manage Pinecone indexes and run semantic vector queries and reranking.",
+  "compatibility": "Any MCP client",
+  "best_use": "Semantic search over Pinecone indexes",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

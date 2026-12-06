@@ -1,0 +1,18 @@
+{
+  "id": "owasp-zap",
+  "name": "OWASP ZAP",
+  "category": "Security",
+  "subcategory": "Web Security Testing",
+  "type": "Tool",
+  "source": "https://github.com/zaproxy/zaproxy",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "OWASP ZAP is a free web application security scanner that finds vulnerabilities in running web applications and APIs.",
+  "compatibility": "See official source",
+  "best_use": "Dynamic security testing of web applications in CI",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

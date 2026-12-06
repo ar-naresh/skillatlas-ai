@@ -1,0 +1,18 @@
+{
+  "id": "penpot",
+  "name": "Penpot",
+  "category": "Image",
+  "subcategory": "UI design",
+  "type": "Tool",
+  "source": "https://github.com/penpot/penpot",
+  "license": "MPL-2.0",
+  "maintenance": "Active",
+  "description": "Penpot is an open-source collaborative design and prototyping platform built on open standards including SVG, CSS and HTML.",
+  "compatibility": "Any MCP client via Penpot MCP",
+  "best_use": "Collaborative UI design and design systems",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

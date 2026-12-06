@@ -1,0 +1,18 @@
+{
+  "id": "rasterio",
+  "name": "Rasterio",
+  "category": "Data and Science",
+  "subcategory": "Geospatial",
+  "type": "Library",
+  "source": "https://github.com/rasterio/rasterio",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "Rasterio is a library for reading and writing geospatial raster data in Python.",
+  "compatibility": "See official source",
+  "best_use": "Geospatial raster data I/O",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

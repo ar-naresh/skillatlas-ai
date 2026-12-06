@@ -1,0 +1,18 @@
+{
+  "id": "plotly",
+  "name": "Plotly",
+  "category": "Data and Science",
+  "subcategory": "Visualisation",
+  "type": "Library",
+  "source": "https://github.com/plotly/plotly.py",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Plotly is a library for creating interactive charts and dashboards in Python.",
+  "compatibility": "See official source",
+  "best_use": "Interactive charts and dashboards",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

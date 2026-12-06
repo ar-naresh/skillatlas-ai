@@ -1,0 +1,18 @@
+{
+  "id": "pandas",
+  "name": "pandas",
+  "category": "Data and Science",
+  "subcategory": "Data Analysis",
+  "type": "Library",
+  "source": "https://github.com/pandas-dev/pandas",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "pandas is a library for tabular data manipulation and analysis in Python.",
+  "compatibility": "See official source",
+  "best_use": "Tabular data analysis in Python",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

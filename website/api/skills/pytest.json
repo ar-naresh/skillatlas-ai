@@ -1,0 +1,18 @@
+{
+  "id": "pytest",
+  "name": "pytest",
+  "category": "Testing",
+  "subcategory": "Unit Testing",
+  "type": "Framework",
+  "source": "https://github.com/pytest-dev/pytest",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "pytest is a Python testing framework for writing small unit tests and scaling to complex functional testing.",
+  "compatibility": "See official source",
+  "best_use": "Writing and running Python unit and functional tests",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

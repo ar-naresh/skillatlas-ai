@@ -1,0 +1,18 @@
+{
+  "id": "polars",
+  "name": "Polars",
+  "category": "Data and Science",
+  "subcategory": "Data Analysis",
+  "type": "Library",
+  "source": "https://github.com/pola-rs/polars",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Polars is a fast DataFrame library for data manipulation in Python and Rust.",
+  "compatibility": "See official source",
+  "best_use": "Fast DataFrame analysis",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

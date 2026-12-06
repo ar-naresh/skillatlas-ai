@@ -1,0 +1,18 @@
+{
+  "id": "owl",
+  "name": "OWL",
+  "category": "AI and ML",
+  "subcategory": "Agent Frameworks",
+  "type": "Framework",
+  "source": "https://github.com/camel-ai/owl",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Multi-agent framework built on CAMEL for solving complex tasks with a team of specialised agents.",
+  "compatibility": "OpenAI GPT-4 and later, Azure OpenAI and OpenAI-compatible models",
+  "best_use": "Solving complex tasks with agent teams",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

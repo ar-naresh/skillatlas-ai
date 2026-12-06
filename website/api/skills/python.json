@@ -1,0 +1,18 @@
+{
+  "id": "python",
+  "name": "Python",
+  "category": "Development",
+  "subcategory": "Languages",
+  "type": "Tool",
+  "source": "https://github.com/python/cpython",
+  "license": "PSF License",
+  "maintenance": "Active",
+  "description": "Python is a widely used programming language for web development, scripting, data work and automation.",
+  "compatibility": "See official source",
+  "best_use": "General-purpose programming, scripting and data work",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pi-coding-agent",
+  "name": "Pi",
+  "category": "AI and ML",
+  "subcategory": "Coding Agents",
+  "type": "Tool",
+  "source": "https://github.com/earendil-works/pi",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Minimal extensible terminal coding agent with a unified multi-provider LLM API and a small frozen core.",
+  "compatibility": "Anthropic, OpenAI, Google Gemini, DeepSeek, Groq, xAI, OpenRouter and local llama.cpp",
+  "best_use": "Building a hackable minimal coding agent",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

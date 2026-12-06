@@ -1,0 +1,18 @@
+{
+  "id": "randroids-dojo-skills",
+  "name": "Randroids Dojo Skills",
+  "category": "Development",
+  "subcategory": "Game Development",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/Randroids-Dojo/skills",
+  "license": "Unknown",
+  "maintenance": "Active",
+  "description": "Use autonomous development loops task tracking and Godot and Unreal game development skills for coding agents.",
+  "compatibility": "Claude Code, Codex, OpenCode",
+  "best_use": "Autonomous development and game dev",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

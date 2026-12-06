@@ -1,0 +1,18 @@
+{
+  "id": "planning-and-task-breakdown",
+  "name": "Planning and Task Breakdown",
+  "category": "Productivity",
+  "subcategory": "Planning",
+  "type": "Native Agent Skill",
+  "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/planning-and-task-breakdown",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "Decompose specs into small verifiable tasks with acceptance criteria and dependency ordering.",
+  "compatibility": "Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Windsurf",
+  "best_use": "Breaking specs into tasks",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

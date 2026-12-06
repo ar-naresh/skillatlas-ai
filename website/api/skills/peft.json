@@ -1,0 +1,18 @@
+{
+  "id": "peft",
+  "name": "PEFT",
+  "category": "AI and ML",
+  "subcategory": "Fine-tuning",
+  "type": "Library",
+  "source": "https://github.com/huggingface/peft",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "PEFT provides parameter-efficient fine-tuning methods such as LoRA for large models.",
+  "compatibility": "See official source",
+  "best_use": "Parameter-efficient fine-tuning",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

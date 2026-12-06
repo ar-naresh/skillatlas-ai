@@ -1,0 +1,18 @@
+{
+  "id": "ragflow",
+  "name": "RAGFlow",
+  "category": "AI and ML",
+  "subcategory": "RAG",
+  "type": "Framework",
+  "source": "https://github.com/infiniflow/ragflow",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "RAGFlow is an open-source retrieval-augmented generation engine with agentic document workflows.",
+  "compatibility": "Any MCP client, OpenClaw",
+  "best_use": "Document-based RAG workflows",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

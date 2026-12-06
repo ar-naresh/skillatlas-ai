@@ -1,0 +1,18 @@
+{
+  "id": "piper-tts",
+  "name": "Piper TTS",
+  "category": "Audio",
+  "subcategory": "Text to speech",
+  "type": "Tool",
+  "source": "https://github.com/OHF-Voice/piper1-gpl",
+  "license": "GPL-3.0",
+  "maintenance": "Active",
+  "description": "Piper is a fast local neural text-to-speech system that runs on CPU with no GPU required.",
+  "compatibility": "See official source",
+  "best_use": "Fast offline text-to-speech narration",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

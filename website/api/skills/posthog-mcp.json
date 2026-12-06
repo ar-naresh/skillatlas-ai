@@ -1,0 +1,18 @@
+{
+  "id": "posthog-mcp",
+  "name": "PostHog MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Analytics",
+  "type": "MCP server",
+  "source": "https://github.com/PostHog/posthog/tree/master/services/mcp",
+  "license": "MIT",
+  "maintenance": "Active",
+  "description": "PostHog MCP Server lets agents query PostHog product analytics and SQL and manage feature flags experiments dashboards and error tracking.",
+  "compatibility": "Any MCP client",
+  "best_use": "Product analytics and feature flags in PostHog",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

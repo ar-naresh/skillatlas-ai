@@ -1,0 +1,18 @@
+{
+  "id": "pa11y",
+  "name": "Pa11y",
+  "category": "Browser",
+  "subcategory": "Accessibility",
+  "type": "Tool",
+  "source": "https://github.com/pa11y/pa11y",
+  "license": "LGPL-3.0",
+  "maintenance": "Active",
+  "description": "Pa11y is a set of free open-source tools for automated accessibility testing of web pages from the command line.",
+  "compatibility": "See official source",
+  "best_use": "CI accessibility checks across many pages",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

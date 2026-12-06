@@ -1,0 +1,18 @@
+{
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "Tool",
+  "source": "https://github.com/postgres/postgres",
+  "license": "PostgreSQL License",
+  "maintenance": "Active",
+  "description": "PostgreSQL is a powerful open source relational database with strong reliability, data integrity and SQL standards support.",
+  "compatibility": "See official source",
+  "best_use": "General-purpose relational data with transactions",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

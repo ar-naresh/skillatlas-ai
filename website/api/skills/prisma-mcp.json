@@ -1,0 +1,18 @@
+{
+  "id": "prisma-mcp",
+  "name": "Prisma MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://www.prisma.io/docs/ai/tools/mcp-server",
+  "license": "Unknown",
+  "maintenance": "Unknown",
+  "description": "Prisma MCP Server is a remote server that lets agents manage Prisma Postgres databases and Prisma Compute deployments and Object Storage.",
+  "compatibility": "Any MCP client",
+  "best_use": "Managing Prisma Postgres from an agent",
+  "verified": false,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

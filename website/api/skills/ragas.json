@@ -1,0 +1,18 @@
+{
+  "id": "ragas",
+  "name": "Ragas",
+  "category": "AI and ML",
+  "subcategory": "Evaluation",
+  "type": "Framework",
+  "source": "https://github.com/vibrantlabsai/ragas",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "Ragas provides metrics and synthetic test data for evaluating retrieval-augmented generation pipelines.",
+  "compatibility": "See official source",
+  "best_use": "Evaluating RAG pipelines",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pytorch",
+  "name": "PyTorch",
+  "category": "AI and ML",
+  "subcategory": "Deep Learning",
+  "type": "Framework",
+  "source": "https://github.com/pytorch/pytorch",
+  "license": "BSD-3-Clause",
+  "maintenance": "Active",
+  "description": "PyTorch is a deep learning framework for building and training neural networks.",
+  "compatibility": "See official source",
+  "best_use": "Deep learning model training",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "planetscale-mcp",
+  "name": "PlanetScale MCP Server",
+  "category": "Data and Science",
+  "subcategory": "Databases",
+  "type": "MCP server",
+  "source": "https://github.com/planetscale/mcp-server",
+  "license": "Apache-2.0",
+  "maintenance": "Active",
+  "description": "PlanetScale MCP Server lets agents access PlanetScale organisations databases branches schemas and query performance insights.",
+  "compatibility": "Claude Code, Cursor, VS Code, OpenCode, Codex, Gemini CLI, Any MCP client",
+  "best_use": "Managing PlanetScale MySQL and Postgres databases",
+  "verified": true,
+  "test_status": "Untested",
+  "assessment": "Documentation-based",
+  "stars": null,
+  "score": null
+}
